@@ -534,6 +534,46 @@
             object-fit: contain;
         }
 
+        /* Hubungi Klien WhatsApp Pill Button (Figma Style) */
+        .btn-hubungi-klien {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 5px 13px;
+            height: 34px;
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 50px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #0F2A4A;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            white-space: nowrap;
+            line-height: 1;
+        }
+
+        .btn-hubungi-klien:hover {
+            background-color: #F8FAFC;
+            border-color: #CBD5E1;
+            color: #0F2A4A;
+            box-shadow: 0 2px 6px rgba(15, 42, 74, 0.12);
+            transform: translateY(-1px);
+        }
+
+        .btn-hubungi-klien:active {
+            transform: translateY(0);
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+        }
+
+        .btn-hubungi-klien img {
+            width: 15px;
+            height: 14px;
+            object-fit: contain;
+        }
+
         /* Status Pills (Exact Figma) */
         .status-pill-hadir {
             background-color: #DCFCE7;

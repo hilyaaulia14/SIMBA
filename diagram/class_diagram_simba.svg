@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1565 1060" width="1565" height="1060" style="background-color: #ffffff; font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;">
+<defs>
+
+    <marker id="generalization" viewBox="0 0 16 16" refX="16" refY="8" markerWidth="14" markerHeight="14" orient="auto">
+        <polygon points="0,0 16,8 0,16" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+    </marker>
+    
+</defs>
+<rect width="1565" height="1060" fill="#ffffff" />
+<text x="782.5" y="35" font-size="16" font-weight="bold" fill="#000000" text-anchor="middle">CLASS DIAGRAM SISTEM INFORMASI SIMBA (BERDASARKAN ERD TERBARU BAPAS BANJARMASIN)</text>
+<path d="M 280.0 137.5 L 340.0 137.5" fill="none" stroke="#000000" stroke-width="1.5" />
+<text x="292" y="122" font-size="11.5" font-weight="bold" fill="#000000">1</text>
+<text x="315" y="122" font-size="11.5" font-weight="bold" fill="#000000">1..*</text>
+<path d="M 590.0 137.5 L 650.0 137.5" fill="none" stroke="#000000" stroke-width="1.5" />
+<text x="602" y="122" font-size="11.5" font-weight="bold" fill="#000000">1</text>
+<text x="625" y="122" font-size="11.5" font-weight="bold" fill="#000000">1..*</text>
+<path d="M 950.0 137.5 L 890.0 137.5" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#generalization)" />
+<path d="M 1387.5 345.0 L 1387.5 430.0 L 770.0 430.0 L 770.0 205.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#generalization)" />
+<path d="M 465.0 355.0 L 465.0 465.0 L 710.0 465.0 L 710.0 520.0" fill="none" stroke="#000000" stroke-width="1.5" />
+<text x="478" y="375" font-size="11.5" font-weight="bold" fill="#000000">1</text>
+<text x="690" y="505" font-size="11.5" font-weight="bold" fill="#000000">1..*</text>
+<path d="M 280.0 580.0 L 340.0 580.0" fill="none" stroke="#000000" stroke-width="1.5" />
+<text x="290" y="565" font-size="11.5" font-weight="bold" fill="#000000">1..*</text>
+<text x="320" y="565" font-size="11.5" font-weight="bold" fill="#000000">1</text>
+<path d="M 590.0 580.0 L 650.0 580.0" fill="none" stroke="#000000" stroke-width="1.5" />
+<text x="602" y="565" font-size="11.5" font-weight="bold" fill="#000000">1</text>
+<text x="625" y="565" font-size="11.5" font-weight="bold" fill="#000000">1..*</text>
+<path d="M 890.0 580.0 L 950.0 580.0" fill="none" stroke="#000000" stroke-width="1.5" />
+<text x="902" y="565" font-size="11.5" font-weight="bold" fill="#000000">1</text>
+<text x="925" y="565" font-size="11.5" font-weight="bold" fill="#000000">0..1</text>
+<path d="M 770.0 765.0 L 770.0 865.0" fill="none" stroke="#000000" stroke-width="1.5" />
+<text x="785" y="785" font-size="11.5" font-weight="bold" fill="#000000">1..*</text>
+<text x="785" y="845" font-size="11.5" font-weight="bold" fill="#000000">1</text>
+<rect x="50" y="70" width="230" height="135" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<rect x="50" y="70" width="230" height="28" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="165.0" y="89" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Role</text>
+<text x="60" y="114.0" font-size="11" fill="#000000">+ id_role: int</text>
+<text x="60" y="130.5" font-size="11" fill="#000000">+ nama_role: varchar</text>
+<line x1="50" y1="141.0" x2="280" y2="141.0" stroke="#000000" stroke-width="1" />
+<text x="60" y="157.0" font-size="11" fill="#000000">+ insert_data()</text>
+<text x="60" y="173.5" font-size="11" fill="#000000">+ update_data()</text>
+<text x="60" y="190.0" font-size="11" fill="#000000">+ delete_data()</text>
+<rect x="340" y="70" width="250" height="285" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<rect x="340" y="70" width="250" height="28" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="465.0" y="89" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Pegawai</text>
+<text x="350" y="114.0" font-size="11" fill="#000000">+ id_pegawai: int</text>
+<text x="350" y="130.5" font-size="11" fill="#000000">+ nip_usn: varchar</text>
+<text x="350" y="147.0" font-size="11" fill="#000000">+ nama_pegawai: varchar</text>
+<text x="350" y="163.5" font-size="11" fill="#000000">+ password: varchar</text>
+<text x="350" y="180.0" font-size="11" fill="#000000">+ jabatan: varchar</text>
+<text x="350" y="196.5" font-size="11" fill="#000000">+ email: varchar</text>
+<text x="350" y="213.0" font-size="11" fill="#000000">+ alamat: text</text>
+<text x="350" y="229.5" font-size="11" fill="#000000">+ foto: varchar</text>
+<text x="350" y="246.0" font-size="11" fill="#000000">+ id_role: int</text>
+<line x1="340" y1="256.5" x2="590" y2="256.5" stroke="#000000" stroke-width="1" />
+<text x="350" y="272.5" font-size="11" fill="#000000">+ login()</text>
+<text x="350" y="289.0" font-size="11" fill="#000000">+ logout()</text>
+<text x="350" y="305.5" font-size="11" fill="#000000">+ insert_data()</text>
+<text x="350" y="322.0" font-size="11" fill="#000000">+ update_data()</text>
+<text x="350" y="338.5" font-size="11" fill="#000000">+ delete_data()</text>
+<rect x="650" y="70" width="240" height="135" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<rect x="650" y="70" width="240" height="28" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="770.0" y="89" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Surat</text>
+<text x="660" y="114.0" font-size="11" fill="#000000">+ id_surat: int</text>
+<text x="660" y="130.5" font-size="11" fill="#000000">+ nama_surat: varchar</text>
+<line x1="650" y1="141.0" x2="890" y2="141.0" stroke="#000000" stroke-width="1" />
+<text x="660" y="157.0" font-size="11" fill="#000000">+ insert_data()</text>
+<text x="660" y="173.5" font-size="11" fill="#000000">+ update_data()</text>
+<text x="660" y="190.0" font-size="11" fill="#000000">+ delete_data()</text>
+<rect x="950" y="70" width="255" height="300" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<rect x="950" y="70" width="255" height="28" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="1077.5" y="89" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Surat_masuk</text>
+<text x="960" y="114.0" font-size="11" fill="#000000">+ id_surat_masuk: int</text>
+<text x="960" y="130.5" font-size="11" fill="#000000">+ id_surat: int</text>
+<text x="960" y="147.0" font-size="11" fill="#000000">+ no_surat: varchar</text>
+<text x="960" y="163.5" font-size="11" fill="#000000">+ asal_surat: varchar</text>
+<text x="960" y="180.0" font-size="11" fill="#000000">+ tgl_masuk: date</text>
+<text x="960" y="196.5" font-size="11" fill="#000000">+ tgl_diterima: date</text>
+<text x="960" y="213.0" font-size="11" fill="#000000">+ tujuan: varchar</text>
+<text x="960" y="229.5" font-size="11" fill="#000000">+ perihal: text</text>
+<text x="960" y="246.0" font-size="11" fill="#000000">+ lampiran: varchar</text>
+<text x="960" y="262.5" font-size="11" fill="#000000">+ keterangan: text</text>
+<text x="960" y="279.0" font-size="11" fill="#000000">+ upload_dokumen: varchar</text>
+<line x1="950" y1="289.5" x2="1205" y2="289.5" stroke="#000000" stroke-width="1" />
+<text x="960" y="305.5" font-size="11" fill="#000000">+ insert_data()</text>
+<text x="960" y="322.0" font-size="11" fill="#000000">+ update_data()</text>
+<text x="960" y="338.5" font-size="11" fill="#000000">+ delete_data()</text>
+<text x="960" y="355.0" font-size="11" fill="#000000">+ download_file()</text>
+<rect x="1260" y="70" width="255" height="275" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<rect x="1260" y="70" width="255" height="28" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="1387.5" y="89" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Surat_keluar</text>
+<text x="1270" y="114.0" font-size="11" fill="#000000">+ id_surat_keluar: int</text>
+<text x="1270" y="130.5" font-size="11" fill="#000000">+ id_surat: int</text>
+<text x="1270" y="147.0" font-size="11" fill="#000000">+ no_surat: varchar</text>
+<text x="1270" y="163.5" font-size="11" fill="#000000">+ tujuan_surat: varchar</text>
+<text x="1270" y="180.0" font-size="11" fill="#000000">+ tgl_keluar: date</text>
+<text x="1270" y="196.5" font-size="11" fill="#000000">+ perihal: text</text>
+<text x="1270" y="213.0" font-size="11" fill="#000000">+ lampiran: varchar</text>
+<text x="1270" y="229.5" font-size="11" fill="#000000">+ keterangan: text</text>
+<text x="1270" y="246.0" font-size="11" fill="#000000">+ upload_dokumen: varchar</text>
+<line x1="1260" y1="256.5" x2="1515" y2="256.5" stroke="#000000" stroke-width="1" />
+<text x="1270" y="272.5" font-size="11" fill="#000000">+ insert_data()</text>
+<text x="1270" y="289.0" font-size="11" fill="#000000">+ update_data()</text>
+<text x="1270" y="305.5" font-size="11" fill="#000000">+ delete_data()</text>
+<text x="1270" y="322.0" font-size="11" fill="#000000">+ download_file()</text>
+<rect x="50" y="520" width="230" height="175" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<rect x="50" y="520" width="230" height="28" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="165.0" y="539" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Atur_jadwal</text>
+<text x="60" y="564.0" font-size="11" fill="#000000">+ id_atur_jadwal: int</text>
+<text x="60" y="580.5" font-size="11" fill="#000000">+ id_klien: int</text>
+<text x="60" y="597.0" font-size="11" fill="#000000">+ hari: varchar</text>
+<text x="60" y="613.5" font-size="11" fill="#000000">+ jam_mulai: time</text>
+<line x1="50" y1="624.0" x2="280" y2="624.0" stroke="#000000" stroke-width="1" />
+<text x="60" y="640.0" font-size="11" fill="#000000">+ insert_data()</text>
+<text x="60" y="656.5" font-size="11" fill="#000000">+ update_data()</text>
+<text x="60" y="673.0" font-size="11" fill="#000000">+ delete_data()</text>
+<rect x="340" y="520" width="250" height="325" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<rect x="340" y="520" width="250" height="28" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="465.0" y="539" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Klien</text>
+<text x="350" y="564.0" font-size="11" fill="#000000">+ id_klien: int</text>
+<text x="350" y="580.5" font-size="11" fill="#000000">+ no_register: varchar</text>
+<text x="350" y="597.0" font-size="11" fill="#000000">+ nama_klien: varchar</text>
+<text x="350" y="613.5" font-size="11" fill="#000000">+ asal_upt: varchar</text>
+<text x="350" y="630.0" font-size="11" fill="#000000">+ telepon: varchar</text>
+<text x="350" y="646.5" font-size="11" fill="#000000">+ jenis_kelamin: varchar</text>
+<text x="350" y="663.0" font-size="11" fill="#000000">+ tgl_lahir: date</text>
+<text x="350" y="679.5" font-size="11" fill="#000000">+ jam_mulai: time</text>
+<text x="350" y="696.0" font-size="11" fill="#000000">+ tindak_pidana: varchar</text>
+<text x="350" y="712.5" font-size="11" fill="#000000">+ jenis_bimbingan: varchar</text>
+<text x="350" y="729.0" font-size="11" fill="#000000">+ alamat: text</text>
+<text x="350" y="745.5" font-size="11" fill="#000000">+ keterangan: text</text>
+<line x1="340" y1="756.0" x2="590" y2="756.0" stroke="#000000" stroke-width="1" />
+<text x="350" y="772.0" font-size="11" fill="#000000">+ insert_data()</text>
+<text x="350" y="788.5" font-size="11" fill="#000000">+ update_data()</text>
+<text x="350" y="805.0" font-size="11" fill="#000000">+ delete_data()</text>
+<text x="350" y="821.5" font-size="11" fill="#000000">+ view_detail()</text>
+<rect x="650" y="520" width="240" height="245" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<rect x="650" y="520" width="240" height="28" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="770.0" y="539" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Jadwal_bimbingan</text>
+<text x="660" y="564.0" font-size="11" fill="#000000">+ id_jadwal_bimbingan: int</text>
+<text x="660" y="580.5" font-size="11" fill="#000000">+ id_pegawai: int</text>
+<text x="660" y="597.0" font-size="11" fill="#000000">+ id_klien: int</text>
+<text x="660" y="613.5" font-size="11" fill="#000000">+ id_status_bimbingan: int</text>
+<text x="660" y="630.0" font-size="11" fill="#000000">+ tgl_bimbingan: date</text>
+<text x="660" y="646.5" font-size="11" fill="#000000">+ jam_mulai: time</text>
+<text x="660" y="663.0" font-size="11" fill="#000000">+ keterangan: text</text>
+<line x1="650" y1="673.5" x2="890" y2="673.5" stroke="#000000" stroke-width="1" />
+<text x="660" y="689.5" font-size="11" fill="#000000">+ insert_data()</text>
+<text x="660" y="706.0" font-size="11" fill="#000000">+ update_data()</text>
+<text x="660" y="722.5" font-size="11" fill="#000000">+ delete_data()</text>
+<text x="660" y="739.0" font-size="11" fill="#000000">+ update_status()</text>
+<rect x="950" y="520" width="255" height="260" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<rect x="950" y="520" width="255" height="28" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="1077.5" y="539" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Kehadiran_klien</text>
+<text x="960" y="564.0" font-size="11" fill="#000000">+ id_kehadiran: int</text>
+<text x="960" y="580.5" font-size="11" fill="#000000">+ id_jadwal_bimbingan: int</text>
+<text x="960" y="597.0" font-size="11" fill="#000000">+ id_klien: int</text>
+<text x="960" y="613.5" font-size="11" fill="#000000">+ tgl_hadir: date</text>
+<text x="960" y="630.0" font-size="11" fill="#000000">+ jam_hadir: time</text>
+<text x="960" y="646.5" font-size="11" fill="#000000">+ foto_kehadiran: varchar</text>
+<text x="960" y="663.0" font-size="11" fill="#000000">+ status_kehadiran: varchar</text>
+<text x="960" y="679.5" font-size="11" fill="#000000">+ catatan: text</text>
+<line x1="950" y1="690.0" x2="1205" y2="690.0" stroke="#000000" stroke-width="1" />
+<text x="960" y="706.0" font-size="11" fill="#000000">+ insert_data()</text>
+<text x="960" y="722.5" font-size="11" fill="#000000">+ update_data()</text>
+<text x="960" y="739.0" font-size="11" fill="#000000">+ upload_foto()</text>
+<text x="960" y="755.5" font-size="11" fill="#000000">+ verifikasi_presensi()</text>
+<rect x="650" y="865" width="240" height="135" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<rect x="650" y="865" width="240" height="28" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="770.0" y="884" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Status_bimbingan</text>
+<text x="660" y="909.0" font-size="11" fill="#000000">+ id_status_bimbingan: int</text>
+<text x="660" y="925.5" font-size="11" fill="#000000">+ nama_status: varchar</text>
+<line x1="650" y1="936.0" x2="890" y2="936.0" stroke="#000000" stroke-width="1" />
+<text x="660" y="952.0" font-size="11" fill="#000000">+ insert_data()</text>
+<text x="660" y="968.5" font-size="11" fill="#000000">+ update_data()</text>
+<text x="660" y="985.0" font-size="11" fill="#000000">+ delete_data()</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910.0 1000.0" width="910.0" height="1000.0" style="background-color: #ffffff; font-family: Arial, Helvetica, sans-serif;">
+<defs>
+
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#000000" />
+    </marker>
+    
+</defs>
+<rect width="910.0" height="1000.0" fill="#ffffff" />
+<rect x="30.0" y="20.0" width="850.0" height="940.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<polygon points="30.0,20.0 450.0,20.0 462.0,50.0 30.0,50.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="42.0" y="39.0" font-size="12" font-weight="bold" fill="#000000">act Activity Diagram Hapus Surat Keluar (Admin / Bagian Umum)</text>
+<rect x="50.0" y="60.0" width="390.0" height="32" fill="#f8f9fa" stroke="#000000" stroke-width="1.5" />
+<rect x="50.0" y="92.0" width="390.0" height="848.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="80.0" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Admin / Bagian Umum</text>
+<rect x="440.0" y="60.0" width="420.0" height="32" fill="#f8f9fa" stroke="#000000" stroke-width="1.5" />
+<rect x="440.0" y="92.0" width="420.0" height="848.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="80.0" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Sistem SIMBA</text>
+<path d="M 245.0 135.0 L 245.0 165.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 245.0 210.0 L 245.0 187.5 L 650.0 187.5 L 650.0 165.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 210.0 L 650.0 225.0 L 245.0 225.0 L 245.0 245.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 245.0 290.0 L 245.0 266.0 L 650.0 266.0 L 650.0 242.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 292.0 L 650.0 310.0 L 245.0 310.0 L 245.0 335.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 245.0 390.0 L 245.0 430.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="223.5" y="400.0" width="59" height="15" fill="#ffffff" />
+<text x="253.0" y="410.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Batal]</text>
+<path d="M 245.0 470.0 L 245.0 449.0 L 650.0 449.0 L 650.0 428.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 473.0 L 650.0 510.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 190.0 362.5 L 100.0 362.0 L 100.0 615.0 L 245.0 595.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="101.5" y="345.25" width="87" height="15" fill="#ffffff" />
+<text x="145.0" y="355.25" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Ya, Hapus]</text>
+<path d="M 245.0 635.0 L 245.0 613.5 L 650.0 613.5 L 650.0 592.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 637.0 L 650.0 675.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 720.0 L 650.0 760.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 810.0 L 650.0 850.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="0" y="0" width="0" height="0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="0.0" y="0.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central"></text>
+<rect x="0" y="0" width="0" height="0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="0.0" y="0.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central"></text>
+<circle cx="245.0" cy="120.0" r="15.0" fill="#000000" stroke="#000000" stroke-width="2" />
+<text x="245.0" y="145.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Mulai</text>
+<rect x="125.0" y="165.0" width="240.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="187.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Akses Halaman Daftar Surat Keluar</text>
+<rect x="520.0" y="165.0" width="260.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="179.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Tabel Data Surat Keluar</text>
+<text x="650.0" y="195.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">beserta Tombol Aksi &quot;Hapus&quot;</text>
+<rect x="155.0" y="245.0" width="180.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="259.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Tombol &quot;Hapus&quot;</text>
+<text x="245.0" y="275.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">pada Baris Surat Keluar Terpilih</text>
+<rect x="510.0" y="242.0" width="280.0" height="50.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="259.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Modal Dialog Konfirmasi:</text>
+<text x="650.0" y="275.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">&quot;Yakin Hapus Surat Keluar &amp; Berkas Terkait?&quot;</text>
+<polygon points="245.0,335.0 300.0,362.5 245.0,390.0 190.0,362.5" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="355.5" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Konfirmasi</text>
+<text x="245.0" y="369.5" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Hapus?</text>
+<rect x="160.0" y="430.0" width="170.0" height="40.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="450.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Tombol &quot;Batal&quot;</text>
+<rect x="520.0" y="428.0" width="260.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="442.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tutup Modal Konfirmasi &amp;</text>
+<text x="650.0" y="458.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Pertahankan Data Surat di Tabel</text>
+<circle cx="650.0" cy="525.0" r="15.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+<circle cx="650.0" cy="525.0" r="9.75" fill="#000000" stroke="#000000" stroke-width="1" />
+<text x="650.0" y="550.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Selesai (Dibatalkan)</text>
+<rect x="160.0" y="595.0" width="170.0" height="40.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="615.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Tombol &quot;Ya, Hapus&quot;</text>
+<rect x="510.0" y="592.0" width="280.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="606.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Hapus File Scan PDF Surat Keluar</text>
+<text x="650.0" y="622.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">dari Direktori Storage Server</text>
+<rect x="510.0" y="675.0" width="280.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="689.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Hapus Record Surat Keluar</text>
+<text x="650.0" y="705.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">dari Database SIMBA</text>
+<rect x="510.0" y="760.0" width="280.0" height="50.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="777.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Notifikasi Berhasil &amp;</text>
+<text x="650.0" y="793.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbarui (Reload) Tabel Surat Keluar</text>
+<circle cx="650.0" cy="865.0" r="15.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+<circle cx="650.0" cy="865.0" r="9.75" fill="#000000" stroke="#000000" stroke-width="1" />
+<text x="650.0" y="890.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Selesai</text>
+</svg>

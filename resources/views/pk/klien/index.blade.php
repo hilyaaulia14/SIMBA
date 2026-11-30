@@ -53,7 +53,7 @@
                         <th style="width: 13%;">Tindak Pidana</th>
                         <th style="width: 10%; text-align: center;">Jenis Bimbingan</th>
                         <th style="width: 9%; text-align: center;">Jenis Kelamin</th>
-                        <th style="width: 13%;">Nomor Telepon</th>
+                        <th style="width: 14%; white-space: nowrap;">Nomor Telepon</th>
                         <th style="width: 6%; text-align: center;">Aksi</th>
                     </tr>
                 </thead>
@@ -75,9 +75,9 @@
                                 @endif
                             </td>
                             <td style="text-align: center;">
-                                <span class="small text-muted">{{ $klien->jenis_kelamin ?? '-' }}</span>
+                                {{ $klien->jenis_kelamin ?? '-' }}
                             </td>
-                            <td>{{ $klien->telepon ?? '-' }}</td>
+                            <td class="text-nowrap" style="white-space: nowrap;">{{ $klien->telepon ?? '-' }}</td>
                             <td style="text-align: center;">
                                 <div class="d-inline-flex gap-1 align-items-center">
                                     <button class="btn-action-square" title="Detail Klien" onclick="showDetailKlien({{ $klien->id_klien }})">
@@ -175,8 +175,8 @@
                         </div>
 
                         <div class="col-12">
-                            <label class="form-label-figma">Nomor Telepon <span class="text-muted fw-normal" style="font-size: 0.85rem;"></span></label>
-                            <input type="text" name="telepon" class="form-control form-control-figma" rows="1" placeholder="Contoh : 081234567890">
+                            <label class="form-label-figma">Nomor Telepon <span class="text-muted fw-normal" style="font-size: 0.85rem;">(Opsional)</span></label>
+                            <input type="text" name="telepon" id="tambah_telepon" class="form-control form-control-figma" placeholder="Contoh : 0812-3456-7890" maxlength="16">
                         </div>
 
                         <div class="col-12">
@@ -279,7 +279,7 @@
 
                         <div class="col-12 col-md-6">
                             <label class="form-label-figma">Nomor Telepon <span class="text-muted fw-normal" style="font-size: 0.85rem;">(Opsional)</span></label>
-                            <input type="text" name="telepon" id="edit_telepon" class="form-control form-control-figma" placeholder="Contoh : 081234567890">
+                            <input type="text" name="telepon" id="edit_telepon" class="form-control form-control-figma" placeholder="Contoh : 0812-3456-7890" maxlength="16">
                         </div>
 
                         <div class="col-12">
@@ -424,7 +424,7 @@
             document.getElementById('edit_tindak_pidana').value = data.tindak_pidana || '';
             document.getElementById('edit_jenis_bimbingan').value = data.jenis_bimbingan || '';
             document.getElementById('edit_jenis_kelamin').value = data.jenis_kelamin || '';
-            document.getElementById('edit_telepon').value = data.telepon || '';
+            document.getElementById('edit_telepon').value = formatTeleponStrip(data.telepon || '');
             document.getElementById('edit_alamat').value = data.alamat || '';
             document.getElementById('edit_keterangan').value = data.keterangan || '';
 
@@ -438,5 +438,30 @@
         const modal = new bootstrap.Modal(document.getElementById('modalDeleteKlien'));
         modal.show();
     }
+
+    // Auto format nomor telepon setiap 4 digit dengan strip (-) (contoh: 0812-3456-7890)
+    function formatTeleponStrip(val) {
+        if (!val) return '';
+        let digits = val.replace(/[^0-9]/g, '').substring(0, 13);
+        let parts = [];
+        for (let i = 0; i < digits.length; i += 4) {
+            parts.push(digits.substring(i, i + 4));
+        }
+        return parts.join('-');
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+        const phoneInputs = document.querySelectorAll('input[name="telepon"]');
+        phoneInputs.forEach(input => {
+            input.addEventListener('input', function() {
+                this.value = formatTeleponStrip(this.value);
+            });
+            input.addEventListener('paste', function() {
+                setTimeout(() => {
+                    this.value = formatTeleponStrip(this.value);
+                }, 10);
+            });
+        });
+    });
 </script>
 @endsection

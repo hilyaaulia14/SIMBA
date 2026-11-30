@@ -46,7 +46,7 @@
                         <th class="text-center" style="width: 14%; text-align: center; padding-left: 1rem !important; padding-right: 1rem !important;">Tanggal</th>
                         <th class="text-center" style="width: 12%; text-align: center;">Jam</th>
                         <th style="width: 22%; padding-left: 1.5rem;">Klien</th>
-                        <th style="width: 18%;">Nomor Telepon</th>
+                        <th class="text-center" style="width: 18%; text-align: center;">Nomor Telepon</th>
                         <th class="text-center" style="width: 18%; text-align: center;">Status</th>
                         <th class="text-center" style="width: 16%; text-align: center;">Aksi</th>
                     </tr>
@@ -72,14 +72,19 @@
                             <td class="text-center" style="text-align: center; padding-left: 1rem !important; padding-right: 1rem !important;">{{ $jadwal->tgl_bimbingan->format('d/m/Y') }}</td>
                             <td class="text-center" style="text-align: center;">{{ substr($jadwal->jam_mulai, 0, 5) }}</td>
                             <td style="padding-left: 1.5rem;">{{ $jadwal->klien->nama_klien ?? '-' }}</td>
-                            <td>{{ $jadwal->klien->telepon ?? '-' }}</td>
+                            <td class="text-center" style="text-align: center;">
+                                <button type="button" class="btn-hubungi-klien" title="{{ !empty($jadwal->klien->telepon) ? 'Hubungi ' . $jadwal->klien->telepon . ' via WhatsApp' : 'Hubungi via WhatsApp' }}" onclick="hubungiKlien('{{ addslashes($jadwal->klien->nama_klien ?? '-') }}', '{{ addslashes($jadwal->klien->telepon ?? '') }}', '{{ $jadwal->tgl_bimbingan->translatedFormat('l, d F Y') }}', '{{ substr($jadwal->jam_mulai, 0, 5) }}', '{{ addslashes($jadwal->pegawai->nama_pegawai ?? Auth::user()->nama_pegawai ?? 'Pembimbing Kemasyarakatan') }}', '{{ addslashes($jadwal->keterangan ?? '') }}')">
+                                    <img src="{{ asset('assets/images/hubungi_klien.svg') }}" alt="Hubungi">
+                                    <span>Hubungi Klien</span>
+                                </button>
+                            </td>
                             <td class="text-center" style="text-align: center;">
                                 <span class="{{ $statusClass }}">
                                     ● {{ $displayStatus }}
                                 </span>
                             </td>
                             <td class="text-center" style="text-align: center;">
-                                <div class="d-inline-flex gap-1 align-items-center">
+                                <div class="d-inline-flex gap-1 align-items-center justify-content-center">
                                     <button class="btn-action-square" title="Detail Jadwal" onclick="showDetailJadwal({{ $jadwal->id_jadwal_bimbingan }})">
                                         <img src="{{ asset('assets/images/detail.svg') }}" alt="Detail">
                                     </button>
@@ -144,6 +149,10 @@
                     </button>
                 </div>
                 <div class="d-flex gap-2">
+                    <button type="button" class="btn-hubungi-klien" id="detail_jadwal_btn_wa">
+                        <img src="{{ asset('assets/images/hubungi_klien.svg') }}" alt="Hubungi">
+                        <span>Hubungi Klien</span>
+                    </button>
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Tutup</button>
                     <button type="button" class="btn btn-figma-save" id="detail_jadwal_btn_edit">
                         <i class="bi bi-pencil-square me-1"></i> Edit Jadwal
@@ -425,7 +434,13 @@
                     </div>
                     <div class="col-md-6">
                         <div class="form-label-figma">Nomor Telepon Klien</div>
-                        <div class="fw-medium text-dark">${data.klien && data.klien.telepon ? data.klien.telepon : '-'}</div>
+                        <div class="d-flex align-items-center gap-2 mt-1">
+                            <span class="fw-medium text-dark">${data.klien && data.klien.telepon ? data.klien.telepon : '-'}</span>
+                            <button type="button" class="btn-hubungi-klien py-1 px-2" style="height: 28px; font-size: 0.76rem;" onclick="hubungiKlien('${(data.klien ? data.klien.nama_klien : '-').replace(/'/g, "\\'")}', '${(data.klien && data.klien.telepon ? data.klien.telepon : '').replace(/'/g, "\\'")}', '${(res.formatted_date || '').replace(/'/g, "\\'")}', '${data.jam_mulai ? data.jam_mulai.substring(0, 5) : ''}', '${(data.pegawai ? data.pegawai.nama_pegawai : '').replace(/'/g, "\\'")}', '${(data.keterangan || '').replace(/'/g, "\\'")}')">
+                                <img src="{{ asset('assets/images/hubungi_klien.svg') }}" alt="Hubungi">
+                                <span>Hubungi</span>
+                            </button>
+                        </div>
                     </div>
                     <div class="col-md-6">
                         <div class="form-label-figma">Nama Pembimbing</div>
@@ -460,6 +475,20 @@
                 modal.hide();
                 showEditJadwal(data.id_jadwal_bimbingan);
             };
+
+            const btnDetailWA = document.getElementById('detail_jadwal_btn_wa');
+            if (btnDetailWA) {
+                btnDetailWA.onclick = function() {
+                    hubungiKlien(
+                        data.klien ? data.klien.nama_klien : '-',
+                        data.klien && data.klien.telepon ? data.klien.telepon : '',
+                        res.formatted_date || (res.tgl_bimbingan_ymd || ''),
+                        data.jam_mulai ? data.jam_mulai.substring(0, 5) : '',
+                        data.pegawai ? data.pegawai.nama_pegawai : 'Pembimbing Kemasyarakatan',
+                        data.keterangan || ''
+                    );
+                };
+            }
         });
     }
 
@@ -708,5 +737,38 @@
             });
         }
     });
+
+    // ==========================================
+    // Hubungi Klien Langsung via WhatsApp
+    // ==========================================
+    function hubungiKlien(namaKlien, telepon, tgl, jam, namaPK, keterangan) {
+        if (!telepon || telepon === '-' || telepon.trim() === '') {
+            alert('Nomor telepon klien belum tersedia.');
+            return;
+        }
+
+        // Format nomor ke format internasional WhatsApp (62)
+        let noHp = telepon.replace(/[^0-9]/g, '');
+        if (noHp.startsWith('0')) {
+            noHp = '62' + noHp.substring(1);
+        } else if (noHp.startsWith('8')) {
+            noHp = '62' + noHp;
+        }
+
+        // Susun template pesan pengingat jadwal bimbingan
+        let pesan = `Halo Bpk/Ibu/Sdr ${namaKlien},
+
+Mengingatkan kembali bahwa Anda memiliki agenda bimbingan/wajib lapor di Balai Pemasyarakatan (Bapas) Kelas I Banjarmasin dengan rincian:
+- Tanggal     : ${tgl}
+- Pukul       : ${jam} WITA
+- Pembimbing  : ${namaPK || 'Pembimbing Kemasyarakatan'}
+- Keterangan  : ${keterangan || 'Bimbingan rutin wajib lapor'}
+
+Mohon hadir tepat waktu dan membawa kelengkapan administrasi yang diperlukan.
+Terima kasih.`;
+
+        // Langsung buka WhatsApp di tab baru
+        window.open(`https://wa.me/${noHp}?text=${encodeURIComponent(pesan)}`, '_blank');
+    }
 </script>
 @endsection

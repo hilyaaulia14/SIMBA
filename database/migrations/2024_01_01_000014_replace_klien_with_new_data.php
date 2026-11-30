@@ -110,11 +110,24 @@ return new class extends Migration
             ],
         ];
 
+        $phones = [
+            '0812-5012-3456',
+            '0852-4890-1122',
+            '0821-5432-8765',
+            '0813-4987-6543',
+            '0878-1234-5678',
+            '0857-5544-3322',
+            '0822-5111-2233',
+            '0819-3322-1100',
+            '0853-4455-6677',
+            '0812-5566-7788',
+        ];
+
         $rows = [];
         foreach ($clients as $index => $client) {
             $timestamp = $baseTime->copy()->subSeconds($index);
             $rows[] = array_merge($client, [
-                'telepon' => null,
+                'telepon' => $phones[$index % count($phones)],
                 'tgl_lahir' => null,
                 'jam_mulai' => null,
                 'keterangan' => null,

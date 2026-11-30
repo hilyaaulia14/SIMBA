@@ -122,6 +122,13 @@ class KlienController extends Controller
             'alamat.required' => 'Alamat lengkap wajib diisi.',
         ]);
 
+        if (!empty($validated['telepon'])) {
+            $cleanDigits = preg_replace('/[^0-9]/', '', $validated['telepon']);
+            if (!empty($cleanDigits)) {
+                $validated['telepon'] = implode('-', str_split($cleanDigits, 4));
+            }
+        }
+
         Klien::create($validated);
 
         return redirect()->route('pk.klien.index')->with('success', 'Data Klien Pemasyarakatan berhasil didaftarkan.');
@@ -176,6 +183,13 @@ class KlienController extends Controller
             'jenis_kelamin.in' => 'Pilihan jenis kelamin tidak valid.',
             'alamat.required' => 'Alamat lengkap wajib diisi.',
         ]);
+
+        if (!empty($validated['telepon'])) {
+            $cleanDigits = preg_replace('/[^0-9]/', '', $validated['telepon']);
+            if (!empty($cleanDigits)) {
+                $validated['telepon'] = implode('-', str_split($cleanDigits, 4));
+            }
+        }
 
         $klien->update($validated);
 
