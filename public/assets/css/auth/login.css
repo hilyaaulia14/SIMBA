@@ -1,0 +1,257 @@
+* {
+    font-family: 'Poppins', sans-serif !important;
+    box-sizing: border-box;
+}
+
+:root {
+    --simba-navy: #102A45;
+    --simba-navy-hover: #193D64;
+    --simba-bg: #EEF2F6;
+    --simba-border: #CBD5E1;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--simba-bg);
+    min-height: 100vh;
+    font-weight: 500;
+}
+
+/* Selain judul, semua tulisan menggunakan medium (500) */
+p, span, a, label, input, select, textarea, button, small, .badge, .form-control {
+    font-weight: 500;
+}
+
+.login-split-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* Left Half Banner */
+.login-left-banner {
+    flex: 1.05;
+    background-color: var(--simba-navy);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4.5rem 3rem 3rem;
+    position: relative;
+}
+
+.banner-center-content {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.banner-logos img {
+    height: 68px;
+    width: auto;
+    object-fit: contain;
+}
+
+.banner-divider-line {
+    width: 2px;
+    height: 60px;
+    background-color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+.banner-text-title {
+    font-size: 1.5rem;
+    font-weight: 400 !important;
+    color: #FFFFFF !important;
+    line-height: 1.25;
+}
+
+.banner-text-sub {
+    font-size: 1.4rem;
+    font-weight: 400 !important;
+    color: #FFFFFF !important;
+    line-height: 1.25;
+}
+
+.banner-quote {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
+    font-weight: normal;
+    text-align: center;
+    letter-spacing: 0.2px;
+}
+
+/* Right Half Form */
+.login-right-form {
+    flex: 1;
+    background-color: var(--simba-bg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 4rem;
+}
+
+.login-form-box {
+    width: 100%;
+    max-width: 440px;
+}
+
+.login-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--simba-navy);
+    margin-bottom: 0.5rem;
+}
+
+.login-subtitle {
+    font-size: 0.88rem;
+    color: #334155;
+    line-height: 1.5;
+    margin-bottom: 1.75rem;
+}
+
+.role-section-label {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--simba-navy);
+    margin-bottom: 0.75rem;
+}
+
+.role-selector-grid {
+    display: flex;
+    gap: 1.25rem;
+    margin-bottom: 1.75rem;
+}
+
+.role-card-item {
+    flex: 1;
+    background-color: #FFFFFF;
+    border: 1.5px solid var(--simba-border);
+    border-radius: 10px;
+    padding: 1.25rem 0.75rem 0.85rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+    box-shadow: none !important;
+}
+
+.role-card-item:hover {
+    border-color: #94A3B8;
+}
+
+.role-card-item.active {
+    border-color: var(--simba-navy);
+    border-width: 2px;
+    background-color: #FFFFFF;
+    box-shadow: none !important;
+}
+
+.role-icon-box {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+}
+
+.role-card-name {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--simba-navy);
+}
+
+.form-label-figma {
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--simba-navy);
+    margin-bottom: 0.4rem;
+}
+
+.form-control-figma {
+    border-radius: 8px !important;
+    border: 1.5px solid var(--simba-border) !important;
+    padding: 0.75rem 1.15rem !important;
+    font-size: 0.88rem !important;
+    color: #1E293B !important;
+    background-color: #FFFFFF !important;
+}
+
+.form-control-figma:focus {
+    border-color: var(--simba-navy) !important;
+    box-shadow: 0 0 0 2px rgba(16, 42, 69, 0.1) !important;
+}
+
+.btn-simba-login {
+    background-color: var(--simba-navy);
+    color: #FFFFFF;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 0.85rem 1.5rem;
+    border-radius: 8px;
+    border: none;
+    width: 100%;
+    transition: all 0.2s ease;
+    margin-top: 1rem;
+}
+
+.btn-simba-login:hover {
+    background-color: var(--simba-navy-hover);
+    color: #FFFFFF;
+}
+
+.btn-toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #64748B;
+    padding: 4px 8px;
+    cursor: pointer;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: color 0.15s ease;
+}
+
+.btn-toggle-password:hover {
+    color: var(--simba-navy);
+}
+
+.form-check-input:checked {
+    background-color: var(--simba-navy) !important;
+    border-color: var(--simba-navy) !important;
+}
+
+.form-check-input:focus {
+    border-color: var(--simba-navy) !important;
+    box-shadow: 0 0 0 2px rgba(16, 42, 69, 0.15) !important;
+}
+
+.login-footer-text {
+    text-align: center;
+    font-size: 0.76rem;
+    color: #64748B;
+    margin-top: 3.5rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 991.98px) {
+    .login-split-container {
+        flex-direction: column;
+    }
+    .login-left-banner {
+        padding: 3rem 1.5rem;
+    }
+    .login-right-form {
+        padding: 3rem 1.5rem;
+    }
+}

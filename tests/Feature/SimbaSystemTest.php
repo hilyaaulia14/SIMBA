@@ -478,7 +478,11 @@ class SimbaSystemTest extends TestCase
     {
         $response = $this->actingAs($this->pk)->get('/pk/kehadiran?page=1');
         $response->assertStatus(200);
-        $response->assertSee('border-bottom-left-radius: 24px', false);
+        $response->assertSee('assets/css/layouts/app.css', false);
+        $this->assertStringContainsString(
+            'border-bottom-left-radius: 24px',
+            file_get_contents(public_path('assets/css/layouts/app.css'))
+        );
         $response->assertSee('class="pagination"', false);
         $response->assertDontSee('pagination.previous');
         $response->assertSee('Bukti Kehadiran');
