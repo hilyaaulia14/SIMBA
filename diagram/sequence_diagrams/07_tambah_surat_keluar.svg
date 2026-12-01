@@ -1,70 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 940" width="1250" height="940" style="background-color: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 940" width="1280" height="940" style="background-color: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
 <defs>
-      <marker id="arrow-block-right" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#000000" stroke="#000000" stroke-width="1" />
-      </marker>
-      <marker id="arrow-open-right" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-        <path d="M 1 1.5 L 8 5 L 1 8.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-      </marker>
-    </defs>
-<rect width="1250" height="940" fill="#ffffff" />
-<rect x="30.0" y="20.0" width="1180.0" height="880.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<polygon points="30.0,20.0 380.0,20.0 392.0,50.0 30.0,50.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="42.0" y="39.0" font-size="12" font-weight="bold" fill="#000000">sd Sequence Diagram Tambah Surat Keluar &amp; Upload PDF (Create)</text>
+  <marker id="arrow-block-right" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#000000" stroke="#000000" stroke-width="1" />
+  </marker>
+  <marker id="arrow-open-right" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M 1 1.5 L 8 5 L 1 8.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  </marker>
+</defs>
+<rect width="1280" height="940" fill="#ffffff" />
+<rect x="20.0" y="20.0" width="1240.0" height="880.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<polygon points="20.0,20.0 492.0,20.0 504.0,50.0 20.0,50.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="32.0" y="39.0" font-size="12" font-weight="bold" fill="#000000">sd Sequence Diagram Tambah Surat Keluar &amp; Upload PDF (Create)</text>
 <rect x="310.0" y="100.0" width="150.0" height="40" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="385.0" y="117.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">Modal Form Surat Keluar</text>
 <text x="385.0" y="132.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">(View)</text>
-<line x1="385.0" y1="140.0" x2="385.0" y2="880.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" />
+<line x1="385.0" y1="140.0" x2="385.0" y2="870.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" />
 <rect x="570.0" y="100.0" width="160.0" height="40" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="650.0" y="117.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">SuratKeluarController</text>
 <text x="650.0" y="132.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">(Sistem)</text>
-<line x1="650.0" y1="140.0" x2="650.0" y2="880.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" />
+<line x1="650.0" y1="140.0" x2="650.0" y2="870.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" />
 <rect x="830.0" y="100.0" width="150.0" height="40" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="905.0" y="117.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">Storage Disk</text>
 <text x="905.0" y="132.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">(/storage/surat_keluar)</text>
-<line x1="905.0" y1="140.0" x2="905.0" y2="880.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" />
+<line x1="905.0" y1="140.0" x2="905.0" y2="870.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" />
 <rect x="1060.0" y="100.0" width="140.0" height="40" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="1130.0" y="117.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">Database MySQL</text>
 <text x="1130.0" y="132.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">(Tabel surat_keluar)</text>
-<line x1="1130.0" y1="140.0" x2="1130.0" y2="880.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" />
-<circle cx="115.0" cy="94.0" r="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<line x1="115.0" y1="106.0" x2="115.0" y2="135.0" stroke="#000000" stroke-width="1.5" />
-<line x1="95.0" y1="116.0" x2="135.0" y2="116.0" stroke="#000000" stroke-width="1.5" />
-<line x1="115.0" y1="135.0" x2="99.0" y2="165.0" stroke="#000000" stroke-width="1.5" />
-<line x1="115.0" y1="135.0" x2="131.0" y2="165.0" stroke="#000000" stroke-width="1.5" />
-<text x="115.0" y="182.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">Admin /</text>
-<text x="115.0" y="196.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">Bagian Umum</text>
-<line x1="115.0" y1="206.0" x2="115.0" y2="880.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" />
+<line x1="1130.0" y1="140.0" x2="1130.0" y2="870.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" />
+<circle cx="115.0" cy="90.0" r="11" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<line x1="115.0" y1="101.0" x2="115.0" y2="128.0" stroke="#000000" stroke-width="1.5" />
+<line x1="97.0" y1="110.0" x2="133.0" y2="110.0" stroke="#000000" stroke-width="1.5" />
+<line x1="115.0" y1="128.0" x2="100.0" y2="154.0" stroke="#000000" stroke-width="1.5" />
+<line x1="115.0" y1="128.0" x2="130.0" y2="154.0" stroke="#000000" stroke-width="1.5" />
+<text x="115.0" y="170.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">Admin /</text>
+<text x="115.0" y="183.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle">Bagian Umum</text>
+<line x1="115.0" y1="205.0" x2="115.0" y2="870.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" />
 <rect x="110.0" y="210.0" width="10.0" height="580.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <rect x="380.0" y="230.0" width="10.0" height="540.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <rect x="645.0" y="270.0" width="10.0" height="480.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <rect x="900.0" y="390.0" width="10.0" height="120.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <rect x="1125.0" y="530.0" width="10.0" height="150.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <line x1="120.0" y1="230.0" x2="380.0" y2="230.0" stroke="#000000" stroke-width="1.5"  marker-end="url(#arrow-block-right)" />
-<rect x="125.0" y="212.0" width="250.0" height="16" fill="#ffffff" />
-<text x="250.0" y="224.0" font-size="11" font-weight="normal" fill="#000000" text-anchor="middle">1. Isi Form (No Surat, Tujuan Surat, Tgl Keluar, Perihal, Lampiran) &amp; Upload Dokumen PDF</text>
+<rect x="135.0" y="187.0" width="230.0" height="41" fill="#ffffff" />
+<text x="250.0" y="198.0" font-size="11" fill="#000000" text-anchor="middle">1. Isi Form (No Surat, Tujuan Surat, Tgl</text>
+<text x="250.0" y="211.0" font-size="11" fill="#000000" text-anchor="middle">Keluar, Perihal, Lampiran) &amp; Upload</text>
+<text x="250.0" y="224.0" font-size="11" fill="#000000" text-anchor="middle">Dokumen PDF</text>
 <line x1="390.0" y1="270.0" x2="645.0" y2="270.0" stroke="#000000" stroke-width="1.5"  marker-end="url(#arrow-block-right)" />
-<rect x="426.0" y="252.0" width="183.0" height="16" fill="#ffffff" />
-<text x="517.5" y="264.0" font-size="11" font-weight="normal" fill="#000000" text-anchor="middle">2. store(Request $request)</text>
-<path d="M 655.0 300.0 L 695.0 300.0 L 695.0 330.0 L 655.0 330.0" fill="none" stroke="#000000" stroke-width="1.5"  marker-end="url(#arrow-block-right)" />
-<rect x="701.0" y="307.0" width="363.0" height="16" fill="#ffffff" />
-<text x="705.0" y="319.0" font-size="11" font-weight="normal" fill="#000000">3. Validasi Kelengkapan Field &amp; Ekstensi PDF (Max 2MB)</text>
+<rect x="441.7" y="253.0" width="151.6" height="15" fill="#ffffff" />
+<text x="517.5" y="264.0" font-size="11" fill="#000000" text-anchor="middle">2. store(Request $request)</text>
+<path d="M 655.0 300.0 L 693.0 300.0 L 693.0 335.0 L 655.0 335.0" fill="none" stroke="#000000" stroke-width="1.5"  marker-end="url(#arrow-block-right)" />
+<rect x="697.0" y="301.5" width="196.0" height="32" fill="#ffffff" />
+<text x="701.0" y="314.5" font-size="11" fill="#000000">3. Validasi Kelengkapan Field &amp;</text>
+<text x="701.0" y="328.5" font-size="11" fill="#000000">Ekstensi PDF (Max 2MB)</text>
 <line x1="655.0" y1="390.0" x2="900.0" y2="390.0" stroke="#000000" stroke-width="1.5"  marker-end="url(#arrow-block-right)" />
-<rect x="660.0" y="372.0" width="235.0" height="16" fill="#ffffff" />
-<text x="777.5" y="384.0" font-size="11" font-weight="normal" fill="#000000" text-anchor="middle">4. storeFile(file_pdf, &quot;storage/surat_keluar&quot;)</text>
+<rect x="710.1" y="360.0" width="134.79999999999998" height="28" fill="#ffffff" />
+<text x="777.5" y="371.0" font-size="11" fill="#000000" text-anchor="middle">4. storeFile(file_pdf,</text>
+<text x="777.5" y="384.0" font-size="11" fill="#000000" text-anchor="middle">&quot;storage/surat_keluar&quot;)</text>
 <line x1="900.0" y1="450.0" x2="655.0" y2="450.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arrow-open-right)" />
-<rect x="660.0" y="432.0" width="235.0" height="16" fill="#ffffff" />
-<text x="777.5" y="444.0" font-size="11" font-weight="normal" fill="#000000" text-anchor="middle">5. Return $filePath (storage/surat_keluar/sk_01.pdf)</text>
+<rect x="684.9" y="420.0" width="185.2" height="28" fill="#ffffff" />
+<text x="777.5" y="431.0" font-size="11" fill="#000000" text-anchor="middle">5. Return $filePath</text>
+<text x="777.5" y="444.0" font-size="11" fill="#000000" text-anchor="middle">(storage/surat_keluar/sk_01.pdf)</text>
 <line x1="655.0" y1="530.0" x2="1125.0" y2="530.0" stroke="#000000" stroke-width="1.5"  marker-end="url(#arrow-block-right)" />
-<rect x="660.0" y="512.0" width="460.0" height="16" fill="#ffffff" />
-<text x="890.0" y="524.0" font-size="11" font-weight="normal" fill="#000000" text-anchor="middle">6. INSERT INTO surat_keluar (id_surat, no_surat, tujuan_surat, tgl_keluar, perihal, lampiran, keterangan, upload_dokumen)</text>
+<rect x="679.8" y="500.0" width="420.4" height="28" fill="#ffffff" />
+<text x="890.0" y="511.0" font-size="11" fill="#000000" text-anchor="middle">6. INSERT INTO surat_keluar (id_surat, no_surat, tujuan_surat, tgl_keluar,</text>
+<text x="890.0" y="524.0" font-size="11" fill="#000000" text-anchor="middle">perihal, lampiran, keterangan, upload_dokumen)</text>
 <line x1="1125.0" y1="600.0" x2="655.0" y2="600.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arrow-open-right)" />
-<rect x="727.0" y="582.0" width="326.0" height="16" fill="#ffffff" />
-<text x="890.0" y="594.0" font-size="11" font-weight="normal" fill="#000000" text-anchor="middle">7. Return Status: Success (ID Surat Keluar Baru)</text>
+<rect x="752.6" y="583.0" width="274.79999999999995" height="15" fill="#ffffff" />
+<text x="890.0" y="594.0" font-size="11" fill="#000000" text-anchor="middle">7. Return Status: Success (ID Surat Keluar Baru)</text>
 <line x1="645.0" y1="650.0" x2="390.0" y2="650.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arrow-open-right)" />
-<rect x="395.0" y="632.0" width="245.0" height="16" fill="#ffffff" />
-<text x="517.5" y="644.0" font-size="11" font-weight="normal" fill="#000000" text-anchor="middle">8. Response: JSON Success / Redirect with Flash Message</text>
+<rect x="399.7" y="620.0" width="235.6" height="28" fill="#ffffff" />
+<text x="517.5" y="631.0" font-size="11" fill="#000000" text-anchor="middle">8. Response: JSON Success / Redirect with</text>
+<text x="517.5" y="644.0" font-size="11" fill="#000000" text-anchor="middle">Flash Message</text>
 <line x1="380.0" y1="710.0" x2="120.0" y2="710.0" stroke="#000000" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#arrow-open-right)" />
-<rect x="125.0" y="692.0" width="250.0" height="16" fill="#ffffff" />
-<text x="250.0" y="704.0" font-size="11" font-weight="normal" fill="#000000" text-anchor="middle">9. Tutup Modal, Perbarui Tabel Surat Keluar, &amp; Tampilkan Toast Sukses</text>
+<rect x="146.2" y="680.0" width="207.6" height="28" fill="#ffffff" />
+<text x="250.0" y="691.0" font-size="11" fill="#000000" text-anchor="middle">9. Tutup Modal, Perbarui Tabel Surat</text>
+<text x="250.0" y="704.0" font-size="11" fill="#000000" text-anchor="middle">Keluar, &amp; Tampilkan Toast Sukses</text>
 </svg>

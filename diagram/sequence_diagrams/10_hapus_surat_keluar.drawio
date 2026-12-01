@@ -1,0 +1,121 @@
+<mxfile host="65bd71144e">
+    <diagram id="tab_seq_sk_delete" name="10. Sequence Hapus Surat Keluar">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="f_sk_del" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=493;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Hapus Surat Keluar &amp; Berkas Terkait (Delete)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="act_sk_del" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#10;Bagian Umum" vertex="1">
+                    <mxGeometry height="90" width="50" x="90" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="line_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="665" width="10" x="110" y="205" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_ui_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel &amp; Modal Konfirmasi&#10;(View)" vertex="1">
+                    <mxGeometry height="770" width="160" x="310" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_ctrl_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratKeluarController&#10;(Sistem)" vertex="1">
+                    <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_db_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel surat_keluar)" vertex="1">
+                    <mxGeometry height="770" width="150" x="830" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_store_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(/storage/surat_keluar)" vertex="1">
+                    <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_u_sk_del" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="560" width="10" x="110" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_v_sk_del" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="520" width="10" x="385" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_c_sk_del" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="380" width="10" x="645" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_d_sk_del1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="80" width="10" x="900" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_d_sk_del2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="90" width="10" x="900" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_s_sk_del" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="90" width="10" x="1125" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="m_skd1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="1. Klik Tombol &quot;Hapus&quot; pada baris surat keluar">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="120" y="230" as="sourcePoint"/>
+                        <mxPoint x="385" y="230" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd2" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="2. Tampilkan Modal Dialog Konfirmasi: &quot;Yakin Hapus Surat Keluar Ini?&quot;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="385" y="270" as="sourcePoint"/>
+                        <mxPoint x="120" y="270" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd3" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="3. Klik Tombol &quot;Ya, Hapus&quot;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="120" y="320" as="sourcePoint"/>
+                        <mxPoint x="385" y="320" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd4" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="4. destroy($id)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="395" y="340" as="sourcePoint"/>
+                        <mxPoint x="645" y="340" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd5" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="5. SELECT upload_dokumen FROM surat_keluar WHERE id_surat_keluar = $id">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="655" y="370" as="sourcePoint"/>
+                        <mxPoint x="900" y="370" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd6" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="6. Return $filePath berkas scan PDF">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="900" y="420" as="sourcePoint"/>
+                        <mxPoint x="655" y="420" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd7" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="7. Storage::delete($filePath) - Hapus File Fisik PDF dari Server">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="655" y="470" as="sourcePoint"/>
+                        <mxPoint x="1125" y="470" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd8" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="8. Return Status: File Deleted Successfully">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1125" y="520" as="sourcePoint"/>
+                        <mxPoint x="655" y="520" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="9. DELETE FROM surat_keluar WHERE id_surat_keluar = $id">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="655" y="560" as="sourcePoint"/>
+                        <mxPoint x="900" y="560" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="10. Return Status: Record Deleted">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="900" y="610" as="sourcePoint"/>
+                        <mxPoint x="655" y="610" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd11" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="11. Response: Success (JSON / Redirect with Flash Message)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="645" y="650" as="sourcePoint"/>
+                        <mxPoint x="395" y="650" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skd12" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="12. Hapus Baris dari Tabel &amp; Tampilkan Toast &quot;Surat Keluar Berhasil Dihapus&quot;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="385" y="710" as="sourcePoint"/>
+                        <mxPoint x="120" y="710" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

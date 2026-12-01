@@ -1,0 +1,105 @@
+<mxfile host="65bd71144e">
+    <diagram id="tab_seq_sm" name="2. Sequence Tambah Surat Masuk">
+        <mxGraphModel dx="1263" dy="940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="frame_seq2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=402;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Tambah Surat Masuk &amp; Upload PDF" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="act_user2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#10;Bagian Umum" vertex="1">
+                    <mxGeometry height="90" width="50" x="90" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="line_user2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="665" x="110" y="205" as="geometry" width="10"/>
+                </mxCell>
+                <mxCell id="ll_ui_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Form Surat&#10;(View)" vertex="1">
+                    <mxGeometry height="770" width="140" x="310" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_ctrl_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratMasukController&#10;(Sistem)" vertex="1">
+                    <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_store_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(/storage/surat)" vertex="1">
+                    <mxGeometry height="770" width="140" x="830" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_db_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel surat_masuk)" vertex="1">
+                    <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_u2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="580" width="10" x="110" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_f2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="540" width="10" x="375" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_c2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="480" width="10" x="645" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_s2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="120" width="10" x="895" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_d2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="150" width="10" x="1125" y="530" as="geometry"/>
+                </mxCell>
+                <mxCell id="msg_114" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="1. Isi Form (No Surat, Asal, Tgl Masuk, Tgl Diterima, Perihal, Lampiran) &amp; Upload PDF">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="120" y="230" as="sourcePoint"/>
+                        <mxPoint x="375" y="230" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_115" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="2. store(Request $request)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="385" y="270" as="sourcePoint"/>
+                        <mxPoint x="645" y="270" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_116" edge="1" parent="1" style="html=1;verticalAlign=middle;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;orthogonalLoop=1;jettySize=auto;labelPosition=right;align=left;labelBackgroundColor=#ffffff;" value="3. Validasi Data &amp; Ekstensi PDF (Max 2MB)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="655" y="300" as="sourcePoint"/>
+                        <mxPoint x="655" y="335" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="693" y="300"/>
+                            <mxPoint x="693" y="335"/>
+                        </Array>
+                        <mxPoint x="8" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_117" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="4. storeFile(file_pdf, &quot;storage/surat&quot;)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="655" y="390" as="sourcePoint"/>
+                        <mxPoint x="895" y="390" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_118" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="5. Return $filePath (storage/surat/scan_01.pdf)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="895" y="450" as="sourcePoint"/>
+                        <mxPoint x="655" y="450" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_119" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="6. INSERT INTO surat_masuk (id_surat, no_surat, asal_surat, tgl_masuk, tgl_diterima, tujuan, perihal, lampiran, keterangan, upload_dokumen)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="655" y="530" as="sourcePoint"/>
+                        <mxPoint x="1125" y="530" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_120" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="7. Return Status: Success">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1125" y="600" as="sourcePoint"/>
+                        <mxPoint x="655" y="600" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_121" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="8. Response: JSON Success / Redirect with Flash Message">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="645" y="650" as="sourcePoint"/>
+                        <mxPoint x="385" y="650" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_122" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="9. Tutup Modal, Perbarui Tabel, &amp; Tampilkan Toast Sukses">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="375" y="710" as="sourcePoint"/>
+                        <mxPoint x="120" y="710" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

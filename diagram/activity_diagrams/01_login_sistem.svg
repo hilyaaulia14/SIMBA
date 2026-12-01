@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910.0 1040.0" width="910.0" height="1040.0" style="background-color: #ffffff; font-family: Arial, Helvetica, sans-serif;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920.0 1050.0" width="920.0" height="1050.0" style="background-color: #ffffff; font-family: Arial, Helvetica, sans-serif;">
 <defs>
-
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#000000" />
-    </marker>
-    
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#000000" />
+  </marker>
 </defs>
-<rect width="910.0" height="1040.0" fill="#ffffff" />
+<rect width="920.0" height="1050.0" fill="#ffffff" />
 <rect x="30.0" y="20.0" width="850.0" height="980.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<polygon points="30.0,20.0 450.0,20.0 462.0,50.0 30.0,50.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<polygon points="30.0,20.0 460.0,20.0 472.0,50.0 30.0,50.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="42.0" y="39.0" font-size="12" font-weight="bold" fill="#000000">act Activity Diagram Autentikasi / Login Sistem SIMBA</text>
 <rect x="50.0" y="60.0" width="390.0" height="32" fill="#f8f9fa" stroke="#000000" stroke-width="1.5" />
 <rect x="50.0" y="92.0" width="390.0" height="888.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
@@ -17,61 +15,58 @@
 <rect x="440.0" y="92.0" width="420.0" height="888.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="650.0" y="80.0" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Sistem SIMBA</text>
 <path d="M 245.0 135.0 L 245.0 170.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 245.0 215.0 L 245.0 192.5 L 650.0 192.5 L 650.0 170.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 650.0 215.0 L 650.0 230.0 L 245.0 230.0 L 245.0 260.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 245.0 310.0 L 245.0 350.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 245.0 390.0 L 245.0 369.0 L 650.0 369.0 L 650.0 348.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 650.0 393.0 L 650.0 435.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 365.0 193.0 L 530.0 193.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 216.0 L 650.0 238.0 L 245.0 238.0 L 245.0 260.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 245.0 310.0 L 245.0 348.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 330.0 371.0 L 530.0 371.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 394.0 L 650.0 435.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
 <path d="M 650.0 485.0 L 650.0 525.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<rect x="628.5" y="495.0" width="59" height="15" fill="#ffffff" />
-<text x="658.0" y="505.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Tidak]</text>
-<path d="M 650.0 570.0 L 90.0 547.0 L 90.0 285.0 L 245.0 260.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 695.0 460.0 L 795.0 460.0 L 795.0 635.0 L 650.0 610.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<rect x="726.0" y="443.0" width="38" height="15" fill="#ffffff" />
-<text x="745.0" y="453.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Ya]</text>
-<path d="M 650.0 660.0 L 555.0 635.0 L 555.0 700.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<rect x="573.0" y="630.5" width="59" height="15" fill="#ffffff" />
-<text x="602.5" y="640.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Admin]</text>
-<path d="M 650.0 660.0 L 755.0 635.0 L 755.0 700.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<rect x="683.5" y="630.5" width="38" height="15" fill="#ffffff" />
-<text x="702.5" y="640.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[PK]</text>
-<path d="M 555.0 750.0 L 555.0 790.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 755.0 750.0 L 755.0 790.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<rect x="0" y="0" width="0" height="0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="0.0" y="0.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central"></text>
-<rect x="0" y="0" width="0" height="0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="0.0" y="0.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central"></text>
+<rect x="646.25" y="497.0" width="55.5" height="15" fill="#ffffff" />
+<text x="674.0" y="505.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Tidak]</text>
+<path d="M 530.0 547.5 L 85.0 547.5 L 85.0 285.0 L 125.0 285.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 695.0 460.0 L 805.0 460.0 L 805.0 635.0 L 695.0 635.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="732.0" y="442.0" width="36.0" height="15" fill="#ffffff" />
+<text x="750.0" y="450.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Ya]</text>
+<path d="M 605.0 635.0 L 545.0 635.0 L 545.0 698.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="523.25" y="658.5" width="55.5" height="15" fill="#ffffff" />
+<text x="551.0" y="666.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Admin]</text>
+<path d="M 695.0 635.0 L 755.0 635.0 L 755.0 698.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="743.0" y="658.5" width="36.0" height="15" fill="#ffffff" />
+<text x="761.0" y="666.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[PK]</text>
+<path d="M 545.0 752.0 L 545.0 792.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 755.0 752.0 L 755.0 792.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
 <circle cx="245.0" cy="120.0" r="15.0" fill="#000000" stroke="#000000" stroke-width="2" />
-<text x="245.0" y="145.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Mulai</text>
-<rect x="125.0" y="170.0" width="240.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="245.0" y="192.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Akses Halaman Login SIMBA</text>
-<rect x="530.0" y="170.0" width="240.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="650.0" y="184.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Form Login</text>
+<text x="265.0" y="120.0" font-size="11" fill="#000000" text-anchor="start" dominant-baseline="central">Mulai</text>
+<rect x="125.0" y="170.0" width="240.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="193.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Akses Halaman Login SIMBA</text>
+<rect x="530.0" y="170.0" width="240.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="185.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Form Login</text>
 <text x="650.0" y="200.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">(Input NIP &amp; Password)</text>
 <rect x="125.0" y="260.0" width="240.0" height="50.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="245.0" y="277.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Masukkan NIP (Username)</text>
-<text x="245.0" y="293.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">dan Kata Sandi (Password)</text>
-<rect x="160.0" y="350.0" width="170.0" height="40.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="245.0" y="370.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Tombol &quot;Masuk&quot;</text>
-<rect x="530.0" y="348.0" width="240.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="650.0" y="370.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Validasi Kredensial NIP &amp; Password</text>
+<text x="245.0" y="277.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Masukkan NIP (Username)</text>
+<text x="245.0" y="292.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">dan Kata Sandi (Password)</text>
+<rect x="160.0" y="348.0" width="170.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="371.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Tombol &quot;Masuk&quot;</text>
+<rect x="530.0" y="348.0" width="240.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="371.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Validasi Kredensial NIP &amp; Password</text>
 <polygon points="650.0,435.0 695.0,460.0 650.0,485.0 605.0,460.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="650.0" y="460.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Valid?</text>
 <rect x="530.0" y="525.0" width="240.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="650.0" y="539.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Pesan Peringatan:</text>
-<text x="650.0" y="555.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">&quot;NIP atau Kata Sandi Salah!&quot;</text>
+<text x="650.0" y="540.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Pesan Peringatan:</text>
+<text x="650.0" y="555.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">&quot;NIP atau Kata Sandi Salah!&quot;</text>
 <polygon points="650.0,610.0 695.0,635.0 650.0,660.0 605.0,635.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="650.0" y="635.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Cek Role</text>
-<rect x="465.0" y="700.0" width="180.0" height="50.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="555.0" y="717.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Arahkan ke Dashboard Admin</text>
-<text x="555.0" y="733.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">(Persuratan &amp; Pengarsipan)</text>
-<rect x="665.0" y="700.0" width="180.0" height="50.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="755.0" y="717.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Arahkan ke Dashboard PK</text>
-<text x="755.0" y="733.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">(3 Metrik: Hari Ini, Minggu Ini, Total Klien)</text>
-<circle cx="555.0" cy="805.0" r="15.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
-<circle cx="555.0" cy="805.0" r="9.75" fill="#000000" stroke="#000000" stroke-width="1" />
-<text x="555.0" y="830.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Selesai</text>
-<circle cx="755.0" cy="805.0" r="15.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
-<circle cx="755.0" cy="805.0" r="9.75" fill="#000000" stroke="#000000" stroke-width="1" />
-<text x="755.0" y="830.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Selesai</text>
+<rect x="450.0" y="698.0" width="190.0" height="54.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="545.0" y="717.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Arahkan ke Dashboard Admin</text>
+<text x="545.0" y="732.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">(Persuratan &amp; Pengarsipan)</text>
+<rect x="660.0" y="698.0" width="190.0" height="54.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="755.0" y="711.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Arahkan ke Dashboard PK</text>
+<text x="755.0" y="725.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">(3 Metrik: Hari Ini,</text>
+<text x="755.0" y="738.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Minggu Ini, Total Klien)</text>
+<circle cx="545.0" cy="807.0" r="15.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+<circle cx="545.0" cy="807.0" r="9.75" fill="#000000" stroke="#000000" stroke-width="1" />
+<text x="545.0" y="834.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Selesai</text>
+<circle cx="755.0" cy="807.0" r="15.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+<circle cx="755.0" cy="807.0" r="9.75" fill="#000000" stroke="#000000" stroke-width="1" />
+<text x="755.0" y="834.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Selesai</text>
 </svg>

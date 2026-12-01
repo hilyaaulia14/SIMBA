@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140.0 960.0" width="1140.0" height="960.0" style="background-color:#ffffff;font-family:Arial,Helvetica,sans-serif;">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#000000" /></marker></defs>
+<rect width="1140.0" height="960.0" fill="#ffffff" />
+<path d="M 580.0 107.0 L 580.0 135.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 580.0 181.0 L 580.0 210.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 580.0 258.0 L 580.0 285.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 505.0 317.5 L 360.0 318.0 L 360.0 385.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="388.2" y="300.75" width="88.60000000000001" height="15" fill="#ffffff" />
+<text x="432.5" y="308.75" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Tambah / Atur</text>
+<path d="M 655.0 317.5 L 830.0 318.0 L 830.0 385.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="701.3" y="300.75" width="82.4" height="15" fill="#ffffff" />
+<text x="742.5" y="308.75" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Edit / Hapus</text>
+<path d="M 360.0 435.0 L 360.0 465.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 360.0 515.0 L 360.0 542.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 300.0 572.0 L 207.0 572.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="234.0" y="555.0" width="39.0" height="15" fill="#ffffff" />
+<text x="253.5" y="563.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Tidak</text>
+<path d="M 119.5 547.0 L 120.0 410.0 L 230.0 410.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="108.95" y="470.5" width="57.6" height="15" fill="#ffffff" />
+<text x="137.75" y="478.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbaiki</text>
+<path d="M 360.0 602.0 L 360.0 638.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="367.8" y="612.0" width="20.4" height="15" fill="#ffffff" />
+<text x="378.0" y="620.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Ya</text>
+<path d="M 360.0 688.0 L 360.0 712.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 360.0 760.0 L 360.0 782.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 830.0 435.0 L 830.0 465.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 830.0 515.0 L 830.0 782.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 360.0 830.0 L 360.0 855.0 L 580.0 855.0 L 580.0 885.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 830.0 830.0 L 830.0 855.0 L 580.0 855.0 L 580.0 885.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<text x="580.0" y="35.0" font-size="14" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">FLOWCHART PENGATURAN KETERSEDIAAN JADWAL BIMBINGAN (PK)</text>
+<rect x="510.0" y="65.0" width="140.0" height="42.0" rx="21.0" ry="21.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+<text x="580.0" y="86.0" font-size="12" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Mulai</text>
+<rect x="435.0" y="135.0" width="290.0" height="46.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="580.0" y="158.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Akses Menu Atur Jadwal &amp; Query Tabel atur_jadwal</text>
+<polygon points="449.0,210.0 725.0,210.0 711.0,258.0 435.0,258.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="580.0" y="227.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Daftar Aturan Jadwal &amp; Form Input</text>
+<text x="580.0" y="241.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">(Filter Hari / Pencarian Klien)</text>
+<polygon points="580.0,285.0 655.0,317.5 580.0,350.0 505.0,317.5" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="580.0" y="317.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Pilih Operasi?</text>
+<polygon points="244.0,385.0 490.0,385.0 476.0,435.0 230.0,435.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="360.0" y="403.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Pilih/Ketik Klien, Hari (Senin-Jumat),</text>
+<text x="360.0" y="417.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Jam Mulai &amp; Opsional Tgl Bimbingan</text>
+<rect x="225.0" y="465.0" width="270.0" height="50.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="360.0" y="483.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Cek Klien Terdaftar di Tabel klien </text>
+<text x="360.0" y="497.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Validasi Jam Mulai (Tanpa Kuota/Jam Selesai)</text>
+<polygon points="360.0,542.0 420.0,572.0 360.0,602.0 300.0,572.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="360.0" y="565.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Klien Ada &amp;</text>
+<text x="360.0" y="579.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Valid?</text>
+<polygon points="46.0,547.0 207.0,547.0 193.0,597.0 32.0,597.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="119.5" y="565.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Error:</text>
+<text x="119.5" y="579.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">&quot;Klien Tidak Ditemukan&quot;</text>
+<rect x="230.0" y="638.0" width="260.0" height="50.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="360.0" y="656.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Simpan/Update Tabel atur_jadwal </text>
+<text x="360.0" y="670.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Sinkronkan jam_mulai pada Tabel klien</text>
+<rect x="225.0" y="712.0" width="270.0" height="48.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="360.0" y="729.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Jika Tgl Bimbingan Diisi, Buat Sesi di</text>
+<text x="360.0" y="743.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tabel jadwal_bimbingan (Status: Terjadwal)</text>
+<polygon points="249.0,782.0 485.0,782.0 471.0,830.0 235.0,830.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="360.0" y="799.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Notifikasi Berhasil </text>
+<text x="360.0" y="813.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbarui Tabel Atur Jadwal</text>
+<polygon points="724.0,385.0 950.0,385.0 936.0,435.0 710.0,435.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="830.0" y="403.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Pilih Baris Aturan Jadwal:</text>
+<text x="830.0" y="417.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Edit (Hari / Jam Mulai) atau Hapus</text>
+<rect x="705.0" y="465.0" width="250.0" height="50.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="830.0" y="483.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Validasi Input (jika Edit) &amp; Update/Hapus</text>
+<text x="830.0" y="497.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Record pada Tabel atur_jadwal &amp; klien</text>
+<polygon points="724.0,782.0 950.0,782.0 936.0,830.0 710.0,830.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="830.0" y="799.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Notifikasi Berhasil </text>
+<text x="830.0" y="813.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbarui Tabel Atur Jadwal</text>
+<rect x="510.0" y="885.0" width="140.0" height="42.0" rx="21.0" ry="21.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+<text x="580.0" y="906.0" font-size="12" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Selesai</text>
+</svg>
