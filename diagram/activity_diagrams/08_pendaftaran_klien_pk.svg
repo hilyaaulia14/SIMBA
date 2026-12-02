@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910.0 1110.0" width="910.0" height="1110.0" style="background-color: #ffffff; font-family: Arial, Helvetica, sans-serif;">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920.0 1120.0" width="920.0" height="1120.0" style="background-color: #ffffff; font-family: Arial, Helvetica, sans-serif;">
 <defs>
-
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#000000" />
-    </marker>
-    
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#000000" />
+  </marker>
 </defs>
-<rect width="910.0" height="1110.0" fill="#ffffff" />
+<rect width="920.0" height="1120.0" fill="#ffffff" />
 <rect x="30.0" y="20.0" width="850.0" height="1050.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<polygon points="30.0,20.0 450.0,20.0 462.0,50.0 30.0,50.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<polygon points="30.0,20.0 460.0,20.0 472.0,50.0 30.0,50.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="42.0" y="39.0" font-size="12" font-weight="bold" fill="#000000">act Activity Diagram Pendaftaran Klien Baru (PK)</text>
 <rect x="50.0" y="60.0" width="390.0" height="32" fill="#f8f9fa" stroke="#000000" stroke-width="1.5" />
 <rect x="50.0" y="92.0" width="390.0" height="958.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
@@ -17,61 +15,62 @@
 <rect x="440.0" y="92.0" width="420.0" height="958.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="650.0" y="80.0" font-size="13" font-weight="bold" fill="#000000" text-anchor="middle">Sistem SIMBA</text>
 <path d="M 245.0 135.0 L 245.0 165.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 245.0 210.0 L 245.0 187.5 L 650.0 187.5 L 650.0 165.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 650.0 210.0 L 650.0 225.0 L 245.0 225.0 L 245.0 250.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 245.0 290.0 L 245.0 269.0 L 650.0 269.0 L 650.0 248.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 650.0 293.0 L 650.0 305.0 L 245.0 305.0 L 245.0 330.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 245.0 385.0 L 245.0 425.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 245.0 465.0 L 245.0 443.5 L 650.0 443.5 L 650.0 422.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<path d="M 650.0 467.0 L 650.0 510.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 365.0 188.0 L 520.0 188.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 211.0 L 650.0 230.0 L 245.0 230.0 L 245.0 248.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 330.0 271.0 L 510.0 271.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 294.0 L 650.0 312.0 L 245.0 312.0 L 245.0 330.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 245.0 385.0 L 245.0 422.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 330.0 445.0 L 520.0 445.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 650.0 468.0 L 650.0 510.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
 <path d="M 650.0 560.0 L 650.0 595.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<rect x="628.5" y="567.5" width="59" height="15" fill="#ffffff" />
-<text x="658.0" y="577.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Tidak]</text>
-<path d="M 650.0 640.0 L 90.0 617.0 L 90.0 357.0 L 245.0 330.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<rect x="330.0" y="611.5" width="80" height="15" fill="#ffffff" />
-<text x="370.0" y="621.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Perbaiki]</text>
-<path d="M 695.0 535.0 L 815.0 535.0 L 815.0 702.0 L 790.0 702.0 L 650.0 680.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<rect x="736.0" y="518.0" width="38" height="15" fill="#ffffff" />
-<text x="755.0" y="528.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Ya]</text>
+<rect x="646.25" y="569.5" width="55.5" height="15" fill="#ffffff" />
+<text x="674.0" y="577.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Tidak]</text>
+<path d="M 510.0 617.5 L 85.0 617.5 L 85.0 357.5 L 105.0 357.5" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="260.0" y="599.5" width="75.0" height="15" fill="#ffffff" />
+<text x="297.5" y="607.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Perbaiki]</text>
+<path d="M 695.0 535.0 L 815.0 535.0 L 815.0 702.5 L 790.0 702.5" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="737.0" y="517.0" width="36.0" height="15" fill="#ffffff" />
+<text x="755.0" y="525.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">[Ya]</text>
 <path d="M 650.0 725.0 L 650.0 765.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
 <path d="M 650.0 810.0 L 650.0 850.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
 <path d="M 650.0 895.0 L 650.0 930.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
-<rect x="0" y="0" width="0" height="0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="0.0" y="0.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central"></text>
-<rect x="0" y="0" width="0" height="0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="0.0" y="0.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central"></text>
 <circle cx="245.0" cy="120.0" r="15.0" fill="#000000" stroke="#000000" stroke-width="2" />
-<text x="245.0" y="145.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Mulai</text>
-<rect x="125.0" y="165.0" width="240.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="245.0" y="187.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Akses Menu &quot;Data Klien&quot;</text>
-<rect x="520.0" y="165.0" width="260.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="650.0" y="179.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Tabel Data Klien</text>
+<text x="265.0" y="120.0" font-size="11" fill="#000000" text-anchor="start" dominant-baseline="central">Mulai</text>
+<rect x="125.0" y="165.0" width="240.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="188.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Akses Menu &quot;Data Klien&quot;</text>
+<rect x="520.0" y="165.0" width="260.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="180.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Tabel Data Klien</text>
 <text x="650.0" y="195.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">&amp; Tombol &quot;Tambah Klien&quot;</text>
-<rect x="160.0" y="250.0" width="170.0" height="40.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="245.0" y="270.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Tombol &quot;Tambah Klien&quot;</text>
-<rect x="510.0" y="248.0" width="280.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="650.0" y="262.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Formulir Pendaftaran</text>
+<rect x="160.0" y="248.0" width="170.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="263.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Tombol &quot;Tambah</text>
+<text x="245.0" y="278.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klien&quot;</text>
+<rect x="510.0" y="248.0" width="280.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="263.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Formulir Pendaftaran</text>
 <text x="650.0" y="278.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klien Pemasyarakatan Baru</text>
-<rect x="125.0" y="330.0" width="240.0" height="55.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="245.0" y="349.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Isi Data Klien Lengkap Sesuai ERD</text>
-<text x="245.0" y="365.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">(Nama, No Reg, UPT, Telepon, Jenis Bimbingan, dsb)</text>
-<rect x="160.0" y="425.0" width="170.0" height="40.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="245.0" y="445.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Tombol &quot;Simpan Klien&quot;</text>
-<rect x="520.0" y="422.0" width="260.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="650.0" y="444.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Validasi Format Field &amp; Keunikan No. Register</text>
+<rect x="105.0" y="330.0" width="280.0" height="55.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="344.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Isi Data Klien Lengkap Sesuai ERD</text>
+<text x="245.0" y="357.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">(Nama, No Reg, UPT, Telepon, Jenis</text>
+<text x="245.0" y="371.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Bimbingan, dsb)</text>
+<rect x="160.0" y="422.0" width="170.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="245.0" y="437.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Tombol &quot;Simpan</text>
+<text x="245.0" y="452.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Klien&quot;</text>
+<rect x="520.0" y="422.0" width="260.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="650.0" y="437.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Validasi Format Field &amp; Keunikan No.</text>
+<text x="650.0" y="452.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Register</text>
 <polygon points="650.0,510.0 695.0,535.0 650.0,560.0 605.0,535.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="650.0" y="535.0" font-size="11" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Valid?</text>
 <rect x="510.0" y="595.0" width="280.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="650.0" y="609.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Pesan Peringatan:</text>
-<text x="650.0" y="625.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">&quot;Field Belum Lengkap / No. Register Terdaftar!&quot;</text>
+<text x="650.0" y="604.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Pesan Peringatan:</text>
+<text x="650.0" y="617.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">&quot;Field Belum Lengkap / No. Register</text>
+<text x="650.0" y="631.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Terdaftar!&quot;</text>
 <rect x="510.0" y="680.0" width="280.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
 <text x="650.0" y="702.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Simpan Data Klien ke Database SIMBA</text>
 <rect x="500.0" y="765.0" width="300.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="650.0" y="779.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbarui Hitungan Metrik Dashboard PK</text>
-<text x="650.0" y="795.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">(Metrik Card &quot;Total Klien&quot; +1)</text>
+<text x="650.0" y="780.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbarui Hitungan Metrik Dashboard PK</text>
+<text x="650.0" y="795.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">(Metrik Card &quot;Total Klien&quot; +1)</text>
 <rect x="510.0" y="850.0" width="280.0" height="45.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
-<text x="650.0" y="864.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Notifikasi Berhasil &amp;</text>
-<text x="650.0" y="880.5" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Klien Baru di Tabel</text>
+<text x="650.0" y="865.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Notifikasi Berhasil &amp;</text>
+<text x="650.0" y="880.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Klien Baru di Tabel</text>
 <circle cx="650.0" cy="945.0" r="15.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
 <circle cx="650.0" cy="945.0" r="9.75" fill="#000000" stroke="#000000" stroke-width="1" />
 <text x="650.0" y="970.0" font-size="11" fill="#000000" text-anchor="middle" dominant-baseline="central">Selesai</text>

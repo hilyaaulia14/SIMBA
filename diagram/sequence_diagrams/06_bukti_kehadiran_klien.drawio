@@ -1,0 +1,111 @@
+<mxfile host="65bd71144e">
+    <diagram id="tab_seq_absen" name="6. Sequence Bukti Kehadiran Klien">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="frame_seq6" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=507;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Pencatatan Bukti Kehadiran Klien (Wajib Lapor)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="act_user6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing&#10;Kemasyarakatan" vertex="1">
+                    <mxGeometry height="90" width="60" x="80" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="line_user6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="665" x="105" y="205" as="geometry" width="10"/>
+                </mxCell>
+                <mxCell id="ll_ui_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Presensi&#10;(View)" vertex="1">
+                    <mxGeometry height="770" width="140" x="300" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_ctrl_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="KehadiranController&#10;(Sistem)" vertex="1">
+                    <mxGeometry height="770" width="160" x="550" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_store_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(/storage/presensi)" vertex="1">
+                    <mxGeometry height="770" width="150" x="800" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_db_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(kehadiran &amp; jadwal)" vertex="1">
+                    <mxGeometry height="770" width="160" x="1040" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_u6" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="600" width="10" x="105" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_f6" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="560" width="10" x="365" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_c6" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="500" width="10" x="625" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_s6" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="120" width="10" x="870" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_d6" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="170" width="10" x="1115" y="530" as="geometry"/>
+                </mxCell>
+                <mxCell id="msg_153" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="1. Input Tgl &amp; Jam Hadir, Status Kehadiran, Catatan Evaluasi &amp; Upload Foto Fisik">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="115" y="230" as="sourcePoint"/>
+                        <mxPoint x="365" y="230" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_154" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="2. storeKehadiran(Request $request)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="375" y="270" as="sourcePoint"/>
+                        <mxPoint x="625" y="270" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_155" edge="1" parent="1" style="html=1;verticalAlign=middle;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;orthogonalLoop=1;jettySize=auto;labelPosition=right;align=left;labelBackgroundColor=#ffffff;" value="3. Validasi Format Foto (JPG/PNG/PDF)&#10;&amp; Kelengkapan Evaluasi">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="635" y="300" as="sourcePoint"/>
+                        <mxPoint x="635" y="335" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="673" y="300"/>
+                            <mxPoint x="673" y="335"/>
+                        </Array>
+                        <mxPoint x="8" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_156" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="4. storeFoto(foto_bukti, &quot;storage/presensi&quot;)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="635" y="390" as="sourcePoint"/>
+                        <mxPoint x="870" y="390" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_157" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="5. Return $pathFoto">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="870" y="450" as="sourcePoint"/>
+                        <mxPoint x="635" y="450" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_158" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="6. INSERT INTO kehadiran_klien (id_jadwal_bimbingan, id_klien, tgl_hadir, jam_hadir, foto_kehadiran, status_kehadiran, catatan)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="635" y="530" as="sourcePoint"/>
+                        <mxPoint x="1115" y="530" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_159" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="7. UPDATE jadwal_bimbingan SET id_status_bimbingan = 2 WHERE id_jadwal_bimbingan = $id_jadwal">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="635" y="580" as="sourcePoint"/>
+                        <mxPoint x="1115" y="580" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_160" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="8. Return Status: Success">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1115" y="630" as="sourcePoint"/>
+                        <mxPoint x="635" y="630" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_161" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="9. Response: Tutup Modal &amp; Refresh Status Pertemuan">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="625" y="680" as="sourcePoint"/>
+                        <mxPoint x="375" y="680" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="msg_162" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="10. Status Jadwal Berubah &quot;Selesai&quot; &amp; Riwayat Kehadiran Klien Diperbarui">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="365" y="730" as="sourcePoint"/>
+                        <mxPoint x="115" y="730" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

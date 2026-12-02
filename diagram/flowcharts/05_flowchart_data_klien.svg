@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360.0 1020.0" width="1360.0" height="1020.0" style="background-color:#ffffff;font-family:Arial,Helvetica,sans-serif;">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#000000" /></marker></defs>
+<rect width="1360.0" height="1020.0" fill="#ffffff" />
+<path d="M 680.0 107.0 L 680.0 135.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 680.0 183.0 L 680.0 210.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 680.0 258.0 L 680.0 285.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 605.0 317.5 L 330.0 318.0 L 330.0 385.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="426.3" y="300.75" width="82.4" height="15" fill="#ffffff" />
+<text x="467.5" y="308.75" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Tambah Klien</text>
+<path d="M 680.0 350.0 L 680.0 385.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="653.7" y="359.5" width="88.60000000000001" height="15" fill="#ffffff" />
+<text x="698.0" y="367.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Detail / Edit</text>
+<path d="M 755.0 317.5 L 1025.0 318.0 L 1025.0 385.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="851.9" y="300.75" width="76.2" height="15" fill="#ffffff" />
+<text x="890.0" y="308.75" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Hapus Klien</text>
+<path d="M 330.0 437.0 L 330.0 465.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 330.0 515.0 L 330.0 542.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 275.0 571.0 L 185.0 571.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="210.5" y="554.0" width="39.0" height="15" fill="#ffffff" />
+<text x="230.0" y="562.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Tidak</text>
+<path d="M 105.0 546.0 L 105.0 411.0 L 195.0 411.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="94.2" y="470.5" width="57.6" height="15" fill="#ffffff" />
+<text x="123.0" y="478.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbaiki</text>
+<path d="M 330.0 600.0 L 330.0 640.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="337.8" y="612.0" width="20.4" height="15" fill="#ffffff" />
+<text x="348.0" y="620.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Ya</text>
+<path d="M 330.0 686.0 L 330.0 710.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 330.0 756.0 L 330.0 780.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 680.0 437.0 L 680.0 465.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 680.0 515.0 L 680.0 546.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 680.0 592.0 L 680.0 780.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 1025.0 433.0 L 1025.0 465.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 1025.0 513.0 L 1025.0 540.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 1080.0 569.0 L 1165.0 569.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="1103.0" y="552.0" width="39.0" height="15" fill="#ffffff" />
+<text x="1122.5" y="560.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Batal</text>
+<path d="M 1025.0 598.0 L 1025.0 640.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="1011.1" y="611.0" width="63.800000000000004" height="15" fill="#ffffff" />
+<text x="1043.0" y="619.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Ya, Hapus</text>
+<path d="M 1025.0 688.0 L 1025.0 710.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 1025.0 756.0 L 1025.0 780.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 330.0 828.0 L 330.0 870.0 L 680.0 870.0 L 680.0 915.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 680.0 828.0 L 680.0 870.0 L 680.0 870.0 L 680.0 915.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 1025.0 828.0 L 1025.0 870.0 L 680.0 870.0 L 680.0 915.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 1235.0 591.0 L 1235.0 870.0 L 680.0 870.0 L 680.0 915.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<text x="680.0" y="35.0" font-size="14" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">FLOWCHART PENGELOLAAN DATA KLIEN PEMASYARAKATAN (PK)</text>
+<rect x="610.0" y="65.0" width="140.0" height="42.0" rx="21.0" ry="21.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+<text x="680.0" y="86.0" font-size="12" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Mulai</text>
+<rect x="535.0" y="135.0" width="290.0" height="48.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="680.0" y="152.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Akses Menu Data Klien &amp; Query Tabel klien</text>
+<text x="680.0" y="166.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">(Dukung Pencarian Multi-Kolom)</text>
+<polygon points="549.0,210.0 825.0,210.0 811.0,258.0 535.0,258.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="680.0" y="227.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Tabel Master Klien &amp; Tombol Aksi</text>
+<text x="680.0" y="241.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">(Tambah / Detail / Edit / Hapus)</text>
+<polygon points="680.0,285.0 755.0,317.5 680.0,350.0 605.0,317.5" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="680.0" y="317.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Pilih Operasi?</text>
+<polygon points="209.0,385.0 465.0,385.0 451.0,437.0 195.0,437.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="330.0" y="404.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Input No Register, Nama, Asal UPT, Perkara,</text>
+<text x="330.0" y="418.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Jenis Bimbingan (PB/CB), JK, Alamat, Telp</text>
+<rect x="200.0" y="465.0" width="260.0" height="50.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="330.0" y="483.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Validasi Input, Format Telp (Strip 4 Digit) </text>
+<text x="330.0" y="497.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Cek Keunikan No Register di Tabel klien</text>
+<polygon points="330.0,542.0 385.0,571.0 330.0,600.0 275.0,571.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="330.0" y="564.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Valid &amp;</text>
+<text x="330.0" y="578.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Unik?</text>
+<polygon points="39.0,546.0 185.0,546.0 171.0,596.0 25.0,596.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="105.0" y="564.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Error:</text>
+<text x="105.0" y="578.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">&quot;No Register Duplikat&quot;</text>
+<rect x="205.0" y="640.0" width="250.0" height="46.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="330.0" y="663.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Simpan Record Klien Baru ke Tabel klien</text>
+<rect x="210.0" y="710.0" width="240.0" height="46.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="330.0" y="726.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbarui Metrik Dashboard PK</text>
+<text x="330.0" y="740.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">(Hitungan &quot;Total Klien&quot; + 1)</text>
+<polygon points="224.0,780.0 450.0,780.0 436.0,828.0 210.0,828.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="330.0" y="797.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Notifikasi Sukses </text>
+<text x="330.0" y="811.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbarui Tabel Klien</text>
+<polygon points="574.0,385.0 800.0,385.0 786.0,437.0 560.0,437.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="680.0" y="404.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Detail (Lihat Rincian &amp; Riwayat)</text>
+<text x="680.0" y="418.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">atau Klik Edit &amp; Ubah Data Klien</text>
+<rect x="560.0" y="465.0" width="240.0" height="50.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="680.0" y="483.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Validasi Perubahan, Keunikan No Register</text>
+<text x="680.0" y="497.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">&amp; Format Nomor Telepon</text>
+<rect x="570.0" y="546.0" width="220.0" height="46.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="680.0" y="569.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Update Record di Tabel klien</text>
+<polygon points="574.0,780.0 800.0,780.0 786.0,828.0 560.0,828.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="680.0" y="797.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Detail / Notifikasi Update</text>
+<text x="680.0" y="811.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">&amp; Perbarui Tabel Klien</text>
+<polygon points="924.0,385.0 1140.0,385.0 1126.0,433.0 910.0,433.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="1025.0" y="409.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Tombol Hapus pada Baris Klien</text>
+<polygon points="919.0,465.0 1145.0,465.0 1131.0,513.0 905.0,513.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="1025.0" y="482.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Modal Konfirmasi:</text>
+<text x="1025.0" y="496.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">&quot;Yakin Hapus Klien &amp; Riwayatnya?&quot;</text>
+<polygon points="1025.0,540.0 1080.0,569.0 1025.0,598.0 970.0,569.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="1025.0" y="562.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Konfirmasi</text>
+<text x="1025.0" y="576.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Hapus?</text>
+<rect x="1165.0" y="547.0" width="140.0" height="44.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="1235.0" y="562.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tutup Modal </text>
+<text x="1235.0" y="576.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Batalkan</text>
+<rect x="905.0" y="640.0" width="240.0" height="48.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="1025.0" y="657.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Hapus Record klien Beserta Relasi</text>
+<text x="1025.0" y="671.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">(atur_jadwal, jadwal, kehadiran)</text>
+<rect x="910.0" y="710.0" width="230.0" height="46.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="1025.0" y="726.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbarui Metrik Dashboard PK</text>
+<text x="1025.0" y="740.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">(Hitungan &quot;Total Klien&quot; - 1)</text>
+<polygon points="924.0,780.0 1140.0,780.0 1126.0,828.0 910.0,828.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="1025.0" y="797.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Notifikasi Hapus </text>
+<text x="1025.0" y="811.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbarui Tabel Klien</text>
+<rect x="610.0" y="915.0" width="140.0" height="42.0" rx="21.0" ry="21.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+<text x="680.0" y="936.0" font-size="12" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Selesai</text>
+</svg>

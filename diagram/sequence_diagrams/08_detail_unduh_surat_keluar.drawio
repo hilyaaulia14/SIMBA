@@ -1,0 +1,118 @@
+<mxfile host="65bd71144e">
+    <diagram id="tab_seq_sk_read" name="8. Sequence Detail &amp; Unduh Surat Keluar">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="f_sk_read" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=465;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Lihat Detail &amp; Unduh Surat Keluar (Read)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="act_sk_read" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#10;Bagian Umum" vertex="1">
+                    <mxGeometry height="90" width="50" x="90" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="line_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="665" width="10" x="110" y="205" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_ui_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel Surat Keluar&#10;(View)" vertex="1">
+                    <mxGeometry height="770" width="150" x="310" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_ctrl_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratKeluarController&#10;(Sistem)" vertex="1">
+                    <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_db_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel surat_keluar)" vertex="1">
+                    <mxGeometry height="770" width="150" x="830" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ll_store_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(File PDF Surat Keluar)" vertex="1">
+                    <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_u_sk_read" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="600" width="10" x="110" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_v_sk_read" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="560" width="10" x="380" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_c_sk_read" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="500" width="10" x="645" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_d_sk_read" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="120" width="10" x="900" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="actv_s_sk_read" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
+                    <mxGeometry height="120" width="10" x="1125" y="530" as="geometry"/>
+                </mxCell>
+                <mxCell id="m_skr1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="1. Klik Tombol &quot;Lihat Detail&quot; pada baris surat keluar">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="120" y="230" as="sourcePoint"/>
+                        <mxPoint x="380" y="230" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr2" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="2. show($id)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="390" y="260" as="sourcePoint"/>
+                        <mxPoint x="645" y="260" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr3" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="3. SELECT * FROM surat_keluar WHERE id_surat_keluar = $id">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="655" y="290" as="sourcePoint"/>
+                        <mxPoint x="900" y="290" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr4" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="4. Return Data Rincian Surat Keluar &amp; Path Dokumen">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="900" y="360" as="sourcePoint"/>
+                        <mxPoint x="655" y="360" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr5" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="5. Render Modal Detail &amp; Pratinjau (Preview) PDF di Layar">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="645" y="410" as="sourcePoint"/>
+                        <mxPoint x="390" y="410" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr6" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="6. Tampilkan Modal Rincian &amp; Preview Dokumen PDF">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="380" y="440" as="sourcePoint"/>
+                        <mxPoint x="120" y="440" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr7" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="7. Klik Tombol &quot;Unduh Berkas PDF&quot;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="120" y="500" as="sourcePoint"/>
+                        <mxPoint x="380" y="500" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr8" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="8. download($id)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="390" y="520" as="sourcePoint"/>
+                        <mxPoint x="645" y="520" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="9. Storage::download($filePath)">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="655" y="540" as="sourcePoint"/>
+                        <mxPoint x="1125" y="540" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="10. Stream File Binary PDF Surat Keluar">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1125" y="600" as="sourcePoint"/>
+                        <mxPoint x="655" y="600" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr11" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="11. Header Content-Disposition: attachment">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="645" y="650" as="sourcePoint"/>
+                        <mxPoint x="390" y="650" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="m_skr12" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="12. Berkas PDF Surat Keluar Berhasil Terunduh ke Komputer">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="380" y="710" as="sourcePoint"/>
+                        <mxPoint x="120" y="710" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

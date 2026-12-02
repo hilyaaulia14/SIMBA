@@ -1,44 +1,44 @@
 <mxfile host="65bd71144e">
     <diagram id="tab_seq_login" name="1. Sequence Login Sistem">
-        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="frame_seq1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Login Sistem SIMBA (Multi-Role)" vertex="1">
-                    <mxGeometry height="880" width="1180" x="30" y="20" as="geometry"/>
+                <mxCell id="frame_seq1" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=402;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Login Sistem SIMBA (Multi-Role)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_user1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pengguna&#xa;(Admin / PK)" vertex="1">
+                <mxCell id="act_user1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pengguna&#10;(Admin / PK)" vertex="1">
                     <mxGeometry height="90" width="50" x="100" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_user1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" x="125" y="170" as="geometry"/>
+                    <mxGeometry height="665" x="120" y="205" as="geometry" width="10"/>
                 </mxCell>
-                <mxCell id="ll_form_log" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Halaman Login&#xa;(View)" vertex="1">
+                <mxCell id="ll_form_log" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Halaman Login&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="140" x="320" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_log" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="AuthController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_log" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="AuthController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="140" x="580" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_log" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Tabel pegawai &amp; role)" vertex="1">
+                <mxCell id="ll_db_log" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel pegawai &amp; role)" vertex="1">
                     <mxGeometry height="770" width="150" x="840" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_dash_log" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Dashboard View&#xa;(Admin / PK)" vertex="1">
-                    <mxGeometry height="770" width="130" x="1070" y="100" as="geometry"/>
+                <mxCell id="ll_dash_log" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Dashboard View&#10;(Admin / PK)" vertex="1">
+                    <mxGeometry height="770" width="130" x="1100" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
                     <mxGeometry height="600" width="10" x="120" y="210" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_f1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
-                    <mxGeometry height="560" width="10" x="385" y="230" as="geometry"/>
+                    <mxGeometry height="565" width="10" x="385" y="230" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_c1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
-                    <mxGeometry height="480" width="10" x="645" y="270" as="geometry"/>
+                    <mxGeometry height="490" width="10" x="645" y="270" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_d1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
                     <mxGeometry height="250" width="10" x="910" y="310" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_v1" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
-                    <mxGeometry height="120" width="10" x="1130" y="600" as="geometry"/>
+                    <mxGeometry height="95" width="10" x="1160" y="625" as="geometry"/>
                 </mxCell>
                 <mxCell id="msg_101" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="1. Masukkan NIP (Username) &amp; Password, klik &quot;Masuk&quot;">
                     <mxGeometry relative="1" as="geometry">
@@ -58,10 +58,15 @@
                         <mxPoint x="910" y="310" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="msg_104" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;" value="4. Validasi Kredensial &amp; Bcrypt Password Hash">
+                <mxCell id="msg_104" edge="1" parent="1" style="html=1;verticalAlign=middle;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;orthogonalLoop=1;jettySize=auto;labelPosition=right;align=left;labelBackgroundColor=#ffffff;" value="4. Validasi Kredensial &amp;&#10;Bcrypt Password Hash">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="920" y="340" as="sourcePoint"/>
-                        <mxPoint x="920" y="370" as="targetPoint"/>
+                        <mxPoint x="920" y="375" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="955" y="340"/>
+                            <mxPoint x="955" y="375"/>
+                        </Array>
+                        <mxPoint x="8" as="offset"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_105" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="5a. [Kredensial Tidak Cocok] Return false">
@@ -88,63 +93,68 @@
                         <mxPoint x="655" y="540" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="msg_109" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="6b. Set Auth Session (id_pegawai, nama, id_role)">
+                <mxCell id="msg_109" edge="1" parent="1" style="html=1;verticalAlign=middle;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;labelPosition=right;align=left;" value="6b. Set Auth Session (id_pegawai, nama, id_role)">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="655" y="580" as="sourcePoint"/>
-                        <mxPoint x="655" y="580" as="targetPoint"/>
+                        <mxPoint x="655" y="565" as="sourcePoint"/>
+                        <mxPoint x="655" y="595" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="690" y="565"/>
+                            <mxPoint x="690" y="595"/>
+                        </Array>
+                        <mxPoint x="8" as="offset"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_110" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="7. Redirect ke Dashboard sesuai Role">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="655" y="610" as="sourcePoint"/>
-                        <mxPoint x="1130" y="610" as="targetPoint"/>
+                        <mxPoint x="655" y="625" as="sourcePoint"/>
+                        <mxPoint x="1160" y="625" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_111" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="8. Render Data Metrik Dashboard">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="1130" y="660" as="sourcePoint"/>
-                        <mxPoint x="655" y="660" as="targetPoint"/>
+                        <mxPoint x="1160" y="675" as="sourcePoint"/>
+                        <mxPoint x="655" y="675" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_112" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="9. Tampilkan Halaman Dashboard">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="645" y="700" as="sourcePoint"/>
-                        <mxPoint x="395" y="700" as="targetPoint"/>
+                        <mxPoint x="645" y="715" as="sourcePoint"/>
+                        <mxPoint x="395" y="715" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_113" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="10. Dashboard Tampil di Layar Pengguna">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="385" y="740" as="sourcePoint"/>
-                        <mxPoint x="130" y="740" as="targetPoint"/>
+                        <mxPoint x="385" y="755" as="sourcePoint"/>
+                        <mxPoint x="130" y="755" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
             </root>
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_sm" name="2. Sequence Tambah Surat Masuk">
-        <mxGraphModel dx="1263" dy="940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1263" dy="940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="frame_seq2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Tambah Surat Masuk &amp; Upload PDF" vertex="1">
-                    <mxGeometry height="880" width="1230" x="30" y="20" as="geometry"/>
+                <mxCell id="frame_seq2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=402;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Tambah Surat Masuk &amp; Upload PDF" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_user2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#xa;Bagian Umum" vertex="1">
+                <mxCell id="act_user2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#10;Bagian Umum" vertex="1">
                     <mxGeometry height="90" width="50" x="90" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_user2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" x="115" y="170" as="geometry"/>
+                    <mxGeometry height="665" x="110" y="205" as="geometry" width="10"/>
                 </mxCell>
-                <mxCell id="ll_ui_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Form Surat&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Form Surat&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="140" x="310" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratMasukController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratMasukController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_store_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#xa;(/storage/surat)" vertex="1">
+                <mxCell id="ll_store_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(/storage/surat)" vertex="1">
                     <mxGeometry height="770" width="140" x="830" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Tabel surat_masuk)" vertex="1">
+                <mxCell id="ll_db_sm" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel surat_masuk)" vertex="1">
                     <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u2" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -174,10 +184,15 @@
                         <mxPoint x="645" y="270" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="msg_116" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;" value="3. Validasi Data &amp; Ekstensi PDF (Max 2MB)">
+                <mxCell id="msg_116" edge="1" parent="1" style="html=1;verticalAlign=middle;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;orthogonalLoop=1;jettySize=auto;labelPosition=right;align=left;labelBackgroundColor=#ffffff;" value="3. Validasi Data &amp; Ekstensi PDF (Max 2MB)">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="655" y="300" as="sourcePoint"/>
-                        <mxPoint x="655" y="330" as="targetPoint"/>
+                        <mxPoint x="655" y="335" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="693" y="300"/>
+                            <mxPoint x="693" y="335"/>
+                        </Array>
+                        <mxPoint x="8" as="offset"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_117" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="4. storeFile(file_pdf, &quot;storage/surat&quot;)">
@@ -207,7 +222,7 @@
                 <mxCell id="msg_121" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="8. Response: JSON Success / Redirect with Flash Message">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="645" y="650" as="sourcePoint"/>
-                        <mxPoint x="375" y="650" as="targetPoint"/>
+                        <mxPoint x="385" y="650" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_122" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="9. Tutup Modal, Perbarui Tabel, &amp; Tampilkan Toast Sukses">
@@ -220,29 +235,29 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_detail" name="3. Sequence Detail &amp; Unduh Surat">
-        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="frame_seq3" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Lihat Detail &amp; Unduh Surat Masuk" vertex="1">
-                    <mxGeometry height="880" width="1180" x="30" y="20" as="geometry"/>
+                <mxCell id="frame_seq3" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=409;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Lihat Detail &amp; Unduh Surat Masuk" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_user3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#xa;Bagian Umum" vertex="1">
+                <mxCell id="act_user3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#10;Bagian Umum" vertex="1">
                     <mxGeometry height="90" width="50" x="90" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_user3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" x="115" y="170" as="geometry"/>
+                    <mxGeometry height="665" x="110" y="205" as="geometry" width="10"/>
                 </mxCell>
-                <mxCell id="ll_ui_dt" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel Surat&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_dt" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel Surat&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="140" x="310" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_dt" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratMasukController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_dt" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratMasukController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_dt" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Model Surat)" vertex="1">
+                <mxCell id="ll_db_dt" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Model Surat)" vertex="1">
                     <mxGeometry height="770" width="140" x="830" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_store_dt" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#xa;(File PDF)" vertex="1">
+                <mxCell id="ll_store_dt" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(File PDF)" vertex="1">
                     <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u3" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -287,7 +302,7 @@
                 <mxCell id="msg_127" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="5. Render Modal Detail &amp; Pratinjau PDF di Browser">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="645" y="410" as="sourcePoint"/>
-                        <mxPoint x="375" y="410" as="targetPoint"/>
+                        <mxPoint x="385" y="410" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_128" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="6. Tampilkan Modal Detail &amp; Preview PDF ke Admin">
@@ -323,7 +338,7 @@
                 <mxCell id="msg_133" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="11. Header Content-Disposition: attachment">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="645" y="670" as="sourcePoint"/>
-                        <mxPoint x="375" y="670" as="targetPoint"/>
+                        <mxPoint x="385" y="670" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_134" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="12. Berkas PDF Terunduh ke Komputer Admin">
@@ -336,26 +351,26 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_klien" name="4. Sequence Tambah Data Klien">
-        <mxGraphModel dx="2513" dy="940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="2513" dy="940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="frame_seq4" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Registrasi Klien Pemasyarakatan Baru (PK)" vertex="1">
-                    <mxGeometry height="880" width="1220" x="-10" y="20" as="geometry"/>
+                <mxCell id="frame_seq4" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=472;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Registrasi Klien Pemasyarakatan Baru (PK)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_user4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing&#xa;Kemasyarakatan" vertex="1">
+                <mxCell id="act_user4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing&#10;Kemasyarakatan" vertex="1">
                     <mxGeometry height="90" width="60" x="80" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_user4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" x="110" y="170" as="geometry"/>
+                    <mxGeometry height="665" x="105" y="205" as="geometry" width="10"/>
                 </mxCell>
-                <mxCell id="ll_ui_kl" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Form Klien&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_kl" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Form Klien&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="140" x="320" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_kl" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="KlienController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_kl" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="KlienController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="150" x="600" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_kl" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Tabel klien)" vertex="1">
+                <mxCell id="ll_db_kl" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel klien)" vertex="1">
                     <mxGeometry height="770" width="150" x="900" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u4" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -382,10 +397,15 @@
                         <mxPoint x="670" y="270" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="msg_137" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;" value="3. Validasi Keunikan No. Register &amp; Kelengkapan Identitas">
+                <mxCell id="msg_137" edge="1" parent="1" style="html=1;verticalAlign=middle;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;orthogonalLoop=1;jettySize=auto;labelPosition=right;align=left;labelBackgroundColor=#ffffff;" value="3. Validasi Keunikan No. Register &amp; Kelengkapan Identitas">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="680" y="300" as="sourcePoint"/>
-                        <mxPoint x="680" y="330" as="targetPoint"/>
+                        <mxPoint x="680" y="335" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="718" y="300"/>
+                            <mxPoint x="718" y="335"/>
+                        </Array>
+                        <mxPoint x="8" as="offset"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_138" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="4. Check duplicate: SELECT id_klien FROM klien WHERE no_register = ?">
@@ -415,7 +435,7 @@
                 <mxCell id="msg_142" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="8. Response: Redirect with Success Message">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="670" y="620" as="sourcePoint"/>
-                        <mxPoint x="385" y="620" as="targetPoint"/>
+                        <mxPoint x="395" y="620" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_143" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="9. Tutup Modal, Perbarui Tabel Klien, &amp; Tampilkan Toast Berhasil">
@@ -428,26 +448,26 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_jadwal" name="5. Sequence Penjadwalan Bimbingan">
-        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="frame_seq5" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Penjadwalan Bimbingan Klien (PK)" vertex="1">
-                    <mxGeometry height="880" width="1180" x="30" y="20" as="geometry"/>
+                <mxCell id="frame_seq5" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=409;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Penjadwalan Bimbingan Klien (PK)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_user5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing&#xa;Kemasyarakatan" vertex="1">
+                <mxCell id="act_user5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing&#10;Kemasyarakatan" vertex="1">
                     <mxGeometry height="90" width="60" x="80" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_user5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" x="110" y="170" as="geometry"/>
+                    <mxGeometry height="665" x="105" y="205" as="geometry" width="10"/>
                 </mxCell>
-                <mxCell id="ll_ui_jb" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Jadwal&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_jb" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Jadwal&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="140" x="320" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_jb" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="JadwalController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_jb" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="JadwalController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="150" x="600" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_jb" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Tabel jadwal_bimbingan)" vertex="1">
+                <mxCell id="ll_db_jb" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel jadwal_bimbingan)" vertex="1">
                     <mxGeometry height="770" width="160" x="900" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u5" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -474,10 +494,15 @@
                         <mxPoint x="670" y="270" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="msg_146" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;" value="3. Validasi Tanggal &gt;= Hari Ini &amp; Jam Operasional PK">
+                <mxCell id="msg_146" edge="1" parent="1" style="html=1;verticalAlign=middle;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;orthogonalLoop=1;jettySize=auto;labelPosition=right;align=left;labelBackgroundColor=#ffffff;" value="3. Validasi Tanggal &gt;= Hari Ini &amp; Jam Operasional PK">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="680" y="300" as="sourcePoint"/>
-                        <mxPoint x="680" y="330" as="targetPoint"/>
+                        <mxPoint x="680" y="335" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="718" y="300"/>
+                            <mxPoint x="718" y="335"/>
+                        </Array>
+                        <mxPoint x="8" as="offset"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_147" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="4. INSERT INTO jadwal_bimbingan (id_pegawai, id_klien, id_status_bimbingan, tgl_bimbingan, jam_mulai, keterangan)">
@@ -507,7 +532,7 @@
                 <mxCell id="msg_151" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="8. Response: Update View &amp; Refresh Table">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="670" y="620" as="sourcePoint"/>
-                        <mxPoint x="385" y="620" as="targetPoint"/>
+                        <mxPoint x="395" y="620" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_152" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="9. Tampilkan Jadwal Baru di Kalender/Tabel &amp; Update Metrik Dashboard">
@@ -520,29 +545,29 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_absen" name="6. Sequence Bukti Kehadiran Klien">
-        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="frame_seq6" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Pencatatan Bukti Kehadiran Klien (Wajib Lapor)" vertex="1">
-                    <mxGeometry height="880" width="1180" x="30" y="20" as="geometry"/>
+                <mxCell id="frame_seq6" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=507;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Pencatatan Bukti Kehadiran Klien (Wajib Lapor)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_user6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing&#xa;Kemasyarakatan" vertex="1">
+                <mxCell id="act_user6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing&#10;Kemasyarakatan" vertex="1">
                     <mxGeometry height="90" width="60" x="80" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_user6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" x="110" y="170" as="geometry"/>
+                    <mxGeometry height="665" x="105" y="205" as="geometry" width="10"/>
                 </mxCell>
-                <mxCell id="ll_ui_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Presensi&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Presensi&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="140" x="300" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="KehadiranController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="KehadiranController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="160" x="550" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_store_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#xa;(/storage/presensi)" vertex="1">
+                <mxCell id="ll_store_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(/storage/presensi)" vertex="1">
                     <mxGeometry height="770" width="150" x="800" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(kehadiran &amp; jadwal)" vertex="1">
+                <mxCell id="ll_db_ab" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(kehadiran &amp; jadwal)" vertex="1">
                     <mxGeometry height="770" width="160" x="1040" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u6" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -572,10 +597,15 @@
                         <mxPoint x="625" y="270" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="msg_155" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;" value="3. Validasi Format Foto (JPG/svg) &amp; Kelengkapan Evaluasi">
+                <mxCell id="msg_155" edge="1" parent="1" style="html=1;verticalAlign=middle;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;orthogonalLoop=1;jettySize=auto;labelPosition=right;align=left;labelBackgroundColor=#ffffff;" value="3. Validasi Format Foto (JPG/PNG/PDF)&#10;&amp; Kelengkapan Evaluasi">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="635" y="300" as="sourcePoint"/>
-                        <mxPoint x="635" y="330" as="targetPoint"/>
+                        <mxPoint x="635" y="335" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="673" y="300"/>
+                            <mxPoint x="673" y="335"/>
+                        </Array>
+                        <mxPoint x="8" as="offset"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_156" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="4. storeFoto(foto_bukti, &quot;storage/presensi&quot;)">
@@ -611,7 +641,7 @@
                 <mxCell id="msg_161" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="9. Response: Tutup Modal &amp; Refresh Status Pertemuan">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="625" y="680" as="sourcePoint"/>
-                        <mxPoint x="365" y="680" as="targetPoint"/>
+                        <mxPoint x="375" y="680" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="msg_162" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="10. Status Jadwal Berubah &quot;Selesai&quot; &amp; Riwayat Kehadiran Klien Diperbarui">
@@ -624,29 +654,29 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_sk_create" name="7. Sequence Tambah Surat Keluar">
-        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="f_sk_add" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Tambah Surat Keluar &amp; Upload PDF (Create)" vertex="1">
-                    <mxGeometry height="880" width="1190" x="20" y="20" as="geometry"/>
+                <mxCell id="f_sk_add" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=472;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Tambah Surat Keluar &amp; Upload PDF (Create)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_sk_add" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#xa;Bagian Umum" vertex="1">
+                <mxCell id="act_sk_add" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#10;Bagian Umum" vertex="1">
                     <mxGeometry height="90" width="50" x="90" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_sk_add" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" width="10" x="115" y="170" as="geometry"/>
+                    <mxGeometry height="665" width="10" x="110" y="205" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ui_sk_add" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Form Surat Keluar&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_sk_add" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Form Surat Keluar&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="150" x="310" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_sk_add" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratKeluarController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_sk_add" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratKeluarController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_store_sk_add" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#xa;(/storage/surat_keluar)" vertex="1">
+                <mxCell id="ll_store_sk_add" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(/storage/surat_keluar)" vertex="1">
                     <mxGeometry height="770" width="150" x="830" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_sk_add" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Tabel surat_keluar)" vertex="1">
+                <mxCell id="ll_db_sk_add" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel surat_keluar)" vertex="1">
                     <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u_sk_add" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -676,10 +706,15 @@
                         <mxPoint x="645" y="270" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="m_sk3" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;" value="3. Validasi Kelengkapan Field &amp; Ekstensi PDF (Max 2MB)">
+                <mxCell id="m_sk3" edge="1" parent="1" style="html=1;verticalAlign=middle;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;fontColor=#000000;fontSize=11;orthogonalLoop=1;jettySize=auto;labelPosition=right;align=left;labelBackgroundColor=#ffffff;" value="3. Validasi Kelengkapan Field &amp; Ekstensi PDF (Max 2MB)">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="655" y="300" as="sourcePoint"/>
-                        <mxPoint x="655" y="330" as="targetPoint"/>
+                        <mxPoint x="655" y="335" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="693" y="300"/>
+                            <mxPoint x="693" y="335"/>
+                        </Array>
+                        <mxPoint x="8" as="offset"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="m_sk4" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;" value="4. storeFile(file_pdf, &quot;storage/surat_keluar&quot;)">
@@ -722,29 +757,29 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_sk_read" name="8. Sequence Detail &amp; Unduh Surat Keluar">
-        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="f_sk_read" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Lihat Detail &amp; Unduh Surat Keluar (Read)" vertex="1">
-                    <mxGeometry height="880" width="1180" x="30" y="20" as="geometry"/>
+                <mxCell id="f_sk_read" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=465;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Lihat Detail &amp; Unduh Surat Keluar (Read)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_sk_read" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#xa;Bagian Umum" vertex="1">
+                <mxCell id="act_sk_read" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#10;Bagian Umum" vertex="1">
                     <mxGeometry height="90" width="50" x="90" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" width="10" x="115" y="170" as="geometry"/>
+                    <mxGeometry height="665" width="10" x="110" y="205" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ui_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel Surat Keluar&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel Surat Keluar&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="150" x="310" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratKeluarController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratKeluarController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Tabel surat_keluar)" vertex="1">
+                <mxCell id="ll_db_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel surat_keluar)" vertex="1">
                     <mxGeometry height="770" width="150" x="830" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_store_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#xa;(File PDF Surat Keluar)" vertex="1">
+                <mxCell id="ll_store_sk_read" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(File PDF Surat Keluar)" vertex="1">
                     <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u_sk_read" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -838,29 +873,29 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_sk_update" name="9. Sequence Edit Surat Keluar">
-        <mxGraphModel dx="1303" dy="970" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1303" dy="970" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="f_sk_edit" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Edit / Update Surat Keluar (Update)" vertex="1">
-                    <mxGeometry height="880" width="1180" x="30" y="20" as="geometry"/>
+                <mxCell id="f_sk_edit" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=430;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Edit / Update Surat Keluar (Update)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_sk_edit" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#xa;Bagian Umum" vertex="1">
+                <mxCell id="act_sk_edit" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#10;Bagian Umum" vertex="1">
                     <mxGeometry height="90" width="50" x="90" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_sk_edit" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" width="10" x="115" y="170" as="geometry"/>
+                    <mxGeometry height="665" width="10" x="110" y="205" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ui_sk_edit" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Edit Surat Keluar&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_sk_edit" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Modal Edit Surat Keluar&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="150" x="310" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_sk_edit" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratKeluarController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_sk_edit" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratKeluarController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_store_sk_edit" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#xa;(/storage/surat_keluar)" vertex="1">
+                <mxCell id="ll_store_sk_edit" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(/storage/surat_keluar)" vertex="1">
                     <mxGeometry height="770" width="150" x="830" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_sk_edit" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Tabel surat_keluar)" vertex="1">
+                <mxCell id="ll_db_sk_edit" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel surat_keluar)" vertex="1">
                     <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u_sk_edit" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -963,29 +998,29 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_sk_delete" name="10. Sequence Hapus Surat Keluar">
-        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="f_sk_del" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Hapus Surat Keluar &amp; Berkas Terkait (Delete)" vertex="1">
-                    <mxGeometry height="880" width="1180" x="30" y="20" as="geometry"/>
+                <mxCell id="f_sk_del" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=493;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Hapus Surat Keluar &amp; Berkas Terkait (Delete)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_sk_del" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#xa;Bagian Umum" vertex="1">
+                <mxCell id="act_sk_del" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#10;Bagian Umum" vertex="1">
                     <mxGeometry height="90" width="50" x="90" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" width="10" x="115" y="170" as="geometry"/>
+                    <mxGeometry height="665" width="10" x="110" y="205" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ui_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel &amp; Modal Konfirmasi&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel &amp; Modal Konfirmasi&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="160" x="310" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratKeluarController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratKeluarController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Tabel surat_keluar)" vertex="1">
+                <mxCell id="ll_db_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel surat_keluar)" vertex="1">
                     <mxGeometry height="770" width="150" x="830" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_store_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#xa;(/storage/surat_keluar)" vertex="1">
+                <mxCell id="ll_store_sk_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(/storage/surat_keluar)" vertex="1">
                     <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u_sk_del" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -1082,29 +1117,29 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_sm_delete" name="11. Sequence Hapus Surat Masuk">
-        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="f_sm_del" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Hapus Surat Masuk &amp; Berkas Terkait (Delete)" vertex="1">
-                    <mxGeometry height="880" width="1180" x="30" y="20" as="geometry"/>
+                <mxCell id="f_sm_del" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=486;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Hapus Surat Masuk &amp; Berkas Terkait (Delete)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_sm_del" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#xa;Bagian Umum" vertex="1">
+                <mxCell id="act_sm_del" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Admin /&#10;Bagian Umum" vertex="1">
                     <mxGeometry height="90" width="50" x="90" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_sm_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" width="10" x="115" y="170" as="geometry"/>
+                    <mxGeometry height="665" width="10" x="110" y="205" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ui_sm_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel &amp; Modal Konfirmasi&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_sm_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel &amp; Modal Konfirmasi&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="160" x="310" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_sm_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratMasukController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_sm_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="SuratMasukController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_sm_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Tabel surat_masuk)" vertex="1">
+                <mxCell id="ll_db_sm_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel surat_masuk)" vertex="1">
                     <mxGeometry height="770" width="150" x="830" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_store_sm_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#xa;(/storage/surat)" vertex="1">
+                <mxCell id="ll_store_sm_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Storage Disk&#10;(/storage/surat)" vertex="1">
                     <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u_sm_del" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -1201,29 +1236,29 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_klien_delete" name="12. Sequence Hapus Data Klien">
-        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="f_klien_del" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=350;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Hapus Data Klien &amp; Riwayat Bimbingan (Delete)" vertex="1">
-                    <mxGeometry height="880" width="1200" x="10" y="20" as="geometry"/>
+                <mxCell id="f_klien_del" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=500;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Hapus Data Klien &amp; Riwayat Bimbingan (Delete)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_klien_del" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing&#xa;Kemasyarakatan" vertex="1">
+                <mxCell id="act_klien_del" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing&#10;Kemasyarakatan" vertex="1">
                     <mxGeometry height="90" width="50" x="80" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_klien_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" width="10" x="105" y="170" as="geometry"/>
+                    <mxGeometry height="665" width="10" x="100" y="205" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ui_klien_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel &amp; Modal Konfirmasi&#xa;(View)" vertex="1">
+                <mxCell id="ll_ui_klien_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Tabel &amp; Modal Konfirmasi&#10;(View)" vertex="1">
                     <mxGeometry height="770" width="160" x="310" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_ctrl_klien_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="KlienController&#xa;(Sistem)" vertex="1">
+                <mxCell id="ll_ctrl_klien_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="KlienController&#10;(Sistem)" vertex="1">
                     <mxGeometry height="770" width="160" x="570" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_klien_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#xa;(Tabel klien &amp; riwayat)" vertex="1">
+                <mxCell id="ll_db_klien_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel klien &amp; riwayat)" vertex="1">
                     <mxGeometry height="770" width="160" x="830" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_dash_klien_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Dashboard PK&#xa;(Card Total Klien)" vertex="1">
+                <mxCell id="ll_dash_klien_del" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Dashboard PK&#10;(Card Total Klien)" vertex="1">
                     <mxGeometry height="770" width="140" x="1060" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_u_kd" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -1317,18 +1352,18 @@
         </mxGraphModel>
     </diagram>
     <diagram id="tab_seq_atur_jadwal" name="13. Sequence Atur Jadwal Klien">
-        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="950" math="0" shadow="0">
+        <mxGraphModel dx="1244" dy="926" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="950" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="f_atur" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=380;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Pengaturan Jadwal Ketersediaan Klien (Atur Jadwal)" vertex="1">
-                    <mxGeometry height="880" width="1190" x="20" y="20" as="geometry"/>
+                <mxCell id="f_atur" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;width=535;height=30;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;strokeWidth=1.5;" value="sd Sequence Diagram Pengaturan Jadwal Ketersediaan Klien (Atur Jadwal)" vertex="1">
+                    <mxGeometry height="880" width="1240" x="20" y="20" as="geometry"/>
                 </mxCell>
-                <mxCell id="act_pk_aj" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing Kemasyarakatan (PK)" vertex="1">
+                <mxCell id="act_pk_aj" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="Pembimbing&#10;Kemasyarakatan (PK)" vertex="1">
                     <mxGeometry height="90" width="50" x="100" y="80" as="geometry"/>
                 </mxCell>
                 <mxCell id="line_pk_aj" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;size=0;strokeWidth=1.5;strokeColor=#000000;" value="" vertex="1">
-                    <mxGeometry height="700" x="125" y="170" as="geometry"/>
+                    <mxGeometry height="665" x="120" y="205" as="geometry" width="10"/>
                 </mxCell>
                 <mxCell id="ll_ui_aj" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Form Atur Jadwal (View)" vertex="1">
                     <mxGeometry height="770" width="170" x="360" y="100" as="geometry"/>
@@ -1336,7 +1371,7 @@
                 <mxCell id="ll_ctrl_aj" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="AturJadwalController (Sistem)" vertex="1">
                     <mxGeometry height="770" width="180" x="660" y="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="ll_db_aj" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL (Tabel atur_jadwal &amp; klien)" vertex="1">
+                <mxCell id="ll_db_aj" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontStyle=1;fontSize=12;size=40;strokeWidth=1.5;" value="Database MySQL&#10;(Tabel atur_jadwal &amp; klien)" vertex="1">
                     <mxGeometry height="770" width="220" x="950" y="100" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_pk_aj" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
@@ -1349,7 +1384,7 @@
                     <mxGeometry height="440" width="10" x="745" y="290" as="geometry"/>
                 </mxCell>
                 <mxCell id="actv_db_aj" parent="1" style="html=1;points=[];perimeter=orthogonalPerimeter;fillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;" value="" vertex="1">
-                    <mxGeometry height="260" width="10" x="1055" y="380" as="geometry"/>
+                    <mxGeometry height="180" width="10" x="1055" y="410" as="geometry"/>
                 </mxCell>
                 <mxCell id="m_aj_1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;endFill=1;" value="1. Akses Menu Atur Jadwal &amp; Pilih Klien Terdaftar">
                     <mxGeometry relative="1" as="geometry">
@@ -1375,46 +1410,51 @@
                         <mxPoint x="745" y="330" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="m_aj_5" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;endFill=1;" value="5. Validasi Data Klien, Format Hari, &amp; Jam Mulai">
+                <mxCell id="m_aj_5" edge="1" parent="1" style="html=1;verticalAlign=middle;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;endFill=1;edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=auto;labelPosition=right;align=left;" value="5. Validasi Data Klien, Format Hari, &amp; Jam Mulai">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="755" y="360" as="sourcePoint"/>
-                        <mxPoint x="755" y="360" as="targetPoint"/>
+                        <mxPoint x="755" y="355" as="sourcePoint"/>
+                        <mxPoint x="755" y="385" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="793" y="355"/>
+                            <mxPoint x="793" y="385"/>
+                        </Array>
+                        <mxPoint x="8" as="offset"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="m_aj_6" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;endFill=1;" value="6. SELECT id_klien FROM klien WHERE id_klien = $id">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="755" y="400" as="sourcePoint"/>
-                        <mxPoint x="1055" y="400" as="targetPoint"/>
+                        <mxPoint x="755" y="420" as="sourcePoint"/>
+                        <mxPoint x="1055" y="420" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="m_aj_7" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;dashed=1;endSize=8;" value="7. Return Klien Valid &amp; Terdaftar">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="1055" y="450" as="sourcePoint"/>
-                        <mxPoint x="755" y="450" as="targetPoint"/>
+                        <mxPoint x="1055" y="470" as="sourcePoint"/>
+                        <mxPoint x="755" y="470" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="m_aj_8" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;endFill=1;" value="8. INSERT / UPDATE INTO atur_jadwal (id_klien, hari, jam_mulai)">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="755" y="500" as="sourcePoint"/>
-                        <mxPoint x="1055" y="500" as="targetPoint"/>
+                        <mxPoint x="755" y="520" as="sourcePoint"/>
+                        <mxPoint x="1055" y="520" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="m_aj_9" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;dashed=1;endSize=8;" value="9. Return Status: Record Atur Jadwal Saved">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="1055" y="550" as="sourcePoint"/>
-                        <mxPoint x="755" y="550" as="targetPoint"/>
+                        <mxPoint x="1055" y="570" as="sourcePoint"/>
+                        <mxPoint x="755" y="570" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="m_aj_10" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;dashed=1;endSize=8;" value="10. Response: Success (Redirect with Flash Message)">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="745" y="600" as="sourcePoint"/>
-                        <mxPoint x="450" y="600" as="targetPoint"/>
+                        <mxPoint x="745" y="620" as="sourcePoint"/>
+                        <mxPoint x="450" y="620" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="m_aj_11" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;rounded=0;strokeColor=#000000;strokeWidth=1.5;fontColor=#000000;fontSize=11;labelBackgroundColor=#ffffff;dashed=1;endSize=8;" value="11. Refresh Tabel Jadwal &amp; Tampilkan Notifikasi Sukses">
                     <mxGeometry relative="1" as="geometry">
-                        <mxPoint x="440" y="650" as="sourcePoint"/>
-                        <mxPoint x="130" y="650" as="targetPoint"/>
+                        <mxPoint x="440" y="670" as="sourcePoint"/>
+                        <mxPoint x="130" y="670" as="targetPoint"/>
                     </mxGeometry>
                 </mxCell>
             </root>

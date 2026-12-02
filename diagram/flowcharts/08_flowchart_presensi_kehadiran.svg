@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220.0 1020.0" width="1220.0" height="1020.0" style="background-color:#ffffff;font-family:Arial,Helvetica,sans-serif;">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#000000" /></marker></defs>
+<rect width="1220.0" height="1020.0" fill="#ffffff" />
+<path d="M 610.0 107.0 L 610.0 135.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 610.0 183.0 L 610.0 210.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 610.0 258.0 L 610.0 285.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 535.0 317.5 L 370.0 318.0 L 370.0 385.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="402.0" y="300.75" width="101.0" height="15" fill="#ffffff" />
+<text x="452.5" y="308.75" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Catat Kehadiran</text>
+<path d="M 685.0 317.5 L 890.0 318.0 L 890.0 385.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="718.4" y="300.75" width="138.20000000000002" height="15" fill="#ffffff" />
+<text x="787.5" y="308.75" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Detail / Edit / Hapus</text>
+<path d="M 370.0 435.0 L 370.0 465.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 370.0 513.0 L 370.5 540.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 308.0 571.0 L 195.0 571.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="232.0" y="554.0" width="39.0" height="15" fill="#ffffff" />
+<text x="251.5" y="562.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Tidak</text>
+<path d="M 120.0 547.0 L 120.0 410.0 L 240.0 410.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="109.2" y="470.5" width="57.6" height="15" fill="#ffffff" />
+<text x="138.0" y="478.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Perbaiki</text>
+<path d="M 370.5 602.0 L 370.0 635.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<rect x="378.05" y="610.5" width="20.4" height="15" fill="#ffffff" />
+<text x="388.25" y="618.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Ya</text>
+<path d="M 370.0 685.0 L 370.0 712.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 370.0 760.0 L 370.0 785.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 890.0 435.0 L 890.0 545.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 890.0 595.0 L 890.0 785.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 370.0 833.0 L 370.0 865.0 L 610.0 865.0 L 610.0 905.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<path d="M 890.0 833.0 L 890.0 865.0 L 610.0 865.0 L 610.0 905.0" fill="none" stroke="#000000" stroke-width="1.5" marker-end="url(#arrow)" />
+<text x="610.0" y="35.0" font-size="14" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">FLOWCHART PENCATATAN PRESENSI &amp; BUKTI KEHADIRAN KLIEN (PK)</text>
+<rect x="540.0" y="65.0" width="140.0" height="42.0" rx="21.0" ry="21.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+<text x="610.0" y="86.0" font-size="12" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Mulai</text>
+<rect x="465.0" y="135.0" width="290.0" height="48.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="610.0" y="152.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Klien Hadir Wajib Lapor; PK Akses</text>
+<text x="610.0" y="166.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Menu Catatan Kehadiran / Form Kehadiran</text>
+<polygon points="479.0,210.0 755.0,210.0 741.0,258.0 465.0,258.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="610.0" y="227.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Tabel Kehadiran &amp; Tombol Aksi</text>
+<text x="610.0" y="241.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">(Catat Kehadiran / Detail / Edit / Hapus)</text>
+<polygon points="610.0,285.0 685.0,317.5 610.0,350.0 535.0,317.5" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="610.0" y="317.5" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Pilih Operasi?</text>
+<polygon points="254.0,385.0 500.0,385.0 486.0,435.0 240.0,435.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="370.0" y="403.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Pilih Klien, Tgl &amp; Jam Hadir, Status,</text>
+<text x="370.0" y="417.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Catatan &amp; Upload Foto / Kamera Base64</text>
+<rect x="240.0" y="465.0" width="260.0" height="48.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="370.0" y="482.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Validasi Input &amp; Format Bukti</text>
+<text x="370.0" y="496.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">(JPG/PNG/WEBP/SVG/PDF, Maks 10MB)</text>
+<polygon points="370.5,540.0 433.0,571.0 370.5,602.0 308.0,571.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="370.5" y="564.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Data &amp; Berkas</text>
+<text x="370.5" y="578.0" font-size="10.5" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Valid?</text>
+<polygon points="59.0,547.0 195.0,547.0 181.0,595.0 45.0,595.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="120.0" y="564.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Error</text>
+<text x="120.0" y="578.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Validasi</text>
+<rect x="240.0" y="635.0" width="260.0" height="50.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="370.0" y="653.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Simpan Foto ke /storage/kehadiran/</text>
+<text x="370.0" y="667.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">&amp; Auto-Link / Buat Jadwal Bimbingan</text>
+<rect x="240.0" y="712.0" width="260.0" height="48.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="370.0" y="729.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Simpan ke kehadiran_klien &amp; Sinkronkan</text>
+<text x="370.0" y="743.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Status di jadwal_bimbingan</text>
+<polygon points="259.0,785.0 495.0,785.0 481.0,833.0 245.0,833.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="370.0" y="809.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Notifikasi Berhasil &amp; Perbarui Tabel</text>
+<polygon points="784.0,385.0 1010.0,385.0 996.0,435.0 770.0,435.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="890.0" y="403.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Klik Detail / Edit Presensi / Hapus</text>
+<text x="890.0" y="417.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">pada Baris Catatan Kehadiran</text>
+<rect x="765.0" y="545.0" width="250.0" height="50.0" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="890.0" y="563.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Detail, Update Foto/Status,</text>
+<text x="890.0" y="577.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">atau Hapus Foto + Jadwal Terkait</text>
+<polygon points="779.0,785.0 1015.0,785.0 1001.0,833.0 765.0,833.0" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+<text x="890.0" y="802.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">Tampilkan Rincian / Notifikasi Sukses</text>
+<text x="890.0" y="816.0" font-size="10.5" fill="#000000" text-anchor="middle" dominant-baseline="central">&amp; Perbarui Tabel Kehadiran</text>
+<rect x="540.0" y="905.0" width="140.0" height="42.0" rx="21.0" ry="21.0" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+<text x="610.0" y="926.0" font-size="12" font-weight="bold" fill="#000000" text-anchor="middle" dominant-baseline="central">Selesai</text>
+</svg>
