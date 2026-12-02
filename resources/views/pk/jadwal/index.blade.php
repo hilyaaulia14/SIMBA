@@ -14,9 +14,9 @@
     </div>
 
     <!-- Standalone Filter Bar (Di Luar Card Tabel Sesuai Figma) -->
-    <div class="d-flex align-items-center gap-2 mb-4 flex-wrap">
-        <form action="{{ route('pk.jadwal.index') }}" method="GET" class="d-flex align-items-center gap-2 flex-grow-1 flex-wrap">
-            <div style="width: 250px;">
+    <div class="d-flex align-items-center gap-2 mb-4 flex-wrap simba-filter-toolbar">
+        <form action="{{ route('pk.jadwal.index') }}" method="GET" class="d-flex align-items-center gap-2 flex-grow-1 flex-wrap simba-filter-form">
+            <div class="simba-filter-search" style="width: 250px;">
                 <div class="input-group">
                     <span class="input-group-text bg-white border-end-0 text-muted" style="border-radius: 50px 0 0 50px; border-color: var(--simba-border); padding-left: 1.15rem;">
                         <img src="{{ asset('assets/images/cari.svg') }}" alt="Cari" style="width: 15px; height: 15px; object-fit: contain;">
@@ -25,7 +25,7 @@
                 </div>
             </div>
 
-            <div style="width: 170px;">
+            <div class="simba-filter-date" style="width: 170px;">
                 <input type="date" name="tgl_bimbingan" class="form-control form-control-sm filter-pill-input" value="{{ request('tgl_bimbingan') }}" placeholder="DD/MM/YY" onchange="this.form.submit()">
             </div>
 
@@ -109,7 +109,7 @@
         </div>
 
         @if($jadwalList->hasPages() || $jadwalList->total() > 0)
-            <div class="p-3 px-4 border-top d-flex justify-content-between align-items-center" style="font-size: 0.84rem; color: #64748B;">
+            <div class="p-3 px-4 border-top d-flex justify-content-between align-items-center flex-wrap gap-2 simba-pagination-footer" style="font-size: 0.84rem; color: #64748B;">
                 <span>
                     @if($jadwalList->total() > 0 && $jadwalList->total() <= $jadwalList->perPage())
                         Menampilkan {{ $jadwalList->total() }} dari {{ $jadwalList->total() }} jadwal
@@ -142,13 +142,13 @@
                     <div class="spinner-border text-primary" role="status"></div>
                 </div>
             </div>
-            <div class="modal-footer-figma justify-content-between">
+            <div class="modal-footer-figma justify-content-between simba-modal-footer-split">
                 <div>
                     <button type="button" class="btn btn-outline-danger px-4" id="detail_jadwal_btn_delete" style="border-radius: 8px;">
                         <i class="bi bi-trash me-1"></i> Hapus
                     </button>
                 </div>
-                <div class="d-flex gap-2">
+                <div class="d-flex gap-2 flex-wrap">
                     <button type="button" class="btn-hubungi-klien" id="detail_jadwal_btn_wa">
                         <img src="{{ asset('assets/images/hubungi_klien.svg') }}" alt="Hubungi">
                         <span>Hubungi Klien</span>
@@ -213,7 +213,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="modal-footer-figma">
+                <div class="modal-footer-figma simba-modal-footer-actions">
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Batal</button>
                     <button type="submit" class="btn btn-figma-save">Simpan</button>
                 </div>
@@ -252,7 +252,7 @@
                         </div>
 
                         <div class="col-12">
-                            <div class="d-flex align-items-center justify-content-between mb-2">
+                            <div class="d-flex align-items-center justify-content-between mb-2 simba-camera-header">
                                 <label class="form-label-figma mb-0">Bukti Dokumentasi</label>
                                 <div class="btn-group btn-group-sm p-1 rounded-pill" style="background-color: #F1F5F9; border: 1px solid #E2E8F0;">
                                     <button type="button" class="btn btn-sm rounded-pill px-3 py-1 fw-medium" id="btn_mode_upload_jadwal" onclick="setKehadiranMediaMode('jadwal', 'upload')" style="background-color: #102A45; color: #FFFFFF; font-size: 0.78rem;">
@@ -282,7 +282,7 @@
                             <div id="container_camera_jadwal" class="d-none">
                                 <div class="p-3 rounded-3 text-center" style="background: #0B132B; border: 1.5px solid #1C2541;">
                                     <!-- Live Video View -->
-                                    <div id="camera_feed_wrap_jadwal" class="position-relative mx-auto rounded-3 overflow-hidden bg-black" style="max-width: 100%; width: 440px; height: 260px; display: flex; align-items: center; justify-content: center;">
+                                    <div id="camera_feed_wrap_jadwal" class="position-relative mx-auto rounded-3 overflow-hidden bg-black simba-camera-stage" style="max-width: 100%; width: 440px; height: 260px; display: flex; align-items: center; justify-content: center;">
                                         <video id="camera_video_jadwal" autoplay playsinline class="w-100 h-100" style="object-fit: cover;"></video>
                                         <div class="position-absolute top-0 start-0 m-2 px-2 py-1 rounded text-white d-flex align-items-center gap-1 shadow-sm" style="background: rgba(220, 38, 38, 0.88); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.5px;">
                                             <span class="spinner-grow spinner-grow-sm" style="width: 8px; height: 8px;" role="status"></span>
@@ -292,7 +292,7 @@
                                     </div>
 
                                     <!-- Preview Hasil Jepretan -->
-                                    <div id="camera_preview_wrap_jadwal" class="d-none position-relative mx-auto rounded-3 overflow-hidden" style="max-width: 100%; width: 440px; height: 260px; background: #000;">
+                                    <div id="camera_preview_wrap_jadwal" class="d-none position-relative mx-auto rounded-3 overflow-hidden simba-camera-stage" style="max-width: 100%; width: 440px; height: 260px; background: #000;">
                                         <img id="camera_captured_img_jadwal" class="w-100 h-100" style="object-fit: contain;" alt="Hasil Kamera">
                                         <div class="position-absolute top-0 start-0 m-2 px-2 py-1 rounded text-white d-flex align-items-center gap-1 shadow-sm" style="background: rgba(16, 185, 129, 0.95); font-size: 0.72rem; font-weight: 600;">
                                             <i class="bi bi-check-circle-fill"></i> Foto Siap Digunakan
@@ -303,7 +303,7 @@
                                     <input type="hidden" name="foto_kehadiran_base64" id="foto_kehadiran_base64_jadwal">
 
                                     <!-- Controls -->
-                                    <div class="d-flex justify-content-center align-items-center gap-2 mt-3 flex-wrap">
+                                    <div class="d-flex justify-content-center align-items-center gap-2 mt-3 flex-wrap simba-camera-controls">
                                         <div id="camera_live_controls_jadwal" class="d-flex gap-2">
                                             <button type="button" class="btn btn-sm btn-light d-inline-flex align-items-center gap-1 px-3 py-2 fw-medium shadow-sm" onclick="switchCameraFacing('jadwal')" style="border-radius: 8px; font-size: 0.82rem;">
                                                 <i class="bi bi-arrow-repeat"></i> Ganti Kamera
@@ -334,7 +334,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="modal-footer-figma">
+                <div class="modal-footer-figma simba-modal-footer-actions">
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Batal</button>
                     <button type="submit" class="btn btn-figma-save">Simpan</button>
                 </div>

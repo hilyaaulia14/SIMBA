@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <meta name="theme-color" content="#102A45">
@@ -26,8 +26,8 @@
 
     <!-- 1. Top Navbar Header -->
     <header id="topbar-header">
-        <div class="d-flex align-items-center gap-3">
-            <button class="btn btn-sm text-white d-lg-none p-0" id="sidebarToggleBtn" aria-label="Toggle Menu">
+        <div class="d-flex align-items-center gap-3 header-left-group">
+            <button class="btn btn-sm text-white d-lg-none p-0" id="sidebarToggleBtn" aria-label="Toggle Menu" aria-expanded="false">
                 <i class="bi bi-list fs-3"></i>
             </button>
             <a href="{{ Auth::user()->isAdmin() ? route('admin.dashboard') : route('pk.dashboard') }}" class="header-brand">
@@ -156,6 +156,7 @@
             </form>
         </div>
     </aside>
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
 
     <!-- 3. Main Content Container -->
     <main id="content-wrapper">

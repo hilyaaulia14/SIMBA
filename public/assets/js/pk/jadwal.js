@@ -20,7 +20,7 @@ function showDetailJadwal(id) {
                         <span>Buka Dokumen PDF</span>
                    </a>`
                 : `<a href="${fotoUrl}" target="_blank" title="Klik untuk membuka ukuran penuh">
-                        <img src="${fotoUrl}" alt="Bukti Kehadiran" class="rounded-3 shadow-sm" style="max-height: 140px; max-width: 220px; object-fit: contain; cursor: pointer; border: 2px solid #CBD5E1;">
+                        <img src="${fotoUrl}" alt="Bukti Kehadiran" class="rounded-3 shadow-sm img-fluid" style="max-height: 140px; max-width: 220px; object-fit: contain; cursor: pointer; border: 2px solid #CBD5E1;">
                    </a>`;
 
             fotoBuktiHtml = `
@@ -62,7 +62,7 @@ function showDetailJadwal(id) {
                 </div>
                 <div class="col-md-6">
                     <div class="form-label-figma">Nomor Telepon Klien</div>
-                    <div class="d-flex align-items-center gap-2 mt-1">
+                    <div class="d-flex align-items-center gap-2 mt-1 flex-wrap">
                         <span class="fw-medium text-dark">${data.klien && data.klien.telepon ? data.klien.telepon : '-'}</span>
                         <button type="button" class="btn-hubungi-klien py-1 px-2" style="height: 28px; font-size: 0.76rem;" onclick="hubungiKlien('${(data.klien ? data.klien.nama_klien : '-').replace(/'/g, "\\'")}', '${(data.klien && data.klien.telepon ? data.klien.telepon : '').replace(/'/g, "\\'")}', '${(res.formatted_date || '').replace(/'/g, "\\'")}', '${data.jam_mulai ? data.jam_mulai.substring(0, 5) : ''}', '${(data.pegawai ? data.pegawai.nama_pegawai : '').replace(/'/g, "\\'")}', '${(data.keterangan || '').replace(/'/g, "\\'")}')">
                             <img src="${hubungiIconUrl}" alt="Hubungi">

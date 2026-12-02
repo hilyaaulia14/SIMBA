@@ -57,7 +57,7 @@ function renderDokumenDetailHtml(dokumenUrl, fileName, fileExt, downloadUrl) {
     let previewBody = '';
     if (isPdf) {
         previewBody = `
-            <div class="rounded-3 overflow-hidden border mt-2 shadow-sm" style="height: 380px; background-color: #525659;">
+            <div class="rounded-3 overflow-hidden border mt-2 shadow-sm simba-pdf-preview-box" style="height: 380px; background-color: #525659;">
                 <iframe src="${dokumenUrl}#toolbar=0" width="100%" height="100%" style="border: none;"></iframe>
             </div>
         `;
@@ -84,15 +84,15 @@ function renderDokumenDetailHtml(dokumenUrl, fileName, fileExt, downloadUrl) {
         <div class="col-12 mt-3 pt-3 border-top">
             <div class="form-label-figma mb-2" style="font-weight: 600; color: #102A45; font-size: 0.88rem;">File Arsip Dokumen</div>
             <div class="p-3 rounded-3" style="background-color: #F8FAFC; border: 1px solid #E2E8F0;">
-                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
-                    <div class="d-flex align-items-center gap-2">
-                        <i class="bi ${iconClass} fs-3"></i>
-                        <div>
-                            <div class="fw-semibold text-dark text-truncate" style="max-width: 320px;" title="${fileName || 'Berkas Dokumen'}">${fileName || 'Berkas Dokumen'}</div>
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2 simba-doc-header">
+                    <div class="d-flex align-items-center gap-2 simba-doc-info">
+                        <i class="bi ${iconClass} fs-3 flex-shrink-0"></i>
+                        <div style="min-width: 0; flex: 1;">
+                            <div class="fw-semibold text-dark text-truncate simba-doc-filename" style="max-width: 320px;" title="${fileName || 'Berkas Dokumen'}">${fileName || 'Berkas Dokumen'}</div>
                             <div>${typeBadge}</div>
                         </div>
                     </div>
-                    <div class="d-flex align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2 simba-doc-actions">
                         <a href="${dokumenUrl}" target="_blank" class="btn-preview-figma">
                             <i class="bi bi-eye"></i> Preview
                         </a>
@@ -141,17 +141,17 @@ function renderEditFilePreview(previewContainerId, labelId, dokumenUrl, fileName
 
         previewBox.innerHTML = `
             <div class="p-3 rounded-3 border" style="background-color: #F8FAFC; border-color: #CBD5E1 !important;">
-                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
-                    <div class="d-flex align-items-center gap-2">
-                        <i class="bi ${iconClass} fs-3"></i>
-                        <div>
-                            <div class="fw-semibold text-dark text-truncate" style="max-width: 260px;" title="${fileName}">${fileName}</div>
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 simba-doc-header">
+                    <div class="d-flex align-items-center gap-2 simba-doc-info">
+                        <i class="bi ${iconClass} fs-3 flex-shrink-0"></i>
+                        <div style="min-width: 0; flex: 1;">
+                            <div class="fw-semibold text-dark text-truncate simba-doc-filename" style="max-width: 260px;" title="${fileName}">${fileName}</div>
                             <span class="badge" style="background-color: #DCFCE7; color: #16A34A; font-size: 0.72rem; font-weight: 500;">
                                 <i class="bi bi-check-circle me-1"></i> File Tersimpan
                             </span>
                         </div>
                     </div>
-                    <div class="d-flex align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2 simba-doc-actions">
                         <a href="${dokumenUrl}" target="_blank" class="btn-preview-figma">
                             <i class="bi bi-eye"></i> Preview
                         </a>

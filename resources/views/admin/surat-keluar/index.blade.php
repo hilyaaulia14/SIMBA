@@ -14,9 +14,9 @@
     </div>
 
     <!-- Standalone Filter & Action Bar (Di Luar Card Tabel Sesuai Figma) -->
-    <div class="d-flex align-items-center justify-content-between gap-3 mb-4 flex-wrap">
-        <form action="{{ route('admin.surat-keluar.index') }}" method="GET" class="d-flex align-items-center gap-2 flex-grow-1 flex-wrap">
-            <div style="width: 250px;">
+    <div class="d-flex align-items-center justify-content-between gap-3 mb-4 flex-wrap simba-filter-toolbar">
+        <form action="{{ route('admin.surat-keluar.index') }}" method="GET" class="d-flex align-items-center gap-2 flex-grow-1 flex-wrap simba-filter-form">
+            <div class="simba-filter-search" style="width: 250px;">
                 <div class="input-group">
                     <span class="input-group-text bg-white border-end-0 text-muted" style="border-radius: 50px 0 0 50px; border-color: var(--simba-border); padding-left: 1.15rem;">
                         <img src="{{ asset('assets/images/cari.svg') }}" alt="Cari" style="width: 15px; height: 15px; object-fit: contain;">
@@ -25,11 +25,11 @@
                 </div>
             </div>
 
-            <div style="width: 170px;">
+            <div class="simba-filter-date" style="width: 170px;">
                 <input type="date" name="tgl_keluar" class="form-control form-control-sm filter-pill-input" value="{{ request('tgl_keluar') }}" placeholder="DD/MM/YY" onchange="this.form.submit()">
             </div>
 
-            <div style="width: 180px;">
+            <div class="simba-filter-select" style="width: 180px;">
                 <select name="id_surat" class="form-select form-select-sm filter-pill-input" onchange="this.form.submit()">
                     <option value="">Filter</option>
                     @foreach($klasifikasiSurat as $klas)
@@ -47,7 +47,7 @@
             @endif
         </form>
 
-        <div>
+        <div class="simba-filter-action">
             <button class="btn-simba-primary" data-bs-toggle="modal" data-bs-target="#modalTambahSuratKeluar">
                 <i class="bi bi-plus-lg"></i>
                 <span>Tambah Surat</span>
@@ -105,7 +105,7 @@
         </div>
 
         @if($suratKeluarList->hasPages() || $suratKeluarList->total() > 0)
-            <div class="p-3 px-4 border-top d-flex justify-content-between align-items-center" style="font-size: 0.84rem; color: #64748B;">
+            <div class="p-3 px-4 border-top d-flex justify-content-between align-items-center flex-wrap gap-2 simba-pagination-footer" style="font-size: 0.84rem; color: #64748B;">
                 <span>
                     @if($suratKeluarList->total() > 0 && $suratKeluarList->total() <= $suratKeluarList->perPage())
                         Menampilkan {{ $suratKeluarList->total() }} dari {{ $suratKeluarList->total() }} surat
@@ -179,7 +179,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="modal-footer-figma">
+                <div class="modal-footer-figma simba-modal-footer-actions">
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Batal</button>
                     <button type="submit" class="btn btn-figma-save">Simpan</button>
                 </div>
@@ -204,7 +204,7 @@
                     <div class="spinner-border text-primary" role="status"></div>
                 </div>
             </div>
-            <div class="modal-footer-figma justify-content-between">
+            <div class="modal-footer-figma justify-content-between simba-modal-footer-split">
                 <div>
                     <button type="button" class="btn btn-outline-danger px-4" id="detail_sk_btn_delete" style="border-radius: 8px;">
                         <i class="bi bi-trash me-1"></i> Hapus
@@ -277,7 +277,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="modal-footer-figma">
+                <div class="modal-footer-figma simba-modal-footer-actions">
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Batal</button>
                     <button type="submit" class="btn btn-figma-save">Simpan</button>
                 </div>
