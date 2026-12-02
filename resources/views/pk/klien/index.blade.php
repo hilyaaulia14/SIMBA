@@ -14,9 +14,9 @@
     </div>
 
     <!-- Standalone Filter & Action Bar (Di Luar Card Tabel Sesuai Figma) -->
-    <div class="d-flex align-items-center justify-content-between gap-3 mb-4 flex-wrap">
-        <form action="{{ route('pk.klien.index') }}" method="GET" class="d-flex align-items-center gap-2 flex-grow-1">
-            <div style="max-width: 280px; width: 100%;">
+    <div class="d-flex align-items-center justify-content-between gap-3 mb-4 flex-wrap simba-filter-toolbar">
+        <form action="{{ route('pk.klien.index') }}" method="GET" class="d-flex align-items-center gap-2 flex-grow-1 flex-wrap simba-filter-form">
+            <div class="simba-filter-search" style="max-width: 280px; width: 100%;">
                 <div class="input-group">
                     <span class="input-group-text bg-white border-end-0 text-muted" style="border-radius: 50px 0 0 50px; border-color: var(--simba-border); padding-left: 1.15rem;">
                         <img src="{{ asset('assets/images/cari.svg') }}" alt="Cari" style="width: 15px; height: 15px; object-fit: contain;">
@@ -32,7 +32,7 @@
             @endif
         </form>
 
-        <div>
+        <div class="simba-filter-action">
             <button class="btn-simba-primary" data-bs-toggle="modal" data-bs-target="#modalTambahKlien">
                 <i class="bi bi-plus-lg"></i>
                 <span>Tambah Klien</span>
@@ -104,7 +104,7 @@
         </div>
 
         @if($klienList->hasPages() || $klienList->total() > 0)
-            <div class="p-3 px-4 border-top d-flex justify-content-between align-items-center" style="font-size: 0.84rem; color: #64748B;">
+            <div class="p-3 px-4 border-top d-flex justify-content-between align-items-center flex-wrap gap-2 simba-pagination-footer" style="font-size: 0.84rem; color: #64748B;">
                 <span>
                     @if($klienList->total() > 0 && $klienList->total() <= $klienList->perPage())
                         Menampilkan {{ $klienList->total() }} dari {{ $klienList->total() }} klien
@@ -190,7 +190,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="modal-footer-figma">
+                <div class="modal-footer-figma simba-modal-footer-actions">
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Batal</button>
                     <button type="submit" class="btn btn-figma-save">Simpan</button>
                 </div>
@@ -215,7 +215,7 @@
                     <div class="spinner-border text-primary" role="status"></div>
                 </div>
             </div>
-            <div class="modal-footer-figma">
+            <div class="modal-footer-figma simba-modal-footer-actions">
                 <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Tutup</button>
                 <button type="button" class="btn btn-figma-save" id="detail_klien_btn_edit">Edit Klien</button>
             </div>
@@ -293,7 +293,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="modal-footer-figma">
+                <div class="modal-footer-figma simba-modal-footer-actions">
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Batal</button>
                     <button type="submit" class="btn btn-figma-save">Simpan Perubahan</button>
                 </div>

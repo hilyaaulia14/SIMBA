@@ -7,18 +7,18 @@
 
     <!-- Page Header -->
     <div class="mb-4">
-        <h3 class="fw-bold mb-1" style="color: var(--simba-navy); font-size: 1.75rem;">Profil Saya</h3>
-        <p class="mb-0" style="font-size: 0.95rem; font-weight: 500; color: #0F2A4A !important;">Kelola informasi akun Anda</p>
+        <h3 class="page-title-main fw-bold mb-1" style="color: var(--simba-navy); font-size: 1.75rem;">Profil Saya</h3>
+        <p class="page-subtitle-main mb-0" style="font-size: 0.95rem; font-weight: 500; color: #0F2A4A !important;">Kelola informasi akun Anda</p>
     </div>
 
     <form action="{{ route('admin.profile.update') }}" method="POST" enctype="multipart/form-data">
         @csrf
         @method('PUT')
 
-        <div class="row g-4">
+        <div class="row g-3 g-md-4">
             <!-- Left Card: Avatar -->
             <div class="col-12 col-md-4 col-lg-4">
-                <div class="card border-0 shadow-sm p-4 text-center d-flex flex-column align-items-center justify-content-center" style="border-radius: 16px; min-height: 260px;">
+                <div class="card border-0 shadow-sm p-4 text-center d-flex flex-column align-items-center justify-content-center simba-profile-avatar-card" style="border-radius: 16px; min-height: 260px;">
                     <div class="position-relative d-inline-block mx-auto mb-3">
                         @if($admin->foto)
                             <img id="avatar-preview-img" src="{{ $admin->foto_url }}" alt="{{ $admin->nama_pegawai }}" class="rounded-circle shadow-sm" style="width: 88px; height: 88px; object-fit: cover;">
@@ -41,7 +41,7 @@
 
             <!-- Right Card: Informasi Akun -->
             <div class="col-12 col-md-8 col-lg-8">
-                <div class="card border-0 shadow-sm p-4" style="border-radius: 16px;">
+                <div class="card border-0 shadow-sm p-4 simba-profile-info-card" style="border-radius: 16px;">
                     <div class="border-bottom pb-3 mb-4">
                         <h5 class="fw-bold mb-1" style="color: var(--simba-navy); font-size: 1.25rem;">Informasi Akun</h5>
                         <p class="small mb-0" style="font-size: 0.88rem; font-weight: 500; color: #0F2A4A !important;">Perbarui data profil Anda</p>
@@ -71,7 +71,7 @@
                     </div>
 
                     <div class="d-flex justify-content-end mt-4 pt-2">
-                        <button type="submit" class="btn text-white fw-semibold px-4 py-2" style="background-color: var(--simba-navy); border-radius: 8px; font-size: 0.9rem;">
+                        <button type="submit" class="btn text-white fw-semibold px-4 py-2 simba-btn-submit-mobile" style="background-color: var(--simba-navy); border-radius: 8px; font-size: 0.9rem;">
                             Simpan Perubahan
                         </button>
                     </div>

@@ -11,7 +11,7 @@
             <h3 class="page-title-main">Bukti Kehadiran</h3>
             <p class="page-subtitle-main">Dokumentasi absensi fisik tatap muka, foto wajib lapor, dan evaluasi kepribadian klien</p>
         </div>
-        <div>
+        <div class="simba-filter-action">
             <button class="btn-simba-primary" data-bs-toggle="modal" data-bs-target="#modalTambahKehadiran">
                 <i class="bi bi-camera-fill"></i>
                 <span>Catat Kehadiran</span>
@@ -20,9 +20,9 @@
     </div>
 
     <!-- Standalone Filter Bar (Di Luar Card Tabel Sesuai Figma) -->
-    <div class="d-flex align-items-center gap-2 mb-4 flex-wrap">
-        <form action="{{ route('pk.kehadiran.index') }}" method="GET" class="d-flex align-items-center gap-2 flex-grow-1 flex-wrap">
-            <div style="max-width: 340px; width: 100%;">
+    <div class="d-flex align-items-center gap-2 mb-4 flex-wrap simba-filter-toolbar">
+        <form action="{{ route('pk.kehadiran.index') }}" method="GET" class="d-flex align-items-center gap-2 flex-grow-1 flex-wrap simba-filter-form">
+            <div class="simba-filter-search" style="max-width: 340px; width: 100%;">
                 <div class="input-group">
                     <span class="input-group-text bg-white border-end-0 text-muted" style="border-radius: 50px 0 0 50px; border-color: var(--simba-border); padding-left: 1.15rem;">
                         <img src="{{ asset('assets/images/cari.svg') }}" alt="Cari" style="width: 15px; height: 15px; object-fit: contain;">
@@ -31,7 +31,7 @@
                 </div>
             </div>
 
-            <div style="width: 180px;">
+            <div class="simba-filter-date" style="width: 180px;">
                 <input type="date" name="tgl_hadir" class="form-control form-control-sm filter-pill-input" value="{{ request('tgl_hadir') }}" onchange="this.form.submit()" title="Filter berdasarkan tanggal">
             </div>
 
@@ -130,7 +130,7 @@
         </div>
 
         @if($kehadiranList->hasPages() || $kehadiranList->total() > 0)
-            <div class="p-3 px-4 border-top d-flex justify-content-between align-items-center flex-wrap gap-2" style="font-size: 0.84rem; color: #64748B;">
+            <div class="p-3 px-4 border-top d-flex justify-content-between align-items-center flex-wrap gap-2 simba-pagination-footer" style="font-size: 0.84rem; color: #64748B;">
                 <span>
                     @if($kehadiranList->total() > 0 && $kehadiranList->total() <= $kehadiranList->perPage())
                         Menampilkan {{ $kehadiranList->total() }} dari {{ $kehadiranList->total() }} presensi
@@ -182,7 +182,7 @@
                         </div>
 
                         <div class="col-12">
-                            <div class="d-flex align-items-center justify-content-between mb-2">
+                            <div class="d-flex align-items-center justify-content-between mb-2 simba-camera-header">
                                 <label class="form-label-figma mb-0">Bukti Dokumentasi</label>
                                 <div class="btn-group btn-group-sm p-1 rounded-pill" style="background-color: #F1F5F9; border: 1px solid #E2E8F0;">
                                     <button type="button" class="btn btn-sm rounded-pill px-3 py-1 fw-medium" id="btn_mode_upload_tambah" onclick="setKehadiranMediaMode('tambah', 'upload')" style="background-color: #102A45; color: #FFFFFF; font-size: 0.78rem;">
@@ -212,7 +212,7 @@
                             <div id="container_camera_tambah" class="d-none">
                                 <div class="p-3 rounded-3 text-center" style="background: #0B132B; border: 1.5px solid #1C2541;">
                                     <!-- Live Video View -->
-                                    <div id="camera_feed_wrap_tambah" class="position-relative mx-auto rounded-3 overflow-hidden bg-black" style="max-width: 100%; width: 440px; height: 260px; display: flex; align-items: center; justify-content: center;">
+                                    <div id="camera_feed_wrap_tambah" class="position-relative mx-auto rounded-3 overflow-hidden bg-black simba-camera-stage" style="max-width: 100%; width: 440px; height: 260px; display: flex; align-items: center; justify-content: center;">
                                         <video id="camera_video_tambah" autoplay playsinline class="w-100 h-100" style="object-fit: cover;"></video>
                                         <div class="position-absolute top-0 start-0 m-2 px-2 py-1 rounded text-white d-flex align-items-center gap-1 shadow-sm" style="background: rgba(220, 38, 38, 0.88); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.5px;">
                                             <span class="spinner-grow spinner-grow-sm" style="width: 8px; height: 8px;" role="status"></span>
@@ -222,7 +222,7 @@
                                     </div>
 
                                     <!-- Preview Hasil Jepretan -->
-                                    <div id="camera_preview_wrap_tambah" class="d-none position-relative mx-auto rounded-3 overflow-hidden" style="max-width: 100%; width: 440px; height: 260px; background: #000;">
+                                    <div id="camera_preview_wrap_tambah" class="d-none position-relative mx-auto rounded-3 overflow-hidden simba-camera-stage" style="max-width: 100%; width: 440px; height: 260px; background: #000;">
                                         <img id="camera_captured_img_tambah" class="w-100 h-100" style="object-fit: contain;" alt="Hasil Kamera">
                                         <div class="position-absolute top-0 start-0 m-2 px-2 py-1 rounded text-white d-flex align-items-center gap-1 shadow-sm" style="background: rgba(16, 185, 129, 0.95); font-size: 0.72rem; font-weight: 600;">
                                             <i class="bi bi-check-circle-fill"></i> Foto Siap Digunakan
@@ -233,7 +233,7 @@
                                     <input type="hidden" name="foto_kehadiran_base64" id="foto_kehadiran_base64_tambah">
 
                                     <!-- Controls -->
-                                    <div class="d-flex justify-content-center align-items-center gap-2 mt-3 flex-wrap">
+                                    <div class="d-flex justify-content-center align-items-center gap-2 mt-3 flex-wrap simba-camera-controls">
                                         <div id="camera_live_controls_tambah" class="d-flex gap-2">
                                             <button type="button" class="btn btn-sm btn-light d-inline-flex align-items-center gap-1 px-3 py-2 fw-medium shadow-sm" onclick="switchCameraFacing('tambah')" style="border-radius: 8px; font-size: 0.82rem;">
                                                 <i class="bi bi-arrow-repeat"></i> Ganti Kamera
@@ -267,7 +267,7 @@
                         <input type="hidden" name="jam_hadir" value="{{ date('H:i') }}">
                     </div>
                 </div>
-                <div class="modal-footer-figma">
+                <div class="modal-footer-figma simba-modal-footer-actions">
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Batal</button>
                     <button type="submit" class="btn btn-figma-save">Simpan</button>
                 </div>
@@ -359,7 +359,7 @@
                         </div>
 
                         <div class="col-12">
-                            <div class="d-flex align-items-center justify-content-between mb-2">
+                            <div class="d-flex align-items-center justify-content-between mb-2 simba-camera-header">
                                 <label class="form-label-figma mb-0">Bukti Dokumentasi</label>
                                 <div class="btn-group btn-group-sm p-1 rounded-pill" style="background-color: #F1F5F9; border: 1px solid #E2E8F0;">
                                     <button type="button" class="btn btn-sm rounded-pill px-3 py-1 fw-medium" id="btn_mode_upload_edit" onclick="setKehadiranMediaMode('edit', 'upload')" style="background-color: #102A45; color: #FFFFFF; font-size: 0.78rem;">
@@ -389,7 +389,7 @@
                             <div id="container_camera_edit" class="d-none">
                                 <div class="p-3 rounded-3 text-center" style="background: #0B132B; border: 1.5px solid #1C2541;">
                                     <!-- Live Video View -->
-                                    <div id="camera_feed_wrap_edit" class="position-relative mx-auto rounded-3 overflow-hidden bg-black" style="max-width: 100%; width: 440px; height: 260px; display: flex; align-items: center; justify-content: center;">
+                                    <div id="camera_feed_wrap_edit" class="position-relative mx-auto rounded-3 overflow-hidden bg-black simba-camera-stage" style="max-width: 100%; width: 440px; height: 260px; display: flex; align-items: center; justify-content: center;">
                                         <video id="camera_video_edit" autoplay playsinline class="w-100 h-100" style="object-fit: cover;"></video>
                                         <div class="position-absolute top-0 start-0 m-2 px-2 py-1 rounded text-white d-flex align-items-center gap-1 shadow-sm" style="background: rgba(220, 38, 38, 0.88); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.5px;">
                                             <span class="spinner-grow spinner-grow-sm" style="width: 8px; height: 8px;" role="status"></span>
@@ -399,7 +399,7 @@
                                     </div>
 
                                     <!-- Preview Hasil Jepretan -->
-                                    <div id="camera_preview_wrap_edit" class="d-none position-relative mx-auto rounded-3 overflow-hidden" style="max-width: 100%; width: 440px; height: 260px; background: #000;">
+                                    <div id="camera_preview_wrap_edit" class="d-none position-relative mx-auto rounded-3 overflow-hidden simba-camera-stage" style="max-width: 100%; width: 440px; height: 260px; background: #000;">
                                         <img id="camera_captured_img_edit" class="w-100 h-100" style="object-fit: contain;" alt="Hasil Kamera">
                                         <div class="position-absolute top-0 start-0 m-2 px-2 py-1 rounded text-white d-flex align-items-center gap-1 shadow-sm" style="background: rgba(16, 185, 129, 0.95); font-size: 0.72rem; font-weight: 600;">
                                             <i class="bi bi-check-circle-fill"></i> Foto Siap Digunakan
@@ -410,7 +410,7 @@
                                     <input type="hidden" name="foto_kehadiran_base64" id="foto_kehadiran_base64_edit">
 
                                     <!-- Controls -->
-                                    <div class="d-flex justify-content-center align-items-center gap-2 mt-3 flex-wrap">
+                                    <div class="d-flex justify-content-center align-items-center gap-2 mt-3 flex-wrap simba-camera-controls">
                                         <div id="camera_live_controls_edit" class="d-flex gap-2">
                                             <button type="button" class="btn btn-sm btn-light d-inline-flex align-items-center gap-1 px-3 py-2 fw-medium shadow-sm" onclick="switchCameraFacing('edit')" style="border-radius: 8px; font-size: 0.82rem;">
                                                 <i class="bi bi-arrow-repeat"></i> Ganti Kamera
@@ -443,7 +443,7 @@
                         <input type="hidden" name="id_jadwal_bimbingan" id="edit_kehadiran_id_jadwal">
                     </div>
                 </div>
-                <div class="modal-footer-figma">
+                <div class="modal-footer-figma simba-modal-footer-actions">
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Batal</button>
                     <button type="submit" class="btn btn-figma-save">Simpan</button>
                 </div>

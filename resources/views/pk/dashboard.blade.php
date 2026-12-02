@@ -20,7 +20,7 @@
     </div>
 
     <!-- 3 Metric Cards (Figma Exact) -->
-    <div class="row g-4 mb-5">
+    <div class="row g-3 g-md-4 mb-4 mb-md-5">
         <div class="col-12 col-md-4">
             <div class="metric-card-figma">
                 <div class="metric-card-label">Jadwal Hari Ini</div>

@@ -14,9 +14,9 @@
     </div>
 
     <!-- Standalone Filter & Action Bar (Di Luar Card Tabel Sesuai Figma) -->
-    <div class="d-flex align-items-center justify-content-between gap-3 mb-4 flex-wrap">
-        <form action="{{ route('admin.surat-masuk.index') }}" method="GET" class="d-flex align-items-center gap-2 flex-grow-1 flex-wrap">
-            <div style="width: 250px;">
+    <div class="d-flex align-items-center justify-content-between gap-3 mb-4 flex-wrap simba-filter-toolbar">
+        <form action="{{ route('admin.surat-masuk.index') }}" method="GET" class="d-flex align-items-center gap-2 flex-grow-1 flex-wrap simba-filter-form">
+            <div class="simba-filter-search" style="width: 250px;">
                 <div class="input-group">
                     <span class="input-group-text bg-white border-end-0 text-muted" style="border-radius: 50px 0 0 50px; border-color: var(--simba-border); padding-left: 1.15rem;">
                         <img src="{{ asset('assets/images/cari.svg') }}" alt="Cari" style="width: 15px; height: 15px; object-fit: contain;">
@@ -25,11 +25,11 @@
                 </div>
             </div>
 
-            <div style="width: 170px;">
+            <div class="simba-filter-date" style="width: 170px;">
                 <input type="date" name="tgl_masuk" class="form-control form-control-sm filter-pill-input" value="{{ request('tgl_masuk') }}" placeholder="DD/MM/YY" onchange="this.form.submit()">
             </div>
 
-            <div style="width: 180px;">
+            <div class="simba-filter-select" style="width: 180px;">
                 <select name="id_surat" class="form-select form-select-sm filter-pill-input" onchange="this.form.submit()">
                     <option value="">Filter</option>
                     @foreach($klasifikasiSurat as $klas)
@@ -47,7 +47,7 @@
             @endif
         </form>
 
-        <div>
+        <div class="simba-filter-action">
             <button class="btn-simba-primary" data-bs-toggle="modal" data-bs-target="#modalTambahSuratMasuk">
                 <i class="bi bi-plus-lg"></i>
                 <span>Tambah Surat</span>
@@ -107,7 +107,7 @@
         </div>
 
         @if($suratMasukList->hasPages() || $suratMasukList->total() > 0)
-            <div class="p-3 px-4 border-top d-flex justify-content-between align-items-center" style="font-size: 0.84rem; color: #64748B;">
+            <div class="p-3 px-4 border-top d-flex justify-content-between align-items-center flex-wrap gap-2 simba-pagination-footer" style="font-size: 0.84rem; color: #64748B;">
                 <span>
                     @if($suratMasukList->total() > 0 && $suratMasukList->total() <= $suratMasukList->perPage())
                         Menampilkan {{ $suratMasukList->total() }} dari {{ $suratMasukList->total() }} surat
@@ -190,7 +190,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="modal-footer-figma">
+                <div class="modal-footer-figma simba-modal-footer-actions">
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Batal</button>
                     <button type="submit" class="btn btn-figma-save">Simpan</button>
                 </div>
@@ -215,7 +215,7 @@
                     <div class="spinner-border text-primary" role="status"></div>
                 </div>
             </div>
-            <div class="modal-footer-figma justify-content-between">
+            <div class="modal-footer-figma justify-content-between simba-modal-footer-split">
                 <div>
                     <button type="button" class="btn btn-outline-danger px-4" id="detail_btn_delete" style="border-radius: 8px;">
                         <i class="bi bi-trash me-1"></i> Hapus
@@ -299,7 +299,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="modal-footer-figma">
+                <div class="modal-footer-figma simba-modal-footer-actions">
                     <button type="button" class="btn btn-figma-cancel" data-bs-dismiss="modal">Batal</button>
                     <button type="submit" class="btn btn-figma-save">Simpan</button>
                 </div>
@@ -399,7 +399,7 @@
         let previewBody = '';
         if (isPdf) {
             previewBody = `
-                <div class="rounded-3 overflow-hidden border mt-2 shadow-sm" style="height: 380px; background-color: #525659;">
+                <div class="rounded-3 overflow-hidden border mt-2 shadow-sm simba-pdf-preview-box" style="height: 380px; background-color: #525659;">
                     <iframe src="${dokumenUrl}#toolbar=0" width="100%" height="100%" style="border: none;"></iframe>
                 </div>
             `;
@@ -426,15 +426,15 @@
             <div class="col-12 mt-3 pt-3 border-top">
                 <div class="form-label-figma mb-2" style="font-weight: 600; color: #102A45; font-size: 0.88rem;">File Arsip Dokumen</div>
                 <div class="p-3 rounded-3" style="background-color: #F8FAFC; border: 1px solid #E2E8F0;">
-                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2">
-                        <div class="d-flex align-items-center gap-2">
-                            <i class="bi ${iconClass} fs-3"></i>
-                            <div>
-                                <div class="fw-semibold text-dark text-truncate" style="max-width: 320px;" title="${fileName || 'Berkas Dokumen'}">${fileName || 'Berkas Dokumen'}</div>
+                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-2 simba-doc-header">
+                        <div class="d-flex align-items-center gap-2 simba-doc-info">
+                            <i class="bi ${iconClass} fs-3 flex-shrink-0"></i>
+                            <div style="min-width: 0; flex: 1;">
+                                <div class="fw-semibold text-dark text-truncate simba-doc-filename" style="max-width: 320px;" title="${fileName || 'Berkas Dokumen'}">${fileName || 'Berkas Dokumen'}</div>
                                 <div>${typeBadge}</div>
                             </div>
                         </div>
-                        <div class="d-flex align-items-center gap-2">
+                        <div class="d-flex align-items-center gap-2 simba-doc-actions">
                             <a href="${dokumenUrl}" target="_blank" class="btn-preview-figma">
                                 <i class="bi bi-eye"></i> Preview
                             </a>
@@ -483,17 +483,17 @@
 
             previewBox.innerHTML = `
                 <div class="p-3 rounded-3 border" style="background-color: #F8FAFC; border-color: #CBD5E1 !important;">
-                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
-                        <div class="d-flex align-items-center gap-2">
-                            <i class="bi ${iconClass} fs-3"></i>
-                            <div>
-                                <div class="fw-semibold text-dark text-truncate" style="max-width: 260px;" title="${fileName}">${fileName}</div>
+                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2 simba-doc-header">
+                        <div class="d-flex align-items-center gap-2 simba-doc-info">
+                            <i class="bi ${iconClass} fs-3 flex-shrink-0"></i>
+                            <div style="min-width: 0; flex: 1;">
+                                <div class="fw-semibold text-dark text-truncate simba-doc-filename" style="max-width: 260px;" title="${fileName}">${fileName}</div>
                                 <span class="badge" style="background-color: #DCFCE7; color: #16A34A; font-size: 0.72rem; font-weight: 500;">
                                     <i class="bi bi-check-circle me-1"></i> File Tersimpan
                                 </span>
                             </div>
                         </div>
-                        <div class="d-flex align-items-center gap-2">
+                        <div class="d-flex align-items-center gap-2 simba-doc-actions">
                             <a href="${dokumenUrl}" target="_blank" class="btn-preview-figma">
                                 <i class="bi bi-eye"></i> Preview
                             </a>

@@ -35,11 +35,11 @@
     </div>
 
     <!-- Form Card (Sesuai Buat Jadwal Figma) -->
-    <div class="table-card-figma p-4 p-md-5 mb-5" style="border-radius: 16px; overflow: visible !important;">
+    <div class="table-card-figma p-3 p-sm-4 p-md-5 mb-4 mb-md-5" style="border-radius: 16px; overflow: visible !important;">
         <form action="{{ route('pk.atur-jadwal.store') }}" method="POST">
             @csrf
-            <div class="row g-4">
-                <div class="col-12 col-md-6 position-relative" style="z-index: 1050;">
+            <div class="row g-3 g-md-4">
+                <div class="col-12 col-md-6 position-relative" style="z-index: 20;">
                     <label class="form-label-figma">Pilih Klien <span class="text-danger">*</span></label>
                     <div class="position-relative" id="comboboxKlienWrapper">
                         <div class="input-group">
@@ -66,7 +66,7 @@
                         <!-- Dropdown Menu Pilihan Klien -->
                         <div id="klienDropdownMenu" 
                              class="border bg-white" 
-                             style="display: none; position: absolute; top: calc(100% + 6px); left: 0; width: 100%; max-height: 280px; overflow-y: auto; z-index: 1060; border-radius: 10px; border-color: #CBD5E1 !important; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.08);">
+                             style="display: none; position: absolute; top: calc(100% + 6px); left: 0; width: 100%; max-height: 280px; overflow-y: auto; z-index: 30; border-radius: 10px; border-color: #CBD5E1 !important; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.08);">
                             
                             <div class="p-2 px-3 border-bottom bg-light text-muted" style="font-size: 0.76rem; font-weight: 500;">
                                 <i class="bi bi-person-check me-1"></i> Pilih klien yang terdaftar di Data Klien
@@ -109,7 +109,7 @@
                 </div>
             </div>
 
-            <div class="d-flex justify-content-end gap-3 mt-4 pt-3">
+            <div class="d-flex justify-content-end gap-3 mt-4 pt-3 simba-modal-footer-actions">
                 <a href="{{ route('pk.jadwal.index') }}" class="btn btn-figma-cancel" style="min-width: 140px; height: 42px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none;">Batal</a>
                 <button type="submit" class="btn btn-figma-save" style="min-width: 140px; height: 42px; display: inline-flex; align-items: center; justify-content: center;">Simpan</button>
             </div>

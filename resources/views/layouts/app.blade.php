@@ -2,7 +2,7 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'SIMBA') - Bapas Kelas I Banjarmasin</title>
@@ -855,17 +855,505 @@
             display: inline-block;
         }
 
-        /* Mobile View */
+        /* Mobile & Tablet View (Android, iOS, Tablet - without changing desktop >= 992px) */
+        .sidebar-backdrop {
+            display: none;
+        }
+
         @media (max-width: 991.98px) {
-            #simba-sidebar {
-                transform: translateX(-100%);
+            html, body {
+                overflow-x: hidden;
+                -webkit-text-size-adjust: 100%;
             }
+
+            body {
+                min-height: 100vh;
+                min-height: 100dvh;
+                -webkit-tap-highlight-color: transparent;
+            }
+
+            #topbar-header {
+                height: calc(72px + env(safe-area-inset-top));
+                padding: env(safe-area-inset-top) 1.5rem 0;
+                border-bottom-left-radius: 20px;
+                border-bottom-right-radius: 20px;
+            }
+
+            .header-left-group {
+                min-width: 0;
+                flex: 1 1 auto;
+            }
+
+            .header-brand {
+                gap: 0.85rem;
+                min-width: 0;
+            }
+
+            .header-brand .brand-titles {
+                min-width: 0;
+            }
+
+            .header-brand .logos-container img,
+            .header-brand .brand-logo {
+                height: 38px !important;
+                max-width: 82px !important;
+                width: auto !important;
+            }
+
+            .header-brand .brand-divider {
+                height: 34px;
+                margin: 0 0.15rem;
+                flex-shrink: 0;
+            }
+
+            .header-brand .brand-title-main {
+                font-size: 0.96rem;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .header-brand .brand-title-sub {
+                font-size: 0.9rem;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .header-user-info {
+                flex-shrink: 0;
+                gap: 0.85rem;
+            }
+
+            .header-avatar-circle {
+                width: 42px;
+                height: 42px;
+                font-size: 0.92rem;
+            }
+
+            #simba-sidebar {
+                top: calc(72px + env(safe-area-inset-top));
+                width: 290px;
+                max-width: 84vw;
+                padding: 1.5rem 1.15rem calc(1.5rem + env(safe-area-inset-bottom));
+                transform: translateX(-100%);
+                box-shadow: none;
+            }
+
             #simba-sidebar.show {
                 transform: translateX(0);
+                box-shadow: 12px 0 32px rgba(15, 42, 74, 0.18);
             }
+
+            .sidebar-backdrop {
+                position: fixed;
+                inset: 0;
+                background-color: rgba(15, 42, 74, 0.45);
+                backdrop-filter: blur(2px);
+                -webkit-backdrop-filter: blur(2px);
+                z-index: 1035;
+                opacity: 0;
+                pointer-events: none;
+                transition: opacity 0.25s ease;
+                display: block;
+            }
+
+            .sidebar-backdrop.show {
+                opacity: 1;
+                pointer-events: auto;
+            }
+
+            .sidebar-nav-item {
+                padding: 0.88rem 1.4rem;
+                min-height: 48px;
+                font-size: 0.9rem;
+            }
+
+            .sidebar-logout-btn {
+                min-height: 48px;
+                padding: 0.85rem 1.4rem;
+                font-size: 0.9rem;
+            }
+
             #content-wrapper {
                 margin-left: 0;
-                padding: 1.25rem;
+                margin-top: calc(72px + env(safe-area-inset-top));
+                padding: 1.5rem 1.35rem calc(1.75rem + env(safe-area-inset-bottom));
+                min-height: calc(100vh - 72px);
+                min-height: calc(100dvh - 72px);
+            }
+
+            /* Prevent iOS Safari auto-zoom on form controls */
+            input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+            select,
+            textarea,
+            .form-control-figma,
+            .filter-pill-input {
+                font-size: 16px !important;
+            }
+
+            input[type="date"],
+            input[type="time"] {
+                min-height: 42px;
+                -webkit-appearance: none;
+                appearance: none;
+            }
+
+            .table-responsive {
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .simba-filter-toolbar {
+                gap: 0.75rem !important;
+            }
+
+            .simba-filter-search {
+                width: auto !important;
+                max-width: none !important;
+                flex: 1 1 220px;
+            }
+
+            .simba-filter-date,
+            .simba-filter-select {
+                width: auto !important;
+                flex: 1 1 160px;
+                min-width: 150px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            #topbar-header {
+                height: calc(64px + env(safe-area-inset-top));
+                padding: env(safe-area-inset-top) 1rem 0;
+                border-bottom-left-radius: 16px;
+                border-bottom-right-radius: 16px;
+            }
+
+            .header-left-group {
+                gap: 0.65rem !important;
+            }
+
+            .header-brand {
+                gap: 0.6rem;
+            }
+
+            .header-brand .logos-container img,
+            .header-brand .brand-logo {
+                height: 32px !important;
+                max-width: 70px !important;
+            }
+
+            .header-brand .brand-divider {
+                height: 28px;
+                margin: 0 0.05rem;
+            }
+
+            .header-brand .brand-title-main {
+                font-size: 0.84rem;
+            }
+
+            .header-brand .brand-title-sub {
+                font-size: 0.78rem;
+            }
+
+            .header-avatar-circle {
+                width: 38px;
+                height: 38px;
+                font-size: 0.85rem;
+            }
+
+            #simba-sidebar {
+                top: calc(64px + env(safe-area-inset-top));
+            }
+
+            #content-wrapper {
+                margin-top: calc(64px + env(safe-area-inset-top));
+                padding: 1.15rem 0.95rem calc(1.5rem + env(safe-area-inset-bottom));
+                min-height: calc(100vh - 64px);
+                min-height: calc(100dvh - 64px);
+            }
+
+            .page-header-row {
+                margin-bottom: 1.25rem !important;
+                gap: 0.75rem;
+            }
+
+            .page-title-main {
+                font-size: 1.45rem;
+            }
+
+            .page-subtitle-main {
+                font-size: 0.84rem;
+            }
+
+            .header-date-badge {
+                padding: 0.42rem 0.95rem;
+                font-size: 0.8rem;
+            }
+
+            .btn-simba-primary {
+                padding: 0.58rem 1.15rem;
+                font-size: 0.84rem;
+            }
+
+            .metric-card-figma {
+                padding: 1.35rem 1rem;
+                border-radius: 14px;
+            }
+
+            .metric-card-label {
+                font-size: 0.92rem;
+                margin-bottom: 0.45rem;
+            }
+
+            .metric-card-number {
+                font-size: 2.35rem;
+            }
+
+            .table-card-figma {
+                border-radius: 14px;
+                margin-bottom: 1.25rem;
+            }
+
+            .table-card-header {
+                padding: 1.1rem 1.15rem 0.95rem;
+                flex-wrap: wrap;
+                gap: 0.75rem;
+            }
+
+            .table-card-title {
+                font-size: 1.02rem;
+            }
+
+            .table-card-subtitle {
+                font-size: 0.78rem;
+            }
+
+            .table-simba thead th {
+                padding: 0.85rem 0.85rem;
+                font-size: 0.78rem;
+            }
+
+            .table-simba tbody td {
+                padding: 0.85rem 0.85rem;
+                font-size: 0.82rem;
+            }
+
+            .table-simba thead th:first-child,
+            .table-simba tbody td:first-child {
+                padding-left: 1rem !important;
+            }
+
+            .table-simba thead th:last-child,
+            .table-simba tbody td:last-child {
+                padding-right: 1rem !important;
+            }
+
+            .simba-filter-form {
+                width: 100%;
+            }
+
+            .simba-filter-search {
+                flex: 1 1 100%;
+                width: 100% !important;
+            }
+
+            .simba-filter-date,
+            .simba-filter-select {
+                flex: 1 1 calc(50% - 0.25rem);
+                min-width: 130px;
+            }
+
+            .simba-filter-action {
+                width: 100%;
+            }
+
+            .simba-filter-action .btn-simba-primary {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .modal-header-figma {
+                padding: 1.1rem 1.2rem 0.85rem;
+            }
+
+            .modal-title-figma {
+                font-size: 1.15rem;
+            }
+
+            .modal-body.p-4 {
+                padding: 1.15rem !important;
+            }
+
+            .modal-footer-figma {
+                padding: 0.9rem 1.2rem;
+                flex-wrap: wrap;
+                gap: 0.5rem;
+            }
+
+            .upload-dropzone-figma {
+                padding: 1.4rem 1rem;
+            }
+
+            .simba-doc-header {
+                flex-direction: column;
+                align-items: flex-start !important;
+            }
+
+            .simba-doc-info {
+                width: 100%;
+                min-width: 0;
+            }
+
+            .simba-doc-filename {
+                max-width: 100% !important;
+            }
+
+            .simba-doc-actions {
+                width: 100%;
+                display: flex;
+                gap: 0.5rem;
+            }
+
+            .simba-doc-actions .btn-preview-figma,
+            .simba-doc-actions .btn-unduh-figma {
+                flex: 1;
+            }
+
+            .simba-pdf-preview-box {
+                height: 240px !important;
+            }
+
+            .simba-camera-header {
+                flex-wrap: wrap;
+                gap: 0.5rem;
+            }
+
+            .simba-camera-stage {
+                width: 100% !important;
+                height: 220px !important;
+            }
+
+            .simba-camera-controls,
+            .simba-camera-controls > div {
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .simba-filter-form > .btn-outline-secondary {
+                min-height: 40px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .simba-profile-avatar-card {
+                min-height: auto !important;
+                padding: 1.5rem 1.25rem !important;
+            }
+
+            .simba-profile-info-card {
+                padding: 1.35rem 1.2rem !important;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            #topbar-header .dropdown-menu {
+                max-width: calc(100vw - 2rem);
+            }
+
+            .simba-camera-header .btn-group {
+                width: 100%;
+                display: flex;
+            }
+
+            .simba-camera-header .btn-group .btn {
+                flex: 1 1 0;
+                padding-left: 0.5rem !important;
+                padding-right: 0.5rem !important;
+                font-size: 0.74rem !important;
+                white-space: nowrap;
+            }
+
+            .modal-body .row.g-4 {
+                --bs-gutter-y: 1rem;
+            }
+
+            .simba-btn-submit-mobile {
+                width: 100%;
+            }
+            .modal-dialog {
+                margin: 0.65rem auto;
+                max-width: calc(100vw - 1.3rem) !important;
+            }
+
+            .modal-content-figma {
+                padding: 0.2rem;
+                border-radius: 14px;
+            }
+
+            .simba-pagination-footer {
+                flex-direction: column !important;
+                align-items: center !important;
+                text-align: center;
+                gap: 0.75rem !important;
+                padding: 0.9rem 1rem !important;
+            }
+
+            .simba-modal-footer-split {
+                flex-direction: column-reverse;
+                align-items: stretch !important;
+            }
+
+            .simba-modal-footer-split > div {
+                width: 100%;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.5rem;
+            }
+
+            .simba-modal-footer-split > div > button,
+            .simba-modal-footer-split > div > a {
+                flex: 1 1 auto;
+                justify-content: center;
+            }
+
+            .simba-modal-footer-actions {
+                flex-wrap: wrap;
+            }
+
+            .simba-modal-footer-actions .btn-figma-cancel,
+            .simba-modal-footer-actions .btn-figma-save {
+                flex: 1 1 0;
+                min-width: 0 !important;
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .header-brand {
+                gap: 0.45rem;
+            }
+
+            .header-brand .logos-container img,
+            .header-brand .brand-logo {
+                height: 28px !important;
+                max-width: 60px !important;
+            }
+
+            .header-brand .brand-divider {
+                height: 24px;
+                margin: 0;
+            }
+
+            .header-brand .brand-title-main {
+                font-size: 0.76rem;
+            }
+
+            .header-brand .brand-title-sub {
+                font-size: 0.7rem;
             }
         }
     </style>
@@ -875,8 +1363,8 @@
 
     <!-- 1. Top Navbar Header -->
     <header id="topbar-header">
-        <div class="d-flex align-items-center gap-3">
-            <button class="btn btn-sm text-white d-lg-none p-0" id="sidebarToggleBtn" aria-label="Toggle Menu">
+        <div class="d-flex align-items-center gap-3 header-left-group">
+            <button class="btn btn-sm text-white d-lg-none p-0" id="sidebarToggleBtn" aria-label="Toggle Menu" aria-expanded="false">
                 <i class="bi bi-list fs-3"></i>
             </button>
             <a href="{{ Auth::user()->isAdmin() ? route('admin.dashboard') : route('pk.dashboard') }}" class="header-brand">
@@ -1005,6 +1493,7 @@
             </form>
         </div>
     </aside>
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
 
     <!-- 3. Main Content Container -->
     <main id="content-wrapper">
@@ -1047,13 +1536,52 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
     <script>
-        // Mobile Sidebar Toggle
+        // Mobile Sidebar Toggle & Backdrop
         const sidebar = document.getElementById('simba-sidebar');
         const sidebarToggleBtn = document.getElementById('sidebarToggleBtn');
+        const sidebarBackdrop = document.getElementById('sidebarBackdrop');
+
+        function setSidebarOpen(isOpen) {
+            if (!sidebar) return;
+            sidebar.classList.toggle('show', isOpen);
+            if (sidebarBackdrop) {
+                sidebarBackdrop.classList.toggle('show', isOpen);
+            }
+            if (sidebarToggleBtn) {
+                sidebarToggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            }
+            document.body.style.overflow = (isOpen && window.innerWidth < 992) ? 'hidden' : '';
+        }
 
         if (sidebarToggleBtn) {
             sidebarToggleBtn.addEventListener('click', () => {
-                sidebar.classList.toggle('show');
+                setSidebarOpen(!sidebar.classList.contains('show'));
+            });
+        }
+
+        if (sidebarBackdrop) {
+            sidebarBackdrop.addEventListener('click', () => setSidebarOpen(false));
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && sidebar && sidebar.classList.contains('show')) {
+                setSidebarOpen(false);
+            }
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 992 && sidebar && sidebar.classList.contains('show')) {
+                setSidebarOpen(false);
+            }
+        });
+
+        if (sidebar) {
+            sidebar.querySelectorAll('.sidebar-nav-item').forEach((link) => {
+                link.addEventListener('click', () => {
+                    if (window.innerWidth < 992) {
+                        setSidebarOpen(false);
+                    }
+                });
             });
         }
 
