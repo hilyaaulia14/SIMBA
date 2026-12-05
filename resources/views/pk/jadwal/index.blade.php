@@ -268,8 +268,8 @@
                             <div id="container_upload_jadwal">
                                 <div class="upload-dropzone-figma" onclick="document.getElementById('upload_presensi_file').click()">
                                     <img src="{{ asset('assets/images/unggah.svg') }}" alt="Unggah" style="width: 44px; height: 44px; object-fit: contain; margin-bottom: 0.5rem;">
-                                    <span class="small text-muted d-block" id="presensi_filename">Klik untuk mengunggah bukti (JPG, PNG, WEBP, atau PDF)</span>
-                                    <input type="file" name="foto_kehadiran" id="upload_presensi_file" class="d-none" accept="image/*,.pdf" onchange="updateFilename(this, 'presensi_filename')">
+                                    <span class="small text-muted d-block" id="presensi_filename">Klik untuk mengunggah foto bukti (JPG, JPEG, PNG, atau WEBP)</span>
+                                    <input type="file" name="foto_kehadiran" id="upload_presensi_file" class="d-none" accept="image/*" onchange="updateFilename(this, 'presensi_filename')">
                                 </div>
                                 <div class="text-center mt-2">
                                     <button type="button" class="btn btn-link btn-sm text-decoration-none p-0" onclick="setKehadiranMediaMode('jadwal', 'camera')" style="color: var(--simba-navy); font-size: 0.82rem; font-weight: 500;">

@@ -1,18 +1,29 @@
 function previewFoto(url, nama, tgl) {
     document.getElementById('previewFotoImg').src = url;
     document.getElementById('previewFotoTitle').innerText = `Foto Presensi: ${nama} (${tgl})`;
-    const modal = new bootstrap.Modal(document.getElementById('modalPreviewFoto'));
+    const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById('modalPreviewFoto'));
     modal.show();
 }
 
 function showDetailKehadiran(id) {
-    const modal = new bootstrap.Modal(document.getElementById('modalDetailKehadiran'));
+    const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById('modalDetailKehadiran'));
+    document.getElementById('detail_kehadiran_subtitle').innerText = 'Rincian bukti kehadiran klien.';
+    document.getElementById('detailKehadiranContent').innerHTML = `
+        <div class="text-center py-4">
+            <div class="spinner-border text-primary" role="status"></div>
+        </div>
+    `;
     modal.show();
 
     fetch(`/pk/kehadiran/${id}`, {
-        headers: { 'Accept': 'application/json' }
+        headers: { 'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest' }
     })
-    .then(res => res.json())
+    .then(res => {
+        if (!res.ok) {
+            throw new Error(`HTTP ${res.status}`);
+        }
+        return res.json();
+    })
     .then(res => {
         const kh = res.kehadiran;
         const klien = res.klien;
@@ -46,7 +57,7 @@ function showDetailKehadiran(id) {
                </div>`;
         }
 
-        document.getElementById('detail_kehadiran_subtitle').innerText = (klien ? klien.nama_klien : 'Klien') + ' - ' + res.formatted_tgl;
+        document.getElementById('detail_kehadiran_subtitle').innerText = (klien ? klien.nama_klien : 'Klien') + ' - ' + (res.formatted_tgl || '-');
         document.getElementById('detailKehadiranContent').innerHTML = `
             <div class="row g-4 text-start">
                 <div class="col-md-6">
@@ -89,27 +100,47 @@ function showDetailKehadiran(id) {
 
 function showEditKehadiran(id) {
     fetch(`/pk/kehadiran/${id}`, {
-        headers: { 'Accept': 'application/json' }
+        headers: { 'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest' }
     })
-    .then(res => res.json())
+    .then(res => {
+        if (!res.ok) {
+            throw new Error(`HTTP ${res.status}`);
+        }
+        return res.json();
+    })
     .then(res => {
         const kh = res.kehadiran;
         document.getElementById('formEditKehadiran').action = `/pk/kehadiran/${kh.id_kehadiran}`;
         document.getElementById('edit_kehadiran_id_klien').value = kh.id_klien;
         document.getElementById('edit_kehadiran_id_jadwal').value = kh.id_jadwal_bimbingan || '';
-        document.getElementById('edit_kehadiran_tgl_hadir').value = res.tgl_hadir_ymd || kh.tgl_hadir.substring(0, 10);
-        document.getElementById('edit_kehadiran_jam_hadir').value = kh.jam_hadir.substring(0, 5);
-        document.getElementById('edit_kehadiran_status').value = res.status_kehadiran || kh.status_kehadiran || (res.jadwal && res.jadwal.status_bimbingan ? res.jadwal.status_bimbingan.nama_status : 'Hadir');
-        document.getElementById('edit_kehadiran_catatan').value = '';
+        document.getElementById('edit_kehadiran_tgl_hadir').value = res.tgl_hadir_ymd || (kh.tgl_hadir ? kh.tgl_hadir.substring(0, 10) : '');
+        document.getElementById('edit_kehadiran_jam_hadir').value = kh.jam_hadir ? kh.jam_hadir.substring(0, 5) : '';
+
+        const statusSelect = document.getElementById('edit_kehadiran_status');
+        const resolvedStatus = res.status_kehadiran || kh.status_kehadiran || (res.jadwal && res.jadwal.status_bimbingan ? res.jadwal.status_bimbingan.nama_status : 'Hadir');
+        const hasOption = Array.from(statusSelect.options).some(opt => opt.value === resolvedStatus);
+        statusSelect.value = hasOption ? resolvedStatus : 'Hadir';
+
+        document.getElementById('edit_kehadiran_catatan').value = kh.catatan || '';
 
         const editFileInput = document.getElementById('edit_upload_presensi_file');
         if (editFileInput) {
             editFileInput.value = '';
         }
+        const editBase64Input = document.getElementById('foto_kehadiran_base64_edit');
+        if (editBase64Input) {
+            editBase64Input.value = '';
+        }
         document.getElementById('edit_presensi_filename').innerText = 'Klik untuk mengganti foto dokumentasi (Opsional)';
+        if (typeof setKehadiranMediaMode === 'function') {
+            setKehadiranMediaMode('edit', 'upload');
+        }
 
-        const modal = new bootstrap.Modal(document.getElementById('modalEditKehadiran'));
+        const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById('modalEditKehadiran'));
         modal.show();
+    })
+    .catch(() => {
+        alert('Gagal memuat data kehadiran untuk diedit.');
     });
 }
 
@@ -117,7 +148,7 @@ function confirmDeleteKehadiran(id, namaKlien, tgl) {
     document.getElementById('formDeleteKehadiran').action = `/pk/kehadiran/${id}`;
     document.getElementById('deleteKehadiranKlien').innerText = namaKlien;
 
-    const modal = new bootstrap.Modal(document.getElementById('modalDeleteKehadiran'));
+    const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById('modalDeleteKehadiran'));
     modal.show();
 }
 

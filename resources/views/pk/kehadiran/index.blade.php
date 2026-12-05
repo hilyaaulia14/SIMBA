@@ -198,8 +198,8 @@
                             <div id="container_upload_tambah">
                                 <div class="upload-dropzone-figma" onclick="document.getElementById('upload_presensi_file_kehadiran').click()">
                                     <img src="{{ asset('assets/images/unggah.svg') }}" alt="Unggah" style="width: 44px; height: 44px; object-fit: contain; margin-bottom: 0.5rem;">
-                                    <span class="small text-muted d-block" id="presensi_filename_kehadiran">Klik untuk mengunggah bukti (JPG, PNG, WEBP, atau PDF)</span>
-                                    <input type="file" name="foto_kehadiran" id="upload_presensi_file_kehadiran" class="d-none" accept="image/*,.pdf" onchange="updateFilename(this, 'presensi_filename_kehadiran')">
+                                    <span class="small text-muted d-block" id="presensi_filename_kehadiran">Klik untuk mengunggah foto bukti (JPG, JPEG, PNG, atau WEBP)</span>
+                                    <input type="file" name="foto_kehadiran" id="upload_presensi_file_kehadiran" class="d-none" accept="image/*" onchange="updateFilename(this, 'presensi_filename_kehadiran')">
                                 </div>
                                 <div class="text-center mt-2">
                                     <button type="button" class="btn btn-link btn-sm text-decoration-none p-0" onclick="setKehadiranMediaMode('tambah', 'camera')" style="color: var(--simba-navy); font-size: 0.82rem; font-weight: 500;">
@@ -376,7 +376,7 @@
                                 <div class="upload-dropzone-figma" onclick="document.getElementById('edit_upload_presensi_file').click()">
                                     <img src="{{ asset('assets/images/unggah.svg') }}" alt="Unggah" style="width: 44px; height: 44px; object-fit: contain; margin-bottom: 0.5rem;">
                                     <span class="small text-muted d-block" id="edit_presensi_filename">Klik untuk mengganti foto dokumentasi (Opsional)</span>
-                                    <input type="file" name="foto_kehadiran" id="edit_upload_presensi_file" class="d-none" accept="image/*,.pdf" onchange="updateFilename(this, 'edit_presensi_filename')">
+                                    <input type="file" name="foto_kehadiran" id="edit_upload_presensi_file" class="d-none" accept="image/*" onchange="updateFilename(this, 'edit_presensi_filename')">
                                 </div>
                                 <div class="text-center mt-2">
                                     <button type="button" class="btn btn-link btn-sm text-decoration-none p-0" onclick="setKehadiranMediaMode('edit', 'camera')" style="color: var(--simba-navy); font-size: 0.82rem; font-weight: 500;">
