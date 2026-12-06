@@ -42,6 +42,7 @@ class JadwalBimbingan extends Model
 
     public function kehadiran()
     {
-        return $this->hasOne(KehadiranKlien::class, 'id_jadwal_bimbingan', 'id_jadwal_bimbingan');
+        return $this->hasOne(KehadiranKlien::class, 'id_jadwal_bimbingan', 'id_jadwal_bimbingan')
+            ->latestOfMany('id_kehadiran');
     }
 }

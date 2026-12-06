@@ -152,7 +152,7 @@ function openCatatanKehadiran(id, idKlien, namaKlien, tgl, jam, tglYmd) {
     if (fileInput) {
         fileInput.value = '';
     }
-    document.getElementById('presensi_filename').innerText = 'Klik untuk mengunggah bukti (JPG, PNG, WEBP, atau PDF)';
+    document.getElementById('presensi_filename').innerText = 'Klik untuk mengunggah foto bukti (JPG, JPEG, PNG, atau WEBP)';
     setKehadiranMediaMode('jadwal', 'upload');
 
     const modal = new bootstrap.Modal(document.getElementById('modalCatatanKehadiran'));

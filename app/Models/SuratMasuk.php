@@ -26,8 +26,8 @@ class SuratMasuk extends Model
     ];
 
     protected $casts = [
-        'tgl_masuk' => 'date',
-        'tgl_diterima' => 'date',
+        'tgl_masuk' => 'date:Y-m-d',
+        'tgl_diterima' => 'date:Y-m-d',
     ];
 
     public function surat()

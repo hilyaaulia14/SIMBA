@@ -14,7 +14,9 @@ class KehadiranKlienController extends Controller
 {
     public function index(Request $request)
     {
-        $query = KehadiranKlien::with(['klien', 'jadwalBimbingan.statusBimbingan'])->latest('tgl_hadir');
+        $query = KehadiranKlien::with(['klien', 'jadwalBimbingan.statusBimbingan'])
+            ->latest('tgl_hadir')
+            ->latest('id_kehadiran');
 
         if ($request->filled('search')) {
             $search = trim($request->search);
@@ -71,7 +73,7 @@ class KehadiranKlienController extends Controller
             'tgl_hadir' => 'required|date',
             'jam_hadir' => 'required',
             'status_kehadiran' => 'nullable|string|max:50',
-            'foto_kehadiran' => 'nullable|file|mimes:jpg,jpeg,png,webp,gif,bmp,svg,pdf|max:10240',
+            'foto_kehadiran' => 'nullable|file|mimes:jpg,jpeg,png,webp,gif,bmp,svg|max:10240',
             'foto_kehadiran_base64' => 'nullable|string',
             'catatan' => 'nullable|string|max:255',
         ], [
@@ -80,7 +82,7 @@ class KehadiranKlienController extends Controller
             'tgl_hadir.required' => 'Tanggal hadir wajib diisi.',
             'jam_hadir.required' => 'Jam kedatangan wajib diisi.',
             'foto_kehadiran.file' => 'Berkas bukti kehadiran tidak valid.',
-            'foto_kehadiran.mimes' => 'Format bukti dokumentasi harus berupa gambar (JPG, JPEG, PNG, WEBP, GIF, BMP, SVG) atau PDF.',
+            'foto_kehadiran.mimes' => 'Format bukti dokumentasi harus berupa gambar (JPG, JPEG, PNG, WEBP, GIF, BMP, SVG).',
             'foto_kehadiran.max' => 'Ukuran berkas bukti dokumentasi maksimal 10MB.',
         ]);
 
@@ -88,32 +90,38 @@ class KehadiranKlienController extends Controller
             $validated['status_kehadiran'] = 'Hadir';
         }
 
-        if ($request->hasFile('foto_kehadiran')) {
-            $file = $request->file('foto_kehadiran');
-            $filename = 'kehadiran_' . time() . '_' . uniqid() . '.' . $file->getClientOriginalExtension();
-            $path = $file->storeAs('kehadiran', $filename, 'public');
-            $validated['foto_kehadiran'] = $path;
-        } elseif ($request->filled('foto_kehadiran_base64')) {
-            $base64Data = $request->input('foto_kehadiran_base64');
-            if (preg_match('/^data:image\/(\w+);base64,/', $base64Data, $type)) {
-                $base64Image = substr($base64Data, strpos($base64Data, ',') + 1);
-                $type = strtolower($type[1]);
-                if (in_array($type, ['jpeg', 'jpg', 'png', 'webp'])) {
-                    $decoded = base64_decode($base64Image);
-                    if ($decoded !== false) {
-                        $extension = ($type === 'jpeg') ? 'jpg' : $type;
-                        $filename = 'kehadiran_' . time() . '_' . uniqid() . '.' . $extension;
-                        Storage::disk('public')->put('kehadiran/' . $filename, $decoded);
-                        $validated['foto_kehadiran'] = 'kehadiran/' . $filename;
-                    }
-                }
-            }
+        // Cek apakah sudah ada catatan kehadiran untuk klien pada tanggal yang sama (atau jadwal yang sama)
+        $existingKehadiran = KehadiranKlien::where('id_klien', $validated['id_klien'])
+            ->whereDate('tgl_hadir', $validated['tgl_hadir'])
+            ->orderByDesc('updated_at')
+            ->orderByDesc('id_kehadiran')
+            ->first();
+
+        if (!$existingKehadiran && !empty($validated['id_jadwal_bimbingan'])) {
+            $existingKehadiran = KehadiranKlien::where('id_jadwal_bimbingan', $validated['id_jadwal_bimbingan'])
+                ->where('id_klien', $validated['id_klien'])
+                ->orderByDesc('updated_at')
+                ->orderByDesc('id_kehadiran')
+                ->first();
         }
+
+        $newFotoPath = $this->storeUploadedFoto($request, $existingKehadiran?->foto_kehadiran);
+        if ($newFotoPath !== null) {
+            $validated['foto_kehadiran'] = $newFotoPath;
+        } else {
+            unset($validated['foto_kehadiran']);
+        }
+        unset($validated['foto_kehadiran_base64']);
 
         // Auto link schedule if not provided
         $linkedJadwal = null;
         if (!empty($validated['id_jadwal_bimbingan'])) {
             $linkedJadwal = JadwalBimbingan::find($validated['id_jadwal_bimbingan']);
+        } elseif ($existingKehadiran && !empty($existingKehadiran->id_jadwal_bimbingan)) {
+            $linkedJadwal = JadwalBimbingan::find($existingKehadiran->id_jadwal_bimbingan);
+            if ($linkedJadwal) {
+                $validated['id_jadwal_bimbingan'] = $linkedJadwal->id_jadwal_bimbingan;
+            }
         } else {
             // 1. Cari jadwal klien pada tanggal yang sama
             $linkedJadwal = JadwalBimbingan::where('id_klien', $validated['id_klien'])
@@ -162,7 +170,16 @@ class KehadiranKlienController extends Controller
             }
         }
 
-        $kehadiran = KehadiranKlien::create($validated);
+        if ($existingKehadiran) {
+            if (empty($validated['catatan'])) {
+                unset($validated['catatan']);
+            }
+            $existingKehadiran->update($validated);
+            $kehadiran = $existingKehadiran;
+            $this->cleanupDuplicateKehadiran($kehadiran);
+        } else {
+            $kehadiran = KehadiranKlien::create($validated);
+        }
 
         // Map and update status in jadwal_bimbingan if linked
         if (!empty($validated['id_jadwal_bimbingan'])) {
@@ -189,9 +206,9 @@ class KehadiranKlienController extends Controller
                 'success' => true,
                 'kehadiran' => $kehadiran,
                 'foto_url' => $kehadiran->foto_url,
-                'status_kehadiran' => $kehadiran->status_kehadiran ?? ($kehadiran->jadwalBimbingan->statusBimbingan->nama_status ?? 'Hadir'),
-                'formatted_tgl' => $kehadiran->tgl_hadir->translatedFormat('l, d F Y'),
-                'tgl_hadir_ymd' => $kehadiran->tgl_hadir->format('Y-m-d'),
+                'status_kehadiran' => $kehadiran->status_kehadiran ?? ($kehadiran->jadwalBimbingan?->statusBimbingan?->nama_status ?? 'Hadir'),
+                'formatted_tgl' => $kehadiran->tgl_hadir ? $kehadiran->tgl_hadir->translatedFormat('l, d F Y') : '-',
+                'tgl_hadir_ymd' => $kehadiran->tgl_hadir ? $kehadiran->tgl_hadir->format('Y-m-d') : null,
                 'klien' => $kehadiran->klien,
                 'jadwal' => $kehadiran->jadwalBimbingan,
             ]);
@@ -210,7 +227,7 @@ class KehadiranKlienController extends Controller
             'tgl_hadir' => 'required|date',
             'jam_hadir' => 'required',
             'status_kehadiran' => 'nullable|string|max:50',
-            'foto_kehadiran' => 'nullable|file|mimes:jpg,jpeg,png,webp,gif,bmp,svg,pdf|max:10240',
+            'foto_kehadiran' => 'nullable|file|mimes:jpg,jpeg,png,webp,gif,bmp,svg|max:10240',
             'foto_kehadiran_base64' => 'nullable|string',
             'catatan' => 'nullable|string|max:255',
         ], [
@@ -219,7 +236,7 @@ class KehadiranKlienController extends Controller
             'tgl_hadir.required' => 'Tanggal hadir wajib diisi.',
             'jam_hadir.required' => 'Jam kedatangan wajib diisi.',
             'foto_kehadiran.file' => 'Berkas bukti kehadiran tidak valid.',
-            'foto_kehadiran.mimes' => 'Format bukti dokumentasi harus berupa gambar (JPG, JPEG, PNG, WEBP, GIF, BMP, SVG) atau PDF.',
+            'foto_kehadiran.mimes' => 'Format bukti dokumentasi harus berupa gambar (JPG, JPEG, PNG, WEBP, GIF, BMP, SVG).',
             'foto_kehadiran.max' => 'Ukuran berkas bukti dokumentasi maksimal 10MB.',
         ]);
 
@@ -227,36 +244,16 @@ class KehadiranKlienController extends Controller
             $validated['status_kehadiran'] = $kehadiran->status_kehadiran ?? 'Hadir';
         }
 
-        if ($request->hasFile('foto_kehadiran')) {
-            if ($kehadiran->foto_kehadiran && Storage::disk('public')->exists($kehadiran->foto_kehadiran)) {
-                Storage::disk('public')->delete($kehadiran->foto_kehadiran);
-            }
-
-            $file = $request->file('foto_kehadiran');
-            $filename = 'kehadiran_' . time() . '_' . uniqid() . '.' . $file->getClientOriginalExtension();
-            $path = $file->storeAs('kehadiran', $filename, 'public');
-            $validated['foto_kehadiran'] = $path;
-        } elseif ($request->filled('foto_kehadiran_base64')) {
-            $base64Data = $request->input('foto_kehadiran_base64');
-            if (preg_match('/^data:image\/(\w+);base64,/', $base64Data, $type)) {
-                $base64Image = substr($base64Data, strpos($base64Data, ',') + 1);
-                $type = strtolower($type[1]);
-                if (in_array($type, ['jpeg', 'jpg', 'png', 'webp'])) {
-                    $decoded = base64_decode($base64Image);
-                    if ($decoded !== false) {
-                        if ($kehadiran->foto_kehadiran && Storage::disk('public')->exists($kehadiran->foto_kehadiran)) {
-                            Storage::disk('public')->delete($kehadiran->foto_kehadiran);
-                        }
-                        $extension = ($type === 'jpeg') ? 'jpg' : $type;
-                        $filename = 'kehadiran_' . time() . '_' . uniqid() . '.' . $extension;
-                        Storage::disk('public')->put('kehadiran/' . $filename, $decoded);
-                        $validated['foto_kehadiran'] = 'kehadiran/' . $filename;
-                    }
-                }
-            }
+        $newFotoPath = $this->storeUploadedFoto($request, $kehadiran->foto_kehadiran);
+        if ($newFotoPath !== null) {
+            $validated['foto_kehadiran'] = $newFotoPath;
+        } else {
+            unset($validated['foto_kehadiran']);
         }
+        unset($validated['foto_kehadiran_base64']);
 
         $kehadiran->update($validated);
+        $this->cleanupDuplicateKehadiran($kehadiran);
 
         if (!empty($validated['id_jadwal_bimbingan'])) {
             $statusMap = [
@@ -315,5 +312,70 @@ class KehadiranKlienController extends Controller
         }
 
         return redirect()->route('pk.kehadiran.index')->with('success', 'Catatan kehadiran dan jadwal bimbingan terkait berhasil dihapus.');
+    }
+
+    /**
+     * Simpan berkas foto unggahan atau snapshot kamera base64, serta hapus foto lama jika diganti.
+     */
+    private function storeUploadedFoto(Request $request, ?string $oldFotoPath = null): ?string
+    {
+        $newPath = null;
+
+        if ($request->hasFile('foto_kehadiran')) {
+            $file = $request->file('foto_kehadiran');
+            $filename = 'kehadiran_' . time() . '_' . uniqid() . '.' . $file->getClientOriginalExtension();
+            $newPath = $file->storeAs('kehadiran', $filename, 'public');
+        } elseif ($request->filled('foto_kehadiran_base64')) {
+            $base64Data = $request->input('foto_kehadiran_base64');
+            if (preg_match('/^data:image\/(\w+);base64,/', $base64Data, $type)) {
+                $base64Image = substr($base64Data, strpos($base64Data, ',') + 1);
+                $type = strtolower($type[1]);
+                if (in_array($type, ['jpeg', 'jpg', 'png', 'webp'])) {
+                    $decoded = base64_decode($base64Image);
+                    if ($decoded !== false) {
+                        $extension = ($type === 'jpeg') ? 'jpg' : $type;
+                        $filename = 'kehadiran_' . time() . '_' . uniqid() . '.' . $extension;
+                        Storage::disk('public')->put('kehadiran/' . $filename, $decoded);
+                        $newPath = 'kehadiran/' . $filename;
+                    }
+                }
+            }
+        }
+
+        if ($newPath !== null && $oldFotoPath && $oldFotoPath !== $newPath && Storage::disk('public')->exists($oldFotoPath)) {
+            Storage::disk('public')->delete($oldFotoPath);
+        }
+
+        return $newPath;
+    }
+
+    /**
+     * Pastikan hanya ada satu catatan kehadiran per klien per tanggal dengan mempertahankan record yang aktif.
+     */
+    private function cleanupDuplicateKehadiran(KehadiranKlien $kept): void
+    {
+        if (!$kept->tgl_hadir) {
+            return;
+        }
+
+        $duplicates = KehadiranKlien::where('id_klien', $kept->id_klien)
+            ->whereDate('tgl_hadir', $kept->tgl_hadir->format('Y-m-d'))
+            ->where('id_kehadiran', '!=', $kept->id_kehadiran)
+            ->get();
+
+        foreach ($duplicates as $duplicate) {
+            if (empty($kept->foto_kehadiran) && !empty($duplicate->foto_kehadiran)) {
+                $kept->foto_kehadiran = $duplicate->foto_kehadiran;
+                $kept->save();
+            } elseif (
+                !empty($duplicate->foto_kehadiran) &&
+                $duplicate->foto_kehadiran !== $kept->foto_kehadiran &&
+                Storage::disk('public')->exists($duplicate->foto_kehadiran)
+            ) {
+                Storage::disk('public')->delete($duplicate->foto_kehadiran);
+            }
+
+            $duplicate->delete();
+        }
     }
 }

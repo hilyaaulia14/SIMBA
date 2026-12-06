@@ -49,25 +49,39 @@ class KehadiranUploadTest extends TestCase
         ]);
     }
 
-    public function test_upload_bukti_kehadiran_pdf_berhasil()
+    public function test_upload_bukti_kehadiran_pdf_dan_doc_ditolak()
     {
         $klien = Klien::first();
-        $file = UploadedFile::fake()->create('dokumen_hadir.pdf', 100, 'application/pdf');
+        $pdfFile = UploadedFile::fake()->create('dokumen_hadir.pdf', 100, 'application/pdf');
 
-        $response = $this->actingAs($this->pk)->post('/pk/kehadiran', [
+        $pdfResponse = $this->actingAs($this->pk)->from('/pk/kehadiran')->post('/pk/kehadiran', [
             'id_klien' => $klien->id_klien,
             'tgl_hadir' => Carbon::today()->toDateString(),
             'jam_hadir' => '11:00',
             'status_kehadiran' => 'Hadir',
-            'foto_kehadiran' => $file,
-            'catatan' => 'Upload PDF berhasil',
+            'foto_kehadiran' => $pdfFile,
+            'catatan' => 'Upload PDF ditolak',
         ]);
 
-        $response->assertSessionHasNoErrors();
-        $response->assertRedirect(route('pk.kehadiran.index'));
-        $this->assertDatabaseHas('kehadiran_klien', [
+        $pdfResponse->assertSessionHasErrors('foto_kehadiran');
+        $this->assertDatabaseMissing('kehadiran_klien', [
+            'catatan' => 'Upload PDF ditolak',
+        ]);
+
+        $docFile = UploadedFile::fake()->create('dokumen_hadir.docx', 100, 'application/vnd.openxmlformats-officedocument.wordprocessingml.document');
+
+        $docResponse = $this->actingAs($this->pk)->from('/pk/kehadiran')->post('/pk/kehadiran', [
             'id_klien' => $klien->id_klien,
-            'catatan' => 'Upload PDF berhasil',
+            'tgl_hadir' => Carbon::today()->toDateString(),
+            'jam_hadir' => '11:00',
+            'status_kehadiran' => 'Hadir',
+            'foto_kehadiran' => $docFile,
+            'catatan' => 'Upload DOC ditolak',
+        ]);
+
+        $docResponse->assertSessionHasErrors('foto_kehadiran');
+        $this->assertDatabaseMissing('kehadiran_klien', [
+            'catatan' => 'Upload DOC ditolak',
         ]);
     }
 
@@ -234,5 +248,130 @@ class KehadiranUploadTest extends TestCase
         $response->assertSee('btn_mode_camera_tambah');
         $response->assertSee('camera_video_tambah');
         $response->assertSee('Ambil Foto');
+        $response->assertSee('accept="image/*"', false);
+        $response->assertDontSee('atau PDF');
+        $response->assertDontSee('accept="image/*,.pdf"', false);
+    }
+
+    public function test_detail_dan_edit_kehadiran_mengembalikan_json_valid()
+    {
+        $klien = Klien::first();
+        $jadwal = JadwalBimbingan::create([
+            'id_pegawai' => $this->pk->id_pegawai,
+            'id_klien' => $klien->id_klien,
+            'id_status_bimbingan' => 2,
+            'tgl_bimbingan' => '2026-11-20',
+            'jam_mulai' => '16:26:00',
+            'keterangan' => 'Jadwal detail uji',
+        ]);
+
+        $kehadiran = \App\Models\KehadiranKlien::create([
+            'id_jadwal_bimbingan' => $jadwal->id_jadwal_bimbingan,
+            'id_klien' => $klien->id_klien,
+            'tgl_hadir' => '2026-11-20',
+            'jam_hadir' => '16:26:00',
+            'status_kehadiran' => 'Hadir',
+            'catatan' => 'Klien hadir tepat waktu.',
+        ]);
+
+        $response = $this->actingAs($this->pk)
+            ->getJson('/pk/kehadiran/' . $kehadiran->id_kehadiran);
+
+        $response->assertStatus(200)
+            ->assertJson([
+                'success' => true,
+                'status_kehadiran' => 'Hadir',
+                'tgl_hadir_ymd' => '2026-11-20',
+            ])
+            ->assertJsonPath('kehadiran.id_kehadiran', $kehadiran->id_kehadiran)
+            ->assertJsonPath('jadwal.id_jadwal_bimbingan', $jadwal->id_jadwal_bimbingan);
+    }
+
+    public function test_catat_kehadiran_di_hari_yang_sama_tidak_membuat_duplikat_dan_mengganti_foto()
+    {
+        $klien = Klien::first();
+        $tgl = '2026-12-25';
+        $foto1 = UploadedFile::fake()->image('foto_pertama.jpg', 300, 300);
+        $foto2 = UploadedFile::fake()->image('foto_kedua.png', 300, 300);
+
+        $this->actingAs($this->pk)->post('/pk/kehadiran', [
+            'id_klien' => $klien->id_klien,
+            'tgl_hadir' => $tgl,
+            'jam_hadir' => '09:00',
+            'status_kehadiran' => 'Hadir',
+            'foto_kehadiran' => $foto1,
+            'catatan' => 'Kunjungan pertama',
+        ])->assertRedirect(route('pk.kehadiran.index'));
+
+        $firstRecord = \App\Models\KehadiranKlien::where('id_klien', $klien->id_klien)
+            ->whereDate('tgl_hadir', $tgl)
+            ->first();
+        $this->assertNotNull($firstRecord);
+        $firstFotoPath = $firstRecord->foto_kehadiran;
+        $this->assertTrue(Storage::disk('public')->exists($firstFotoPath));
+
+        // Catat ulang di hari yang sama dengan foto baru -> harus tetap 1 data, foto terganti
+        $this->actingAs($this->pk)->post('/pk/kehadiran', [
+            'id_klien' => $klien->id_klien,
+            'tgl_hadir' => $tgl,
+            'jam_hadir' => '09:00',
+            'status_kehadiran' => 'Hadir',
+            'foto_kehadiran' => $foto2,
+            'catatan' => '',
+        ])->assertRedirect(route('pk.kehadiran.index'));
+
+        $records = \App\Models\KehadiranKlien::where('id_klien', $klien->id_klien)
+            ->whereDate('tgl_hadir', $tgl)
+            ->get();
+
+        $this->assertCount(1, $records);
+        $this->assertEquals($firstRecord->id_kehadiran, $records->first()->id_kehadiran);
+        $this->assertNotEquals($firstFotoPath, $records->first()->foto_kehadiran);
+        $this->assertFalse(Storage::disk('public')->exists($firstFotoPath));
+        $this->assertTrue(Storage::disk('public')->exists($records->first()->foto_kehadiran));
+        $this->assertEquals('Kunjungan pertama', $records->first()->catatan);
+    }
+
+    public function test_edit_foto_kehadiran_menjaga_data_tetap_satu_dan_mengubah_foto()
+    {
+        $klien = Klien::first();
+        $tgl = '2026-12-26';
+        $fotoAwal = UploadedFile::fake()->image('foto_awal.jpg', 300, 300);
+        $fotoEdit = UploadedFile::fake()->image('foto_edit.png', 300, 300);
+
+        $this->actingAs($this->pk)->post('/pk/kehadiran', [
+            'id_klien' => $klien->id_klien,
+            'tgl_hadir' => $tgl,
+            'jam_hadir' => '10:00',
+            'status_kehadiran' => 'Hadir',
+            'foto_kehadiran' => $fotoAwal,
+            'catatan' => 'Catatan awal',
+        ])->assertRedirect(route('pk.kehadiran.index'));
+
+        $record = \App\Models\KehadiranKlien::where('id_klien', $klien->id_klien)
+            ->whereDate('tgl_hadir', $tgl)
+            ->firstOrFail();
+        $oldFotoPath = $record->foto_kehadiran;
+
+        $this->actingAs($this->pk)->put('/pk/kehadiran/' . $record->id_kehadiran, [
+            'id_klien' => $klien->id_klien,
+            'id_jadwal_bimbingan' => $record->id_jadwal_bimbingan,
+            'tgl_hadir' => $tgl,
+            'jam_hadir' => '10:00',
+            'status_kehadiran' => 'Hadir',
+            'foto_kehadiran' => $fotoEdit,
+            'catatan' => 'Catatan awal',
+        ])->assertRedirect(route('pk.kehadiran.index'));
+
+        $recordsAfterEdit = \App\Models\KehadiranKlien::where('id_klien', $klien->id_klien)
+            ->whereDate('tgl_hadir', $tgl)
+            ->get();
+
+        $this->assertCount(1, $recordsAfterEdit);
+        $updated = $recordsAfterEdit->first();
+        $this->assertEquals($record->id_kehadiran, $updated->id_kehadiran);
+        $this->assertNotEquals($oldFotoPath, $updated->foto_kehadiran);
+        $this->assertFalse(Storage::disk('public')->exists($oldFotoPath));
+        $this->assertTrue(Storage::disk('public')->exists($updated->foto_kehadiran));
     }
 }
