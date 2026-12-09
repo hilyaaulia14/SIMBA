@@ -19,7 +19,7 @@ class KehadiranKlien extends Model
         'jam_hadir',
         'foto_kehadiran',
         'status_kehadiran',
-        'catatan',
+        'evaluasi',
     ];
 
     protected $casts = [

@@ -74,11 +74,9 @@ Route::middleware(['auth', 'role:pk'])->prefix('pk')->name('pk.')->group(functio
     Route::put('/klien/{id}', [KlienController::class, 'update'])->name('klien.update');
     Route::delete('/klien/{id}', [KlienController::class, 'destroy'])->name('klien.destroy');
 
-    // Modul Atur Jadwal (Hari dan Jam Mulai bimbingan, tanpa batasan jam selesai & kuota)
+    // Modul Buat Jadwal Bimbingan
     Route::get('/atur-jadwal', [AturJadwalController::class, 'index'])->name('atur-jadwal.index');
     Route::post('/atur-jadwal', [AturJadwalController::class, 'store'])->name('atur-jadwal.store');
-    Route::put('/atur-jadwal/{id}', [AturJadwalController::class, 'update'])->name('atur-jadwal.update');
-    Route::delete('/atur-jadwal/{id}', [AturJadwalController::class, 'destroy'])->name('atur-jadwal.destroy');
 
     // Modul Jadwal Bimbingan
     Route::get('/jadwal', [JadwalBimbinganController::class, 'index'])->name('jadwal.index');

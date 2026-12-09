@@ -77,7 +77,7 @@
                             <td>{{ $suratMasukList->firstItem() + $index }}</td>
                             <td>{{ $sm->no_surat }}</td>
                             <td>{{ $sm->tgl_masuk->format('d/m/Y') }}</td>
-                            <td>{{ $sm->tgl_diterima ? $sm->tgl_diterima->format('d/m/Y') : $sm->tgl_masuk->format('d/m/Y') }}</td>
+                            <td>{{ $sm->tgl_surat_diterima ? $sm->tgl_surat_diterima->format('d/m/Y') : $sm->tgl_masuk->format('d/m/Y') }}</td>
                             <td style="white-space: normal; line-height: 1.45; min-width: 160px;">{{ $sm->tujuan ?? ($sm->surat->nama_surat ?? 'Bimbingan Klien Dewasa') }}</td>
                             <td style="white-space: normal; line-height: 1.45; min-width: 160px;">{{ $sm->asal_surat }}</td>
                             <td style="white-space: normal; line-height: 1.45; min-width: 200px;">{{ $sm->perihal }}</td>
@@ -151,7 +151,7 @@
 
                         <div class="col-12 col-md-6">
                             <label class="form-label-figma">Tanggal Surat Diterima <span class="text-danger">*</span></label>
-                            <input type="date" name="tgl_diterima" class="form-control form-control-figma" value="{{ date('Y-m-d') }}" required>
+                            <input type="date" name="tgl_surat_diterima" class="form-control form-control-figma" value="{{ date('Y-m-d') }}" required>
                         </div>
 
                         <div class="col-12 col-md-6">
@@ -260,7 +260,7 @@
 
                         <div class="col-12 col-md-6">
                             <label class="form-label-figma">Tanggal Surat Diterima <span class="text-danger">*</span></label>
-                            <input type="date" name="tgl_diterima" id="edit_tgl_diterima" class="form-control form-control-figma" required>
+                            <input type="date" name="tgl_surat_diterima" id="edit_tgl_diterima" class="form-control form-control-figma" required>
                         </div>
 
                         <div class="col-12 col-md-6">

@@ -16,24 +16,13 @@ class Klien extends Model
         'no_register',
         'nama_klien',
         'asal_upt',
-        'telepon',
+        'nomor_telepon',
         'jenis_kelamin',
-        'tgl_lahir',
-        'jam_mulai',
         'tindak_pidana',
         'jenis_bimbingan',
         'alamat',
         'keterangan',
     ];
-
-    protected $casts = [
-        'tgl_lahir' => 'date',
-    ];
-
-    public function aturJadwal()
-    {
-        return $this->hasOne(AturJadwal::class, 'id_klien', 'id_klien');
-    }
 
     public function jadwalBimbingan()
     {

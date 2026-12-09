@@ -32,7 +32,7 @@ function showDetailJadwal(id) {
                             <div class="small" style="color: #475569;">
                                 <div class="mb-1"><strong class="text-dark">Waktu Kehadiran:</strong> ${data.kehadiran && data.kehadiran.jam_hadir ? data.kehadiran.jam_hadir.substring(0, 5) : '-'} WITA</div>
                                 <div class="mb-1"><strong class="text-dark">Tanggal Kehadiran:</strong> ${res.tgl_hadir_ymd || (data.kehadiran && data.kehadiran.tgl_hadir ? data.kehadiran.tgl_hadir.substring(0, 10) : '-')}</div>
-                                ${data.kehadiran && data.kehadiran.catatan ? `<div class="mt-1"><strong class="text-dark">Keterangan:</strong> ${data.kehadiran.catatan}</div>` : ''}
+                                ${data.kehadiran && data.kehadiran.evaluasi ? `<div class="mt-1"><strong class="text-dark">Evaluasi:</strong> ${data.kehadiran.evaluasi}</div>` : ''}
                             </div>
                         </div>
                     </div>
@@ -54,6 +54,8 @@ function showDetailJadwal(id) {
             ? detailContent.dataset.hubungiIcon
             : '/assets/images/hubungi_klien.svg';
 
+        const telp = data.nomor_telepon || (data.klien && data.klien.nomor_telepon ? data.klien.nomor_telepon : '');
+
         detailContent.innerHTML = `
             <div class="row g-4 text-start">
                 <div class="col-md-6">
@@ -63,8 +65,8 @@ function showDetailJadwal(id) {
                 <div class="col-md-6">
                     <div class="form-label-figma">Nomor Telepon Klien</div>
                     <div class="d-flex align-items-center gap-2 mt-1 flex-wrap">
-                        <span class="fw-medium text-dark">${data.klien && data.klien.telepon ? data.klien.telepon : '-'}</span>
-                        <button type="button" class="btn-hubungi-klien py-1 px-2" style="height: 28px; font-size: 0.76rem;" onclick="hubungiKlien('${(data.klien ? data.klien.nama_klien : '-').replace(/'/g, "\\'")}', '${(data.klien && data.klien.telepon ? data.klien.telepon : '').replace(/'/g, "\\'")}', '${(res.formatted_date || '').replace(/'/g, "\\'")}', '${data.jam_mulai ? data.jam_mulai.substring(0, 5) : ''}', '${(data.pegawai ? data.pegawai.nama_pegawai : '').replace(/'/g, "\\'")}', '${(data.keterangan || '').replace(/'/g, "\\'")}')">
+                        <span class="fw-medium text-dark">${telp || '-'}</span>
+                        <button type="button" class="btn-hubungi-klien py-1 px-2" style="height: 28px; font-size: 0.76rem;" onclick="hubungiKlien('${(data.klien ? data.klien.nama_klien : '-').replace(/'/g, "\\'")}', '${telp.replace(/'/g, "\\'")}', '${(res.formatted_date || '').replace(/'/g, "\\'")}', '${data.jam_mulai ? data.jam_mulai.substring(0, 5) : ''}', '${(data.pegawai ? data.pegawai.nama_pegawai : '').replace(/'/g, "\\'")}')">
                             <img src="${hubungiIconUrl}" alt="Hubungi">
                             <span>Hubungi</span>
                         </button>
@@ -81,10 +83,6 @@ function showDetailJadwal(id) {
                 <div class="col-md-6">
                     <div class="form-label-figma">Waktu</div>
                     <div class="fw-medium text-dark">${data.jam_mulai ? data.jam_mulai.substring(0, 5) : '-'}</div>
-                </div>
-                <div class="col-md-6">
-                    <div class="form-label-figma">Keterangan</div>
-                    <div class="fw-medium text-dark">${data.keterangan || 'Bimbingan rutin berjalan lancar.'}</div>
                 </div>
                 <div class="col-md-6">
                     <div class="form-label-figma">Status</div>
@@ -109,11 +107,10 @@ function showDetailJadwal(id) {
             btnDetailWA.onclick = function () {
                 hubungiKlien(
                     data.klien ? data.klien.nama_klien : '-',
-                    data.klien && data.klien.telepon ? data.klien.telepon : '',
+                    telp,
                     res.formatted_date || (res.tgl_bimbingan_ymd || ''),
                     data.jam_mulai ? data.jam_mulai.substring(0, 5) : '',
-                    data.pegawai ? data.pegawai.nama_pegawai : 'Pembimbing Kemasyarakatan',
-                    data.keterangan || ''
+                    data.pegawai ? data.pegawai.nama_pegawai : 'Pembimbing Kemasyarakatan'
                 );
             };
         }
@@ -132,7 +129,7 @@ function showEditJadwal(id) {
         document.getElementById('edit_jadwal_tgl').value = res.tgl_bimbingan_ymd || (data.tgl_bimbingan ? data.tgl_bimbingan.substring(0, 10) : '');
         document.getElementById('edit_jadwal_jam').value = data.jam_mulai ? data.jam_mulai.substring(0, 5) : '09:00';
         document.getElementById('edit_jadwal_id_status').value = data.id_status_bimbingan || 4;
-        document.getElementById('edit_jadwal_keterangan').value = data.keterangan || '';
+        document.getElementById('edit_jadwal_nomor_telepon').value = data.nomor_telepon || (data.klien ? (data.klien.nomor_telepon || '') : '');
 
         const modal = new bootstrap.Modal(document.getElementById('modalEditJadwal'));
         modal.show();
@@ -178,7 +175,7 @@ document.addEventListener('DOMContentLoaded', function () {
 // ==========================================
 // Hubungi Klien Langsung via WhatsApp
 // ==========================================
-function hubungiKlien(namaKlien, telepon, tgl, jam, namaPK, keterangan) {
+function hubungiKlien(namaKlien, telepon, tgl, jam, namaPK) {
     if (!telepon || telepon === '-' || telepon.trim() === '') {
         alert('Nomor telepon klien belum tersedia.');
         return;
@@ -199,7 +196,6 @@ Mengingatkan kembali bahwa Anda memiliki agenda bimbingan/wajib lapor di Balai P
 - Tanggal     : ${tgl}
 - Pukul       : ${jam} WITA
 - Pembimbing  : ${namaPK || 'Pembimbing Kemasyarakatan'}
-- Keterangan  : ${keterangan || 'Bimbingan rutin wajib lapor'}
 
 Mohon hadir tepat waktu dan membawa kelengkapan administrasi yang diperlukan.
 Terima kasih.`;

@@ -18,7 +18,7 @@ class JadwalBimbingan extends Model
         'id_status_bimbingan',
         'tgl_bimbingan',
         'jam_mulai',
-        'keterangan',
+        'nomor_telepon',
     ];
 
     protected $casts = [

@@ -38,7 +38,7 @@ class ComprehensiveSearchFilterTest extends TestCase
             'jenis_kelamin' => 'Laki-laki',
             'alamat' => 'Jl. Mahligai Indah No. 77, Kertak Hanyar',
             'keterangan' => 'Klien wajib lapor seminggu sekali',
-            'tgl_lahir' => '1992-05-20',
+            'nomor_telepon' => '0812-5555-4444',
         ]);
 
         // 1. Cari berdasarkan Nama
@@ -79,18 +79,20 @@ class ComprehensiveSearchFilterTest extends TestCase
         $res->assertStatus(200);
         $res->assertSee($uniqueNo);
 
-        // 7. Cari tanggal lahir (format DD/MM/YYYY)
-        $res = $this->actingAs($this->pk)->get('/pk/klien?search=20/05/1992');
+        // 7. Cari tanggal dibuat (format DD/MM/YYYY)
+        $createdDateSlash = Carbon::today()->format('d/m/Y');
+        $res = $this->actingAs($this->pk)->get('/pk/klien?search=' . $createdDateSlash);
         $res->assertStatus(200);
         $res->assertSee($uniqueNo);
 
-        // 8. Cari tanggal lahir (format YYYY-MM-DD)
-        $res = $this->actingAs($this->pk)->get('/pk/klien?search=1992-05-20');
+        // 8. Cari tanggal dibuat (format YYYY-MM-DD)
+        $createdDateIso = Carbon::today()->format('Y-m-d');
+        $res = $this->actingAs($this->pk)->get('/pk/klien?search=' . $createdDateIso);
         $res->assertStatus(200);
         $res->assertSee($uniqueNo);
 
-        // 9. Cari tanggal lahir dengan nama bulan "Mei 1992"
-        $res = $this->actingAs($this->pk)->get('/pk/klien?search=20 Mei 1992');
+        // 9. Cari nomor telepon klien
+        $res = $this->actingAs($this->pk)->get('/pk/klien?search=081255554444');
         $res->assertStatus(200);
         $res->assertSee($uniqueNo);
 
@@ -138,7 +140,7 @@ class ComprehensiveSearchFilterTest extends TestCase
             'jenis_bimbingan' => 'Pembebasan Bersyarat (PB)',
             'jenis_kelamin' => 'Laki-laki',
             'alamat' => 'Jl. Telepon No. 12',
-            'telepon' => '081299887766',
+            'nomor_telepon' => '081299887766',
         ]);
 
         $jadwal = JadwalBimbingan::create([
@@ -147,7 +149,7 @@ class ComprehensiveSearchFilterTest extends TestCase
             'id_status_bimbingan' => 4, // Terjadwal
             'tgl_bimbingan' => Carbon::tomorrow()->toDateString(),
             'jam_mulai' => '09:00:00',
-            'keterangan' => 'Sesi tes telepon',
+            'nomor_telepon' => '081299887766',
         ]);
 
         $searchPhoneRes = $this->actingAs($this->pk)->get('/pk/jadwal?search=081299887766');
@@ -182,17 +184,22 @@ class ComprehensiveSearchFilterTest extends TestCase
             'id_klien' => $klien->id_klien,
             'tgl_bimbingan' => '2026-11-20',
             'jam_mulai' => '09:30',
-            'keterangan' => 'Jadwal via dropdown ID',
+            'nomor_telepon' => '0812-3344-5566',
         ]);
         $res1->assertRedirect(route('pk.atur-jadwal.index'));
-        $this->assertDatabaseHas('atur_jadwal', ['id_klien' => $klien->id_klien, 'jam_mulai' => '09:30']);
+        $this->assertDatabaseHas('jadwal_bimbingan', [
+            'id_klien' => $klien->id_klien,
+            'tgl_bimbingan' => '2026-11-20',
+            'jam_mulai' => '09:30:00',
+            'nomor_telepon' => '0812-3344-5566',
+        ]);
 
         // 2. Metode Ketik Sendiri (Nama Klien yang sudah ada)
         $res2 = $this->actingAs($this->pk)->post('/pk/atur-jadwal', [
             'id_klien' => $klien->nama_klien,
             'tgl_bimbingan' => '2026-11-21',
             'jam_mulai' => '10:00',
-            'keterangan' => '',
+            'nomor_telepon' => '',
         ]);
         $res2->assertRedirect(route('pk.atur-jadwal.index'));
 
@@ -202,7 +209,7 @@ class ComprehensiveSearchFilterTest extends TestCase
             'id_klien' => $nonExistentName,
             'tgl_bimbingan' => '2026-11-22',
             'jam_mulai' => '11:00',
-            'keterangan' => 'Jadwal klien tidak terdaftar',
+            'nomor_telepon' => '081200001111',
         ]);
         $res3->assertSessionHas('error');
         $this->assertDatabaseMissing('klien', ['nama_klien' => $nonExistentName]);

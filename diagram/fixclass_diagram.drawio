@@ -1,0 +1,217 @@
+<mxfile host="65bd71144e">
+    <diagram id="fixclass_diagram_bw" name="Class Diagram SIMBA (Hitam Putih)">
+        <mxGraphModel dx="1620" dy="1060" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1620" pageHeight="1060" background="#FFFFFF" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title_hdr" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="CLASS DIAGRAM SISTEM INFORMASI SIMBA (BERDASARKAN ERD TERBARU BAPAS BANJARMASIN)" vertex="1">
+                    <mxGeometry height="30" width="1300" x="160" y="18" as="geometry"/>
+                </mxCell>
+
+                <!-- ==================== ROW 1 ==================== -->
+                <!-- 1. Role -->
+                <mxCell id="cls_role" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeWidth=1.5;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica;fontColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="Role" vertex="1">
+                    <mxGeometry height="152" width="220" x="45" y="131" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_role_attrs" parent="cls_role" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ id_role: int&lt;br/&gt;+ nama_role: varchar" vertex="1">
+                    <mxGeometry height="48" width="220" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_role_methods" parent="cls_role" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ insert_data()&lt;br/&gt;+ update_data()&lt;br/&gt;+ delete_data()" vertex="1">
+                    <mxGeometry height="76" width="220" y="76" as="geometry"/>
+                </mxCell>
+
+                <!-- 2. Pegawai -->
+                <mxCell id="cls_pegawai" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeWidth=1.5;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica;fontColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="Pegawai" vertex="1">
+                    <mxGeometry height="264" width="240" x="335" y="75" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_pegawai_attrs" parent="cls_pegawai" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ id_pegawai: int&lt;br/&gt;+ nip_usn: varchar&lt;br/&gt;+ nama_pegawai: varchar&lt;br/&gt;+ password: varchar&lt;br/&gt;+ jabatan: varchar&lt;br/&gt;+ alamat: text&lt;br/&gt;+ foto: varchar&lt;br/&gt;+ id_role: int" vertex="1">
+                    <mxGeometry height="142" width="240" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_pegawai_methods" parent="cls_pegawai" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ login()&lt;br/&gt;+ logout()&lt;br/&gt;+ insert_data()&lt;br/&gt;+ update_data()&lt;br/&gt;+ delete_data()" vertex="1">
+                    <mxGeometry height="94" width="240" y="170" as="geometry"/>
+                </mxCell>
+
+                <!-- 3. Surat -->
+                <mxCell id="cls_surat" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeWidth=1.5;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica;fontColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="Surat" vertex="1">
+                    <mxGeometry height="152" width="230" x="665" y="131" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_surat_attrs" parent="cls_surat" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ id_surat: int&lt;br/&gt;+ nama_surat: varchar&lt;br/&gt;+ id_pegawai: int" vertex="1">
+                    <mxGeometry height="62" width="230" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_surat_methods" parent="cls_surat" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ insert_data()&lt;br/&gt;+ update_data()&lt;br/&gt;+ delete_data()" vertex="1">
+                    <mxGeometry height="62" width="230" y="90" as="geometry"/>
+                </mxCell>
+
+                <!-- 4. Surat_masuk -->
+                <mxCell id="cls_surat_masuk" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeWidth=1.5;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica;fontColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="Surat_masuk" vertex="1">
+                    <mxGeometry height="296" width="265" x="985" y="59" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_surat_masuk_attrs" parent="cls_surat_masuk" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ id_surat_masuk: int&lt;br/&gt;+ id_surat: int&lt;br/&gt;+ no_surat: varchar&lt;br/&gt;+ asal_surat: varchar&lt;br/&gt;+ tgl_masuk: date&lt;br/&gt;+ tgl_surat_diterima: date&lt;br/&gt;+ tujuan: varchar&lt;br/&gt;+ perihal: text&lt;br/&gt;+ lampiran: varchar&lt;br/&gt;+ keterangan: text&lt;br/&gt;+ upload_dokumen: varchar" vertex="1">
+                    <mxGeometry height="190" width="265" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_surat_masuk_methods" parent="cls_surat_masuk" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ insert_data()&lt;br/&gt;+ update_data()&lt;br/&gt;+ delete_data()&lt;br/&gt;+ download_file()" vertex="1">
+                    <mxGeometry height="78" width="265" y="218" as="geometry"/>
+                </mxCell>
+
+                <!-- 5. Surat_keluar -->
+                <mxCell id="cls_surat_keluar" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeWidth=1.5;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica;fontColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="Surat_keluar" vertex="1">
+                    <mxGeometry height="232" width="255" x="1320" y="91" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_surat_keluar_attrs" parent="cls_surat_keluar" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ id_surat_keluar: int&lt;br/&gt;+ id_surat: int&lt;br/&gt;+ no_surat: varchar&lt;br/&gt;+ tujuan_surat: varchar&lt;br/&gt;+ tgl_keluar: date&lt;br/&gt;+ perihal: text&lt;br/&gt;+ upload_dokumen: varchar" vertex="1">
+                    <mxGeometry height="126" width="255" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_surat_keluar_methods" parent="cls_surat_keluar" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ insert_data()&lt;br/&gt;+ update_data()&lt;br/&gt;+ delete_data()&lt;br/&gt;+ download_file()" vertex="1">
+                    <mxGeometry height="78" width="255" y="154" as="geometry"/>
+                </mxCell>
+
+                <!-- ==================== ROW 2 ==================== -->
+                <!-- 6. Klien -->
+                <mxCell id="cls_klien" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeWidth=1.5;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica;fontColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="Klien" vertex="1">
+                    <mxGeometry height="280" width="255" x="110" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_klien_attrs" parent="cls_klien" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ id_klien: int&lt;br/&gt;+ no_register: varchar&lt;br/&gt;+ nama_klien: varchar&lt;br/&gt;+ asal_upt: varchar&lt;br/&gt;+ nomor_telepon: varchar&lt;br/&gt;+ jenis_kelamin: varchar&lt;br/&gt;+ tindak_pidana: varchar&lt;br/&gt;+ jenis_bimbingan: varchar&lt;br/&gt;+ alamat: text&lt;br/&gt;+ keterangan: text" vertex="1">
+                    <mxGeometry height="174" width="255" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_klien_methods" parent="cls_klien" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ insert_data()&lt;br/&gt;+ update_data()&lt;br/&gt;+ delete_data()&lt;br/&gt;+ view_detail()" vertex="1">
+                    <mxGeometry height="78" width="255" y="202" as="geometry"/>
+                </mxCell>
+
+                <!-- 7. Jadwal_bimbingan -->
+                <mxCell id="cls_jadwal_bimbingan" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeWidth=1.5;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica;fontColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="Jadwal_bimbingan" vertex="1">
+                    <mxGeometry height="232" width="254" x="478" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_jadwal_bimbingan_attrs" parent="cls_jadwal_bimbingan" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ id_jadwal_bimbingan: int&lt;br/&gt;+ id_pegawai: int&lt;br/&gt;+ id_klien: int&lt;br/&gt;+ id_status_bimbingan: int&lt;br/&gt;+ tgl_bimbingan: date&lt;br/&gt;+ jam_mulai: time&lt;br/&gt;+ nomor_telepon: varchar" vertex="1">
+                    <mxGeometry height="126" width="254" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_jadwal_bimbingan_methods" parent="cls_jadwal_bimbingan" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ insert_data()&lt;br/&gt;+ update_data()&lt;br/&gt;+ delete_data()&lt;br/&gt;+ update_status()" vertex="1">
+                    <mxGeometry height="78" width="254" y="154" as="geometry"/>
+                </mxCell>
+
+                <!-- 8. Status_bimbingan -->
+                <mxCell id="cls_status_bimbingan" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeWidth=1.5;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica;fontColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="Status_bimbingan" vertex="1">
+                    <mxGeometry height="136" width="240" x="845" y="508" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_status_bimbingan_attrs" parent="cls_status_bimbingan" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ id_status_bimbingan: int&lt;br/&gt;+ nama_status: varchar" vertex="1">
+                    <mxGeometry height="46" width="240" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_status_bimbingan_methods" parent="cls_status_bimbingan" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ insert_data()&lt;br/&gt;+ update_data()&lt;br/&gt;+ delete_data()" vertex="1">
+                    <mxGeometry height="62" width="240" y="74" as="geometry"/>
+                </mxCell>
+
+                <!-- ==================== ROW 3 ==================== -->
+                <!-- 9. Kehadiran_klien -->
+                <mxCell id="cls_kehadiran_klien" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;strokeWidth=1.5;whiteSpace=wrap;html=1;fontSize=13;fontFamily=Helvetica;fontColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;" value="Kehadiran_klien" vertex="1">
+                    <mxGeometry height="232" width="254" x="478" y="775" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_kehadiran_klien_attrs" parent="cls_kehadiran_klien" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ id_kehadiran: int&lt;br/&gt;+ id_jadwal_bimbingan: int&lt;br/&gt;+ id_klien: int&lt;br/&gt;+ tgl_hadir: date&lt;br/&gt;+ jam_hadir: time&lt;br/&gt;+ foto_kehadiran: varchar&lt;br/&gt;+ evaluasi: text" vertex="1">
+                    <mxGeometry height="126" width="254" y="28" as="geometry"/>
+                </mxCell>
+                <mxCell id="cls_kehadiran_klien_methods" parent="cls_kehadiran_klien" style="text;align=left;verticalAlign=top;spacingTop=6;spacingBottom=6;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontFamily=Helvetica;fontColor=#000000;strokeColor=#000000;fillColor=#ffffff;" value="+ insert_data()&lt;br/&gt;+ update_data()&lt;br/&gt;+ upload_foto()&lt;br/&gt;+ verifikasi_presensi()" vertex="1">
+                    <mxGeometry height="78" width="254" y="154" as="geometry"/>
+                </mxCell>
+
+                <!-- ==================== RELATIONSHIPS ==================== -->
+                <!-- 1. Role (1) to (1..*) Pegawai -->
+                <mxCell id="edge_role_pegawai" edge="1" parent="1" source="cls_role" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cls_pegawai">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_role_pegawai_s" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+                    <mxGeometry height="20" width="25" x="268" y="184" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_role_pegawai_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1..*" vertex="1">
+                    <mxGeometry height="20" width="30" x="303" y="184" as="geometry"/>
+                </mxCell>
+
+                <!-- 2. Pegawai (1) to (1..*) Surat -->
+                <mxCell id="edge_pegawai_surat" edge="1" parent="1" source="cls_pegawai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cls_surat">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_pegawai_surat_s" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+                    <mxGeometry height="20" width="25" x="578" y="184" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_pegawai_surat_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1..*" vertex="1">
+                    <mxGeometry height="20" width="30" x="633" y="184" as="geometry"/>
+                </mxCell>
+
+                <!-- 3. Surat_masuk inherits Surat (Generalization) -->
+                <mxCell id="edge_sm_surat" edge="1" parent="1" source="cls_surat_masuk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeWidth=1.5;strokeColor=#000000;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="cls_surat">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+
+                <!-- 4. Surat_keluar inherits Surat (Generalization) -->
+                <mxCell id="edge_sk_surat" edge="1" parent="1" source="cls_surat_keluar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=12;strokeWidth=1.5;strokeColor=#000000;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cls_surat">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1447.5" y="408"/>
+                            <mxPoint x="780" y="408"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+
+                <!-- 5. Pegawai (1) to (1..*) Jadwal_bimbingan -->
+                <mxCell id="edge_pegawai_jb" edge="1" parent="1" source="cls_pegawai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="cls_jadwal_bimbingan">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="455" y="408"/>
+                            <mxPoint x="605" y="408"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lbl_pegawai_jb_s" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+                    <mxGeometry height="20" width="25" x="458" y="346" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_pegawai_jb_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1..*" vertex="1">
+                    <mxGeometry height="20" width="30" x="608" y="434" as="geometry"/>
+                </mxCell>
+
+                <!-- 6. Klien (1) to (1..*) Jadwal_bimbingan -->
+                <mxCell id="edge_klien_jb" edge="1" parent="1" source="cls_klien" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=none;exitX=1;exitY=0.4143;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cls_jadwal_bimbingan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_klien_jb_s" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+                    <mxGeometry height="20" width="25" x="369" y="553" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_klien_jb_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1..*" vertex="1">
+                    <mxGeometry height="20" width="30" x="444" y="553" as="geometry"/>
+                </mxCell>
+
+                <!-- 7. Jadwal_bimbingan (1..*) to (1) Status_bimbingan -->
+                <mxCell id="edge_jb_status" edge="1" parent="1" source="cls_jadwal_bimbingan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cls_status_bimbingan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_jb_status_s" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1..*" vertex="1">
+                    <mxGeometry height="20" width="30" x="736" y="553" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_jb_status_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+                    <mxGeometry height="20" width="25" x="816" y="553" as="geometry"/>
+                </mxCell>
+
+                <!-- 8. Jadwal_bimbingan (1) to (0..1) Kehadiran_klien -->
+                <mxCell id="edge_jb_kehadiran" edge="1" parent="1" source="cls_jadwal_bimbingan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="cls_kehadiran_klien">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_jb_kehadiran_s" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+                    <mxGeometry height="20" width="25" x="608" y="698" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_jb_kehadiran_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="0..1" vertex="1">
+                    <mxGeometry height="20" width="30" x="608" y="748" as="geometry"/>
+                </mxCell>
+
+                <!-- 9. Klien (1) to (1..*) Kehadiran_klien -->
+                <mxCell id="edge_klien_kehadiran" edge="1" parent="1" source="cls_klien" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.5;strokeColor=#000000;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cls_kehadiran_klien">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="237.5" y="891"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lbl_klien_kehadiran_s" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+                    <mxGeometry height="20" width="25" x="242" y="746" as="geometry"/>
+                </mxCell>
+                <mxCell id="lbl_klien_kehadiran_t" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=11;fontStyle=1;fontFamily=Helvetica;fontColor=#000000;" value="1..*" vertex="1">
+                    <mxGeometry height="20" width="30" x="444" y="868" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

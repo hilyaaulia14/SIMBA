@@ -27,9 +27,9 @@ class SuratMasukController extends Controller
                       $sq->where('nama_surat', 'like', "%{$search}%");
                   });
 
-                // Pencarian tanggal pada kolom tgl_masuk dan tgl_diterima
+                // Pencarian tanggal pada kolom tgl_masuk dan tgl_surat_diterima
                 $this->applyDateSearch($q, 'tgl_masuk', $search);
-                $this->applyDateSearch($q, 'tgl_diterima', $search);
+                $this->applyDateSearch($q, 'tgl_surat_diterima', $search);
             });
         }
 
@@ -38,7 +38,7 @@ class SuratMasukController extends Controller
         if (!empty($tglFilter)) {
             $query->where(function($q) use ($tglFilter) {
                 $q->whereDate('tgl_masuk', $tglFilter)
-                  ->orWhereDate('tgl_diterima', $tglFilter);
+                  ->orWhereDate('tgl_surat_diterima', $tglFilter);
             });
         }
 
@@ -59,7 +59,7 @@ class SuratMasukController extends Controller
             'no_surat' => 'required|string|max:50',
             'asal_surat' => 'required|string|max:100',
             'tgl_masuk' => 'required|date',
-            'tgl_diterima' => 'nullable|date',
+            'tgl_surat_diterima' => 'nullable|date',
             'tujuan' => 'nullable|string|max:150',
             'perihal' => 'required|string|max:255',
             'lampiran' => 'nullable|string|max:100',
@@ -78,8 +78,8 @@ class SuratMasukController extends Controller
             $validated['id_surat'] = 1;
         }
 
-        if (empty($validated['tgl_diterima'])) {
-            $validated['tgl_diterima'] = $validated['tgl_masuk'];
+        if (empty($validated['tgl_surat_diterima'])) {
+            $validated['tgl_surat_diterima'] = $validated['tgl_masuk'];
         }
 
         if ($request->hasFile('upload_dokumen')) {
@@ -126,7 +126,7 @@ class SuratMasukController extends Controller
             'no_surat' => 'required|string|max:50',
             'asal_surat' => 'required|string|max:100',
             'tgl_masuk' => 'required|date',
-            'tgl_diterima' => 'nullable|date',
+            'tgl_surat_diterima' => 'nullable|date',
             'tujuan' => 'nullable|string|max:150',
             'perihal' => 'required|string|max:255',
             'lampiran' => 'nullable|string|max:100',
@@ -145,8 +145,8 @@ class SuratMasukController extends Controller
             $validated['id_surat'] = $suratMasuk->id_surat ?? 1;
         }
 
-        if (empty($validated['tgl_diterima'])) {
-            $validated['tgl_diterima'] = $validated['tgl_masuk'];
+        if (empty($validated['tgl_surat_diterima'])) {
+            $validated['tgl_surat_diterima'] = $validated['tgl_masuk'];
         }
 
         if ($request->hasFile('upload_dokumen')) {

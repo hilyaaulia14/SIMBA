@@ -26,13 +26,13 @@ class JadwalBimbinganController extends Controller
                     $kq->where('nama_klien', 'like', "%{$search}%")
                       ->orWhere('no_register', 'like', "%{$search}%")
                       ->orWhere('asal_upt', 'like', "%{$search}%")
-                      ->orWhere('telepon', 'like', "%{$search}%")
+                      ->orWhere('nomor_telepon', 'like', "%{$search}%")
                       ->orWhere('tindak_pidana', 'like', "%{$search}%")
                       ->orWhere('jenis_bimbingan', 'like', "%{$search}%")
                       ->orWhere('jenis_kelamin', 'like', "%{$search}%");
 
                     if (!empty($cleanPhone) && strlen($cleanPhone) >= 4) {
-                        $kq->orWhereRaw("REPLACE(REPLACE(REPLACE(COALESCE(telepon, ''), '-', ''), ' ', ''), '.', '') LIKE ?", ["%{$cleanPhone}%"]);
+                        $kq->orWhereRaw("REPLACE(REPLACE(REPLACE(COALESCE(nomor_telepon, ''), '-', ''), ' ', ''), '.', '') LIKE ?", ["%{$cleanPhone}%"]);
                     }
 
                     if (strcasecmp($search, 'PB') === 0 || stripos('Pembebasan Bersyarat', $search) !== false) {
@@ -55,9 +55,13 @@ class JadwalBimbinganController extends Controller
                 ->orWhereHas('pegawai', function($pq) use ($search) {
                     $pq->where('nama_pegawai', 'like', "%{$search}%");
                 })
-                // Cari jam mulai dan keterangan
+                // Cari jam mulai dan nomor telepon jadwal
                 ->orWhere('jam_mulai', 'like', "%{$search}%")
-                ->orWhere('keterangan', 'like', "%{$search}%");
+                ->orWhere('nomor_telepon', 'like', "%{$search}%");
+
+                if (!empty($cleanPhone) && strlen($cleanPhone) >= 4) {
+                    $q->orWhereRaw("REPLACE(REPLACE(REPLACE(COALESCE(nomor_telepon, ''), '-', ''), ' ', ''), '.', '') LIKE ?", ["%{$cleanPhone}%"]);
+                }
 
                 // Pencarian tanggal pada kolom tanggal bimbingan
                 $this->applyDateSearch($q, 'tgl_bimbingan', $search);
@@ -88,7 +92,7 @@ class JadwalBimbinganController extends Controller
             'id_status_bimbingan' => 'required|exists:status_bimbingan,id_status_bimbingan',
             'tgl_bimbingan' => 'required|date',
             'jam_mulai' => 'required',
-            'keterangan' => 'nullable|string|max:255',
+            'nomor_telepon' => 'nullable|string|max:30',
             'id_pegawai' => 'nullable|exists:pegawai,id_pegawai',
         ], [
             'id_klien.required' => 'Klien wajib dipilih.',
@@ -100,6 +104,15 @@ class JadwalBimbinganController extends Controller
         // Default to logged in PK if not explicitly specified
         if (empty($validated['id_pegawai'])) {
             $validated['id_pegawai'] = Auth::id();
+        }
+
+        if (!empty($validated['nomor_telepon'])) {
+            $cleanDigits = preg_replace('/[^0-9]/', '', $validated['nomor_telepon']);
+            if (!empty($cleanDigits)) {
+                $validated['nomor_telepon'] = implode('-', str_split($cleanDigits, 4));
+            }
+        } else {
+            $validated['nomor_telepon'] = Klien::where('id_klien', $validated['id_klien'])->value('nomor_telepon');
         }
 
         JadwalBimbingan::create($validated);
@@ -138,12 +151,21 @@ class JadwalBimbinganController extends Controller
             'id_status_bimbingan' => 'required|exists:status_bimbingan,id_status_bimbingan',
             'tgl_bimbingan' => 'required|date',
             'jam_mulai' => 'required',
-            'keterangan' => 'nullable|string|max:255',
+            'nomor_telepon' => 'nullable|string|max:30',
             'id_pegawai' => 'nullable|exists:pegawai,id_pegawai',
         ]);
 
         if (empty($validated['id_pegawai'])) {
             $validated['id_pegawai'] = $jadwal->id_pegawai ?? Auth::id();
+        }
+
+        if (!empty($validated['nomor_telepon'])) {
+            $cleanDigits = preg_replace('/[^0-9]/', '', $validated['nomor_telepon']);
+            if (!empty($cleanDigits)) {
+                $validated['nomor_telepon'] = implode('-', str_split($cleanDigits, 4));
+            }
+        } elseif ($validated['nomor_telepon'] === null) {
+            $validated['nomor_telepon'] = $jadwal->nomor_telepon ?? Klien::where('id_klien', $validated['id_klien'])->value('nomor_telepon');
         }
 
         $jadwal->update($validated);

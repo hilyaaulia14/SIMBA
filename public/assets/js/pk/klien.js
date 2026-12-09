@@ -60,7 +60,7 @@ function showDetailKlien(id) {
                 </div>
                 <div class="col-md-6">
                     <div class="form-label-figma text-muted small">Nomor Telepon</div>
-                    <div class="fw-medium text-dark">${escapeHtml(data.telepon || '-')}</div>
+                    <div class="fw-medium text-dark">${escapeHtml(data.nomor_telepon || '-')}</div>
                 </div>
                 <div class="col-12">
                     <div class="form-label-figma text-muted small">Alamat</div>
@@ -94,7 +94,7 @@ function showEditKlien(id) {
         document.getElementById('edit_tindak_pidana').value = data.tindak_pidana || '';
         document.getElementById('edit_jenis_bimbingan').value = data.jenis_bimbingan || '';
         document.getElementById('edit_jenis_kelamin').value = data.jenis_kelamin || '';
-        document.getElementById('edit_telepon').value = formatTeleponStrip(data.telepon || '');
+        document.getElementById('edit_telepon').value = formatTeleponStrip(data.nomor_telepon || '');
         document.getElementById('edit_alamat').value = data.alamat || '';
         document.getElementById('edit_keterangan').value = data.keterangan || '';
 
@@ -121,7 +121,7 @@ function formatTeleponStrip(val) {
 }
 
 document.addEventListener('DOMContentLoaded', function () {
-    const phoneInputs = document.querySelectorAll('input[name="telepon"]');
+    const phoneInputs = document.querySelectorAll('input[name="nomor_telepon"]');
     phoneInputs.forEach(input => {
         input.addEventListener('input', function () {
             this.value = formatTeleponStrip(this.value);

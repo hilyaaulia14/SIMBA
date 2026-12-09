@@ -17,7 +17,7 @@ class SuratMasuk extends Model
         'no_surat',
         'asal_surat',
         'tgl_masuk',
-        'tgl_diterima',
+        'tgl_surat_diterima',
         'tujuan',
         'perihal',
         'lampiran',
@@ -27,7 +27,7 @@ class SuratMasuk extends Model
 
     protected $casts = [
         'tgl_masuk' => 'date:Y-m-d',
-        'tgl_diterima' => 'date:Y-m-d',
+        'tgl_surat_diterima' => 'date:Y-m-d',
     ];
 
     public function surat()
