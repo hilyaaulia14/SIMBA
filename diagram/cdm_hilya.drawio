@@ -1,0 +1,116 @@
+<mxfile host="65bd71144e">
+    <diagram id="cdm-hilya" name="CDM Hilya">
+        <mxGraphModel dx="3456" dy="2263" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2200" pageHeight="1150" background="#FFFFFF" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title_banner" parent="1" style="text;html=1;strokeColor=#00AAAA;fillColor=#E5FFFF;align=center;verticalAlign=middle;rounded=1;shadow=0;strokeWidth=1.5;fontColor=#000000;fontFamily=Helvetica;fontStyle=0" value="&lt;span&gt;CONCEPTUAL DATA MODEL (CDM) SISTEM INFORMASI SIMBA&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;Balai Pemasyarakatan (Bapas) Kelas I Banjarmasin - Relasi Antar Entitas&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="46" width="1960" x="141" y="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="ent_status_bimbingan" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;" value="status_bimbingan" vertex="1">
+                    <mxGeometry height="64" width="340" x="786" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="ent_role" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;" value="role" vertex="1">
+                    <mxGeometry height="64" width="340" x="1243" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="ent_surat_masuk" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;" value="surat_masuk" vertex="1">
+                    <mxGeometry height="64" width="340" x="1694" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="ent_klien" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;" value="klien" vertex="1">
+                    <mxGeometry height="64" width="340" x="331" y="448" as="geometry"/>
+                </mxCell>
+                <mxCell id="ent_jadwal_bimbingan" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;" value="jadwal_bimbingan" vertex="1">
+                    <mxGeometry height="64" width="340" x="786" y="448" as="geometry"/>
+                </mxCell>
+                <mxCell id="ent_pegawai" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;" value="pegawai" vertex="1">
+                    <mxGeometry height="64" width="340" x="1243" y="448" as="geometry"/>
+                </mxCell>
+                <mxCell id="ent_surat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;" value="surat" vertex="1">
+                    <mxGeometry height="64" width="340" x="1694" y="448" as="geometry"/>
+                </mxCell>
+                <mxCell id="ent_kehadiran_klien" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;" value="kehadiran_klien" vertex="1">
+                    <mxGeometry height="64" width="340" x="331" y="756" as="geometry"/>
+                </mxCell>
+                <mxCell id="ent_surat_keluar" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;fontStyle=0;align=center;verticalAlign=middle;" value="surat_keluar" vertex="1">
+                    <mxGeometry height="64" width="340" x="1694" y="756" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_menghadiri" edge="1" parent="1" source="ent_klien" style="endArrow=ERoneToMany;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;startArrow=ERone;startFill=0;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=0;" target="ent_kehadiran_klien">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_menghadiri_lbl" connectable="0" parent="rel_menghadiri" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontColor=#000000;fontSize=11;fontStyle=2;fontFamily=Helvetica;" value="menghadiri" vertex="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="37" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_memiliki" edge="1" parent="1" source="ent_klien" style="endArrow=ERoneToMany;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;startArrow=ERone;startFill=0;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=0;" target="ent_jadwal_bimbingan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_memiliki_lbl" connectable="0" parent="rel_memiliki" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontColor=#000000;fontSize=11;fontStyle=2;fontFamily=Helvetica;" value="memiliki" vertex="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="2" y="-12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_memverifikasi" edge="1" parent="1" source="ent_jadwal_bimbingan" style="endArrow=ERone;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;startArrow=ERone;startFill=0;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontStyle=0;" target="ent_kehadiran_klien">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="956" y="788"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_memverifikasi_lbl" connectable="0" parent="rel_memverifikasi" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontColor=#000000;fontSize=11;fontStyle=2;fontFamily=Helvetica;" value="memverifikasi" vertex="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-40" y="-14" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_menandai" edge="1" parent="1" source="ent_status_bimbingan" style="endArrow=ERoneToMany;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;startArrow=ERone;startFill=0;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=0;" target="ent_jadwal_bimbingan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_menandai_lbl" connectable="0" parent="rel_menandai" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontColor=#000000;fontSize=11;fontStyle=2;fontFamily=Helvetica;" value="menandai" vertex="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="33" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_menjadwalkan" edge="1" parent="1" source="ent_pegawai" style="endArrow=ERoneToMany;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;startArrow=ERone;startFill=0;endFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontStyle=0;" target="ent_jadwal_bimbingan">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_menjadwalkan_lbl" connectable="0" parent="rel_menjadwalkan" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontColor=#000000;fontSize=11;fontStyle=2;fontFamily=Helvetica;" value="menjadwalkan" vertex="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1" y="-12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_mempunyai" edge="1" parent="1" source="ent_role" style="endArrow=ERoneToMany;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;startArrow=ERone;startFill=0;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=0;" target="ent_pegawai">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_mempunyai_lbl" connectable="0" parent="rel_mempunyai" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontColor=#000000;fontSize=11;fontStyle=2;fontFamily=Helvetica;" value="mempunyai" vertex="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="39" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_mengelola" edge="1" parent="1" source="ent_pegawai" style="endArrow=ERoneToMany;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;startArrow=ERone;startFill=0;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontStyle=0;" target="ent_surat">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_mengelola_lbl" connectable="0" parent="rel_mengelola" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontColor=#000000;fontSize=11;fontStyle=2;fontFamily=Helvetica;" value="mengelola" vertex="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-1" y="-12" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_mengarsipkan" edge="1" parent="1" source="ent_surat" style="endArrow=ERoneToMany;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;startArrow=ERone;startFill=0;endFill=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontStyle=0;" target="ent_surat_masuk">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_mengarsipkan_lbl" connectable="0" parent="rel_mengarsipkan" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontColor=#000000;fontSize=11;fontStyle=2;fontFamily=Helvetica;" value="mengarsipkan" vertex="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="46" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="rel_mencatat" edge="1" parent="1" source="ent_surat" style="endArrow=ERoneToMany;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.5;startArrow=ERone;startFill=0;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=0;" target="ent_surat_keluar">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="rel_mencatat_lbl" connectable="0" parent="rel_mencatat" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=#FFFFFF;fontColor=#000000;fontSize=11;fontStyle=2;fontFamily=Helvetica;" value="mencatat" vertex="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="36" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
