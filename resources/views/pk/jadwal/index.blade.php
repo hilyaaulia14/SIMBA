@@ -73,10 +73,7 @@
                             <td class="text-center" style="text-align: center;">{{ substr($jadwal->jam_mulai, 0, 5) }}</td>
                             <td style="padding-left: 1.5rem;">{{ $jadwal->klien->nama_klien ?? '-' }}</td>
                             <td class="text-center" style="text-align: center;">
-                                @php
-                                    $telpJadwal = $jadwal->nomor_telepon ?: ($jadwal->klien->nomor_telepon ?? '');
-                                @endphp
-                                <button type="button" class="btn-hubungi-klien" title="{{ !empty($telpJadwal) ? 'Hubungi ' . $telpJadwal . ' via WhatsApp' : 'Hubungi via WhatsApp' }}" onclick="hubungiKlien('{{ addslashes($jadwal->klien->nama_klien ?? '-') }}', '{{ addslashes($telpJadwal) }}', '{{ $jadwal->tgl_bimbingan->translatedFormat('l, d F Y') }}', '{{ substr($jadwal->jam_mulai, 0, 5) }}', '{{ addslashes($jadwal->pegawai->nama_pegawai ?? Auth::user()->nama_pegawai ?? 'Pembimbing Kemasyarakatan') }}')">
+                                <button type="button" class="btn-hubungi-klien" title="{{ !empty($jadwal->klien->telepon) ? 'Hubungi ' . $jadwal->klien->telepon . ' via WhatsApp' : 'Hubungi via WhatsApp' }}" onclick="hubungiKlien('{{ addslashes($jadwal->klien->nama_klien ?? '-') }}', '{{ addslashes($jadwal->klien->telepon ?? '') }}', '{{ $jadwal->tgl_bimbingan->translatedFormat('l, d F Y') }}', '{{ substr($jadwal->jam_mulai, 0, 5) }}', '{{ addslashes($jadwal->pegawai->nama_pegawai ?? Auth::user()->nama_pegawai ?? 'Pembimbing Kemasyarakatan') }}', '{{ addslashes($jadwal->keterangan ?? '') }}')">
                                     <img src="{{ asset('assets/images/hubungi_klien.svg') }}" alt="Hubungi">
                                     <span>Hubungi Klien</span>
                                 </button>
@@ -211,8 +208,8 @@
                         </div>
 
                         <div class="col-12 col-md-6">
-                            <label class="form-label-figma">Nomor Telepon</label>
-                            <input type="text" name="nomor_telepon" id="edit_jadwal_nomor_telepon" class="form-control form-control-figma" placeholder="Contoh : 0812-3456-7890" maxlength="16">
+                            <label class="form-label-figma">Keterangan</label>
+                            <input type="text" name="keterangan" id="edit_jadwal_keterangan" class="form-control form-control-figma" placeholder="Keterangan (Opsional)">
                         </div>
                     </div>
                 </div>
@@ -332,8 +329,8 @@
                         </div>
 
                         <div class="col-12">
-                            <label class="form-label-figma">Evaluasi Perkembangan</label>
-                            <input type="text" name="evaluasi" class="form-control form-control-figma" placeholder="Evaluasi perkembangan (Opsional)">
+                            <label class="form-label-figma">Keterangan</label>
+                            <input type="text" name="catatan" class="form-control form-control-figma" placeholder="Keterangan (Opsional)">
                         </div>
                     </div>
                 </div>

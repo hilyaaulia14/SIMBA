@@ -1,10 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="cdm-simba" name="CDM SIMBA">
-<<<<<<< HEAD
         <mxGraphModel dx="786" dy="671" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2200" pageHeight="1150" background="none" math="0" shadow="0">
-=======
-        <mxGraphModel dx="519" dy="246" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2200" pageHeight="1150" background="none" math="0" shadow="0">
->>>>>>> 58e300c03bea86ff1863b4152a0f4521c958f3bf
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>

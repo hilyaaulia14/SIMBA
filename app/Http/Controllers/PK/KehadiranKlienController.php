@@ -42,9 +42,9 @@ class KehadiranKlienController extends Controller
                         $kq->orWhere('jenis_kelamin', 'Perempuan');
                     }
                 })
-                // Cari status kehadiran, evaluasi perkembangan, dan jam hadir
+                // Cari status kehadiran, catatan evaluasi, dan jam hadir
                 ->orWhere('status_kehadiran', 'like', "%{$search}%")
-                ->orWhere('evaluasi', 'like', "%{$search}%")
+                ->orWhere('catatan', 'like', "%{$search}%")
                 ->orWhere('jam_hadir', 'like', "%{$search}%");
 
                 // Pencarian tanggal pada kolom tanggal kehadiran
@@ -75,7 +75,7 @@ class KehadiranKlienController extends Controller
             'status_kehadiran' => 'nullable|string|max:50',
             'foto_kehadiran' => 'nullable|file|mimes:jpg,jpeg,png,webp,gif,bmp,svg|max:10240',
             'foto_kehadiran_base64' => 'nullable|string',
-            'evaluasi' => 'nullable|string|max:255',
+            'catatan' => 'nullable|string|max:255',
         ], [
             'id_klien.required' => 'Klien wajib dipilih.',
             'id_klien.exists' => 'Data klien tidak ditemukan.',
@@ -144,7 +144,7 @@ class KehadiranKlienController extends Controller
                     'id_status_bimbingan' => 2, // Hadir
                     'tgl_bimbingan' => $validated['tgl_hadir'],
                     'jam_mulai' => $validated['jam_hadir'] ?? '09:00',
-                    'nomor_telepon' => Klien::where('id_klien', $validated['id_klien'])->value('nomor_telepon'),
+                    'keterangan' => $validated['catatan'] ?? 'Bimbingan rutin klien pemasyarakatan',
                 ]);
             }
 
@@ -162,12 +162,17 @@ class KehadiranKlienController extends Controller
                 ->first();
             if ($latestJadwal && !empty($latestJadwal->jam_mulai)) {
                 $validated['jam_hadir'] = substr($latestJadwal->jam_mulai, 0, 5);
+            } else {
+                $klienModel = Klien::find($validated['id_klien']);
+                if ($klienModel && !empty($klienModel->jam_mulai)) {
+                    $validated['jam_hadir'] = substr($klienModel->jam_mulai, 0, 5);
+                }
             }
         }
 
         if ($existingKehadiran) {
-            if (empty($validated['evaluasi'])) {
-                unset($validated['evaluasi']);
+            if (empty($validated['catatan'])) {
+                unset($validated['catatan']);
             }
             $existingKehadiran->update($validated);
             $kehadiran = $existingKehadiran;
@@ -224,7 +229,7 @@ class KehadiranKlienController extends Controller
             'status_kehadiran' => 'nullable|string|max:50',
             'foto_kehadiran' => 'nullable|file|mimes:jpg,jpeg,png,webp,gif,bmp,svg|max:10240',
             'foto_kehadiran_base64' => 'nullable|string',
-            'evaluasi' => 'nullable|string|max:255',
+            'catatan' => 'nullable|string|max:255',
         ], [
             'id_klien.required' => 'Klien wajib dipilih.',
             'id_klien.exists' => 'Data klien tidak ditemukan.',

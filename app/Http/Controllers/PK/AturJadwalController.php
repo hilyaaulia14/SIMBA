@@ -4,29 +4,46 @@ namespace App\Http\Controllers\PK;
 
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Auth;
-use App\Models\JadwalBimbingan;
+use App\Models\AturJadwal;
 use App\Models\Klien;
 
 class AturJadwalController extends Controller
 {
-    public function index()
+    public function index(Request $request)
     {
-        $allKlien = Klien::orderBy('nama_klien')->get();
+        $query = AturJadwal::with('klien')->latest();
 
-        return view('pk.atur-jadwal.index', compact('allKlien'));
+        if ($request->filled('hari')) {
+            $query->where('hari', $request->hari);
+        }
+
+        if ($request->filled('search')) {
+            $search = $request->search;
+            $query->whereHas('klien', function($q) use ($search) {
+                $q->where('nama_klien', 'like', "%{$search}%")
+                  ->orWhere('no_register', 'like', "%{$search}%");
+            });
+        }
+
+        $aturJadwalList = $query->paginate(10)->withQueryString();
+        
+        // Clients without a schedule rule yet or for selection
+        $allKlien = Klien::orderBy('nama_klien')->get();
+        $daftarHari = ['Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat'];
+
+        return view('pk.atur-jadwal.index', compact('aturJadwalList', 'allKlien', 'daftarHari'));
     }
 
     public function store(Request $request)
     {
         $validated = $request->validate([
             'id_klien' => 'required',
-            'tgl_bimbingan' => 'required|date',
+            'hari' => 'nullable|in:Senin,Selasa,Rabu,Kamis,Jumat',
+            'tgl_bimbingan' => 'nullable|date',
             'jam_mulai' => 'required',
-            'nomor_telepon' => 'nullable|string|max:30',
+            'keterangan' => 'nullable|string|max:255',
         ], [
             'id_klien.required' => 'Klien wajib dipilih atau diketik.',
-            'tgl_bimbingan.required' => 'Tanggal bimbingan wajib diisi.',
             'jam_mulai.required' => 'Waktu bimbingan wajib ditentukan.',
         ]);
 
@@ -38,7 +55,7 @@ class AturJadwalController extends Controller
             $klien = Klien::find($klienInput);
         }
 
-        // 2. Cek jika input teks mengandung nomor registrasi dalam kurung
+        // 2. Cek jika input teks mengandung nomor registrasi dalam kurung, misal: "Ahmad Supriyadi (REG/2026/BPS/001)"
         if (!$klien && preg_match('/\((.*?)\)/', $klienInput, $matches)) {
             $noReg = trim($matches[1]);
             $klien = Klien::where('no_register', $noReg)->first();
@@ -58,28 +75,43 @@ class AturJadwalController extends Controller
             return back()->withInput()->with('error', 'Klien "' . e($klienInput) . '" tidak ditemukan dalam Data Klien. Silakan pilih klien yang sudah terdaftar.');
         }
 
-        $nomorTelepon = $validated['nomor_telepon'] ?? null;
-        if (!empty($nomorTelepon)) {
-            $cleanDigits = preg_replace('/[^0-9]/', '', $nomorTelepon);
-            if (!empty($cleanDigits)) {
-                $nomorTelepon = implode('-', str_split($cleanDigits, 4));
-            }
-        } else {
-            $nomorTelepon = $klien->nomor_telepon;
+        $idKlien = $klien->id_klien;
+
+        $hari = $validated['hari'] ?? null;
+        if (!$hari && !empty($validated['tgl_bimbingan'])) {
+            $dayName = \Carbon\Carbon::parse($validated['tgl_bimbingan'])->locale('id')->isoFormat('dddd');
+            $hari = in_array($dayName, ['Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat']) ? $dayName : 'Senin';
         }
 
-        JadwalBimbingan::create([
-            'id_pegawai' => Auth::id() ?? 2,
-            'id_klien' => $klien->id_klien,
-            'id_status_bimbingan' => 4, // Terjadwal
-            'tgl_bimbingan' => $validated['tgl_bimbingan'],
+        if (!$hari) {
+            $hari = 'Senin';
+        }
+
+        // Set rule in atur_jadwal
+        AturJadwal::updateOrCreate(
+            ['id_klien' => $idKlien],
+            ['hari' => $hari, 'jam_mulai' => $validated['jam_mulai']]
+        );
+
+        // Update Klien jam_mulai
+        Klien::where('id_klien', $idKlien)->update([
             'jam_mulai' => $validated['jam_mulai'],
-            'nomor_telepon' => $nomorTelepon,
         ]);
+
+        // If date is provided, also create session in jadwal_bimbingan
+        if (!empty($validated['tgl_bimbingan'])) {
+            \App\Models\JadwalBimbingan::create([
+                'id_pegawai' => \Illuminate\Support\Facades\Auth::id() ?? 2,
+                'id_klien' => $idKlien,
+                'id_status_bimbingan' => 4, // Terjadwal
+                'tgl_bimbingan' => $validated['tgl_bimbingan'],
+                'jam_mulai' => $validated['jam_mulai'],
+                'keterangan' => $validated['keterangan'] ?? 'Bimbingan rutin klien pemasyarakatan',
+            ]);
+        }
 
         return redirect()->route('pk.atur-jadwal.index')->with('success', 'Jadwal sesi bimbingan klien berhasil dibuat.');
     }
-<<<<<<< HEAD
 
     public function update(Request $request, $id)
     {
@@ -114,6 +146,4 @@ class AturJadwalController extends Controller
 
         return redirect()->route('pk.atur-jadwal.index')->with('success', 'Pengaturan jadwal bimbingan klien berhasil dihapus.');
     }
-=======
->>>>>>> 58e300c03bea86ff1863b4152a0f4521c958f3bf
 }
