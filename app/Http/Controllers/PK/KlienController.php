@@ -53,8 +53,8 @@ class KlienController extends Controller
 
                 // 8. Nomor Telepon
                 if (!empty($cleanPhone) && strlen($cleanPhone) >= 4) {
-                    $q->orWhere('telepon', 'like', "%{$searchNormalized}%")
-                      ->orWhereRaw("REPLACE(REPLACE(REPLACE(COALESCE(telepon, ''), '-', ''), ' ', ''), '.', '') LIKE ?", ["%{$cleanPhone}%"]);
+                    $q->orWhere('nomor_telepon', 'like', "%{$searchNormalized}%")
+                      ->orWhereRaw("REPLACE(REPLACE(REPLACE(COALESCE(nomor_telepon, ''), '-', ''), ' ', ''), '.', '') LIKE ?", ["%{$cleanPhone}%"]);
                 }
 
                 // 9. Pencarian Tanggal pada klien (created_at dan tgl_lahir)
@@ -108,7 +108,7 @@ class KlienController extends Controller
             'jenis_kelamin' => 'required|in:Laki-laki,Perempuan',
             'alamat' => 'required|string|max:255',
             'keterangan' => 'nullable|string|max:255',
-            'telepon' => 'nullable|string|max:30',
+            'nomor_telepon' => 'nullable|string|max:30',
         ], [
             'no_register.required' => 'Nomor registrasi klien wajib diisi.',
             'no_register.unique' => 'Nomor registrasi klien sudah terdaftar.',
@@ -120,12 +120,13 @@ class KlienController extends Controller
             'jenis_kelamin.required' => 'Jenis kelamin wajib dipilih.',
             'jenis_kelamin.in' => 'Pilihan jenis kelamin tidak valid.',
             'alamat.required' => 'Alamat lengkap wajib diisi.',
+            'nomor_telepon.required' => 'Nomor telepon wajib diisi.',
         ]);
 
-        if (!empty($validated['telepon'])) {
-            $cleanDigits = preg_replace('/[^0-9]/', '', $validated['telepon']);
+        if (!empty($validated['nomor_telepon'])) {
+            $cleanDigits = preg_replace('/[^0-9]/', '', $validated['nomor_telepon']);
             if (!empty($cleanDigits)) {
-                $validated['telepon'] = implode('-', str_split($cleanDigits, 4));
+                $validated['nomor_telepon'] = implode('-', str_split($cleanDigits, 4));
             }
         }
 
@@ -170,7 +171,7 @@ class KlienController extends Controller
             'jenis_kelamin' => 'required|in:Laki-laki,Perempuan',
             'alamat' => 'required|string|max:255',
             'keterangan' => 'nullable|string|max:255',
-            'telepon' => 'nullable|string|max:30',
+            'nomor_telepon' => 'nullable|string|max:30',
         ], [
             'no_register.required' => 'Nomor registrasi klien wajib diisi.',
             'no_register.unique' => 'Nomor registrasi klien sudah terdaftar.',
@@ -182,12 +183,13 @@ class KlienController extends Controller
             'jenis_kelamin.required' => 'Jenis kelamin wajib dipilih.',
             'jenis_kelamin.in' => 'Pilihan jenis kelamin tidak valid.',
             'alamat.required' => 'Alamat lengkap wajib diisi.',
+            'nomor_telepon.required' => 'Nomor telepon wajib diisi.',
         ]);
 
-        if (!empty($validated['telepon'])) {
-            $cleanDigits = preg_replace('/[^0-9]/', '', $validated['telepon']);
+        if (!empty($validated['nomor_telepon'])) {
+            $cleanDigits = preg_replace('/[^0-9]/', '', $validated['nomor_telepon']);
             if (!empty($cleanDigits)) {
-                $validated['telepon'] = implode('-', str_split($cleanDigits, 4));
+                $validated['nomor_telepon'] = implode('-', str_split($cleanDigits, 4));
             }
         }
 
@@ -198,7 +200,10 @@ class KlienController extends Controller
 
     public function destroy($id)
     {
-        $klien = Klien::findOrFail($id);
+        $klien = Klien::find($id);
+        if (!$klien) {
+            return redirect()->route('pk.klien.index')->with('success', 'Data Klien berhasil dihapus dari sistem.');
+        }
         $klien->delete();
 
         return redirect()->route('pk.klien.index')->with('success', 'Data Klien berhasil dihapus dari sistem.');

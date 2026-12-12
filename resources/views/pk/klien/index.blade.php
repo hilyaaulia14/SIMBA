@@ -314,7 +314,7 @@
                 <p class="text-dark small mb-4" style="line-height: 1.5;">
                     Klien akan dihapus permanen dari sistem.<br>Tindakan ini tidak dapat dibatalkan.
                 </p>
-                <form id="formDeleteKlien" method="POST" class="d-flex justify-content-center gap-3">
+                <form id="formDeleteKlien" method="POST" data-base-url="{{ url('/pk/klien') }}" class="d-flex justify-content-center gap-3">
                     @csrf
                     @method('DELETE')
                     <button type="button" class="btn btn-figma-cancel px-4" data-bs-dismiss="modal">Batal</button>

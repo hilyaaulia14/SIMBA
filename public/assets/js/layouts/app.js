@@ -47,4 +47,37 @@ document.addEventListener('DOMContentLoaded', function () {
             });
         });
     }
+
+    // Prevent double-submission or invalid action on delete confirmation forms
+    document.querySelectorAll('form[id^="formDelete"]').forEach((form) => {
+        form.addEventListener('submit', function (e) {
+            const action = form.getAttribute('action') || '';
+            if (!action || action.endsWith('/undefined') || form.dataset.submitting === 'true') {
+                e.preventDefault();
+                return;
+            }
+            form.dataset.submitting = 'true';
+            const submitBtn = form.querySelector('button[type="submit"]');
+            if (submitBtn) {
+                submitBtn.disabled = true;
+            }
+        });
+    });
 });
+
+function openDeleteConfirmationModal(formId, modalId, fallbackBaseUrl, id) {
+    const form = document.getElementById(formId);
+    if (!form || !id) return;
+
+    const baseUrl = form.dataset.baseUrl || fallbackBaseUrl;
+    form.action = `${baseUrl}/${id}`;
+    form.dataset.submitting = 'false';
+
+    const submitBtn = form.querySelector('button[type="submit"]');
+    if (submitBtn) {
+        submitBtn.disabled = false;
+    }
+
+    const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById(modalId));
+    modal.show();
+}

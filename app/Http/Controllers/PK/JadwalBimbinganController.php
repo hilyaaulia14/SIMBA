@@ -26,13 +26,13 @@ class JadwalBimbinganController extends Controller
                     $kq->where('nama_klien', 'like', "%{$search}%")
                       ->orWhere('no_register', 'like', "%{$search}%")
                       ->orWhere('asal_upt', 'like', "%{$search}%")
-                      ->orWhere('telepon', 'like', "%{$search}%")
+                      ->orWhere('nomor_telepon', 'like', "%{$search}%")
                       ->orWhere('tindak_pidana', 'like', "%{$search}%")
                       ->orWhere('jenis_bimbingan', 'like', "%{$search}%")
                       ->orWhere('jenis_kelamin', 'like', "%{$search}%");
 
                     if (!empty($cleanPhone) && strlen($cleanPhone) >= 4) {
-                        $kq->orWhereRaw("REPLACE(REPLACE(REPLACE(COALESCE(telepon, ''), '-', ''), ' ', ''), '.', '') LIKE ?", ["%{$cleanPhone}%"]);
+                        $kq->orWhereRaw("REPLACE(REPLACE(REPLACE(COALESCE(nomor_telepon, ''), '-', ''), ' ', ''), '.', '') LIKE ?", ["%{$cleanPhone}%"]);
                     }
 
                     if (strcasecmp($search, 'PB') === 0 || stripos('Pembebasan Bersyarat', $search) !== false) {
@@ -153,7 +153,10 @@ class JadwalBimbinganController extends Controller
 
     public function destroy($id)
     {
-        $jadwal = JadwalBimbingan::findOrFail($id);
+        $jadwal = JadwalBimbingan::find($id);
+        if (!$jadwal) {
+            return redirect()->route('pk.jadwal.index')->with('success', 'Jadwal bimbingan berhasil dihapus.');
+        }
 
         // Hapus juga catatan kehadiran dan berkas foto terkait jika ada
         $kehadiran = \App\Models\KehadiranKlien::where('id_jadwal_bimbingan', $id)->first();

@@ -464,7 +464,7 @@
                 <p class="text-dark small mb-4" style="line-height: 1.5;">
                     Catatan kehadiran klien <strong id="deleteKehadiranKlien"></strong> beserta jadwal bimbingan terkait akan dihapus permanen dari sistem.<br>Tindakan ini tidak dapat dibatalkan.
                 </p>
-                <form id="formDeleteKehadiran" method="POST" class="d-flex justify-content-center gap-3">
+                <form id="formDeleteKehadiran" method="POST" data-base-url="{{ url('/pk/kehadiran') }}" class="d-flex justify-content-center gap-3">
                     @csrf
                     @method('DELETE')
                     <button type="button" class="btn btn-figma-cancel px-4" data-bs-dismiss="modal">Batal</button>

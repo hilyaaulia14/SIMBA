@@ -45,8 +45,8 @@ return new class extends Migration
         });
 
         Schema::table('klien', function (Blueprint $table) {
-            if (!Schema::hasColumn('klien', 'telepon')) {
-                $table->string('telepon', 30)->nullable()->after('nama_klien');
+            if (!Schema::hasColumn('klien', 'nomor_telepon')) {
+                $table->string('nomor_telepon', 30)->nullable()->after('nama_klien');
             }
             if (!Schema::hasColumn('klien', 'alamat')) {
                 $table->text('alamat')->nullable()->after('tindak_pidana');
@@ -72,7 +72,7 @@ return new class extends Migration
         });
 
         Schema::table('klien', function (Blueprint $table) {
-            $table->dropColumn(['telepon', 'alamat', 'keterangan']);
+            $table->dropColumn(['nomor_telepon', 'alamat', 'keterangan']);
         });
     }
 };

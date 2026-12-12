@@ -138,7 +138,10 @@ class AturJadwalController extends Controller
 
     public function destroy($id)
     {
-        $aturJadwal = AturJadwal::findOrFail($id);
+        $aturJadwal = AturJadwal::find($id);
+        if (!$aturJadwal) {
+            return redirect()->route('pk.atur-jadwal.index')->with('success', 'Pengaturan jadwal bimbingan klien berhasil dihapus.');
+        }
         $aturJadwal->delete();
 
         return redirect()->route('pk.atur-jadwal.index')->with('success', 'Pengaturan jadwal bimbingan klien berhasil dihapus.');

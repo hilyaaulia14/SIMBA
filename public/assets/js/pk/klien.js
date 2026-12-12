@@ -104,9 +104,7 @@ function showEditKlien(id) {
 }
 
 function confirmDeleteKlien(id, namaKlien) {
-    document.getElementById('formDeleteKlien').action = `/pk/klien/${id}`;
-    const modal = new bootstrap.Modal(document.getElementById('modalDeleteKlien'));
-    modal.show();
+    openDeleteConfirmationModal('formDeleteKlien', 'modalDeleteKlien', '/pk/klien', id);
 }
 
 // Auto format nomor telepon setiap 4 digit dengan strip (-) (contoh: 0812-3456-7890)

@@ -145,11 +145,8 @@ function showEditKehadiran(id) {
 }
 
 function confirmDeleteKehadiran(id, namaKlien, tgl) {
-    document.getElementById('formDeleteKehadiran').action = `/pk/kehadiran/${id}`;
     document.getElementById('deleteKehadiranKlien').innerText = namaKlien;
-
-    const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById('modalDeleteKehadiran'));
-    modal.show();
+    openDeleteConfirmationModal('formDeleteKehadiran', 'modalDeleteKehadiran', '/pk/kehadiran', id);
 }
 
 // Stop camera streams when modals close

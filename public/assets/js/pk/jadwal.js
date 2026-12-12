@@ -160,9 +160,7 @@ function openCatatanKehadiran(id, idKlien, namaKlien, tgl, jam, tglYmd) {
 }
 
 function confirmDeleteJadwal(id) {
-    document.getElementById('formDeleteJadwal').action = `/pk/jadwal/${id}`;
-    const modal = new bootstrap.Modal(document.getElementById('modalDeleteJadwal'));
-    modal.show();
+    openDeleteConfirmationModal('formDeleteJadwal', 'modalDeleteJadwal', '/pk/jadwal', id);
 }
 
 // Stop camera streams when modal closes

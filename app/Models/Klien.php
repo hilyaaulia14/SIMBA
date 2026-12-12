@@ -16,7 +16,7 @@ class Klien extends Model
         'no_register',
         'nama_klien',
         'asal_upt',
-        'telepon',
+        'nomor_telepon',
         'jenis_kelamin',
         'tgl_lahir',
         'jam_mulai',

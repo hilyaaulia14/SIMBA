@@ -374,4 +374,48 @@ class KehadiranUploadTest extends TestCase
         $this->assertFalse(Storage::disk('public')->exists($oldFotoPath));
         $this->assertTrue(Storage::disk('public')->exists($updated->foto_kehadiran));
     }
+
+    public function test_hapus_ganda_atau_id_sudah_terhapus_di_modul_pk_tidak_menghasilkan_404()
+    {
+        $klien = Klien::first();
+        $jadwal = JadwalBimbingan::create([
+            'id_pegawai' => $this->pk->id_pegawai,
+            'id_klien' => $klien->id_klien,
+            'id_status_bimbingan' => 2,
+            'tgl_bimbingan' => '2026-12-27',
+            'jam_mulai' => '09:00:00',
+            'keterangan' => 'Uji hapus ganda',
+        ]);
+
+        $kehadiran = \App\Models\KehadiranKlien::create([
+            'id_jadwal_bimbingan' => $jadwal->id_jadwal_bimbingan,
+            'id_klien' => $klien->id_klien,
+            'tgl_hadir' => '2026-12-27',
+            'jam_hadir' => '09:00:00',
+            'status_kehadiran' => 'Hadir',
+            'catatan' => 'Uji hapus ganda',
+        ]);
+
+        // Hapus pertama berhasil
+        $this->actingAs($this->pk)
+            ->delete('/pk/kehadiran/' . $kehadiran->id_kehadiran)
+            ->assertRedirect(route('pk.kehadiran.index'));
+
+        // Hapus kedua (double submit / id sudah tidak ada) tetap redirect, bukan 404
+        $this->actingAs($this->pk)
+            ->delete('/pk/kehadiran/' . $kehadiran->id_kehadiran)
+            ->assertRedirect(route('pk.kehadiran.index'));
+
+        $this->actingAs($this->pk)
+            ->delete('/pk/jadwal/' . $jadwal->id_jadwal_bimbingan)
+            ->assertRedirect(route('pk.jadwal.index'));
+
+        $this->actingAs($this->pk)
+            ->delete('/pk/klien/999999')
+            ->assertRedirect(route('pk.klien.index'));
+
+        $this->actingAs($this->pk)
+            ->delete('/pk/atur-jadwal/999999')
+            ->assertRedirect(route('pk.atur-jadwal.index'));
+    }
 }

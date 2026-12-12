@@ -272,7 +272,11 @@ class KehadiranKlienController extends Controller
 
     public function destroy($id)
     {
-        $kehadiran = KehadiranKlien::findOrFail($id);
+        $kehadiran = KehadiranKlien::find($id);
+        if (!$kehadiran) {
+            return redirect()->route('pk.kehadiran.index')->with('success', 'Catatan kehadiran dan jadwal bimbingan terkait berhasil dihapus.');
+        }
+
         $idJadwal = $kehadiran->id_jadwal_bimbingan;
         $idKlien = $kehadiran->id_klien;
         $tglHadir = $kehadiran->tgl_hadir;
