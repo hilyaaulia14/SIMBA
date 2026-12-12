@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="tab_sk_detail" name="6. Detail &amp; Unduh Surat Keluar">
-        <mxGraphModel dx="467" dy="381" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="920" pageHeight="990" math="0" shadow="0">
+        <mxGraphModel dx="642" dy="304" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="920" pageHeight="990" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -46,12 +46,6 @@
                 <mxCell id="a8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;" value="Berkas Surat Keluar Berhasil Diunduh" vertex="1">
                     <mxGeometry height="42" width="260" x="520" y="594" as="geometry"/>
                 </mxCell>
-                <mxCell id="e1" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;strokeWidth=2;" value="" vertex="1">
-                    <mxGeometry height="30" width="30" x="635" y="668" as="geometry"/>
-                </mxCell>
-                <mxCell id="e1_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#000000;" value="Selesai (Diunduh)" vertex="1">
-                    <mxGeometry height="20" width="110" x="595" y="700" as="geometry"/>
-                </mxCell>
                 <mxCell id="a9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;" value="Klik Tombol &quot;Tutup&quot;" vertex="1">
                     <mxGeometry height="42" width="170" x="160" y="745" as="geometry"/>
                 </mxCell>
@@ -96,8 +90,15 @@
                 <mxCell id="e9" edge="1" parent="1" source="a7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontSize=11;fontColor=#000000;endArrow=classic;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a8" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="e10" edge="1" parent="1" source="a8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontSize=11;fontColor=#000000;endArrow=classic;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="e1" value="">
-                    <mxGeometry relative="1" as="geometry"/>
+                <mxCell id="e10" edge="1" parent="1" source="a8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontSize=11;fontColor=#000000;endArrow=classic;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="e2" value="">
+                    <mxGeometry relative="1" x="-0.9392" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="650" y="700"/>
+                            <mxPoint x="820" y="700"/>
+                            <mxPoint x="820" y="837"/>
+                        </Array>
+                        <mxPoint x="650" y="668" as="targetPoint"/>
+                    </mxGeometry>
                 </mxCell>
                 <mxCell id="e11" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontSize=11;fontColor=#000000;endArrow=classic;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a9" value="[Tidak]">
                     <mxGeometry relative="1" as="geometry">

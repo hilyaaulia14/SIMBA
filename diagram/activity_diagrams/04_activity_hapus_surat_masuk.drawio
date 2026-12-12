@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="tab_sm_hapus" name="4. Hapus Surat Masuk">
-        <mxGraphModel dx="379" dy="310" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="920" pageHeight="1050" math="0" shadow="0">
+        <mxGraphModel dx="692" dy="327" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="920" pageHeight="1050" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -37,17 +37,8 @@
                 <mxCell id="a5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;" value="Klik Tombol &quot;Batal&quot;" vertex="1">
                     <mxGeometry height="46" width="170" x="160" y="428" as="geometry"/>
                 </mxCell>
-                <mxCell id="wzMEg8EjX07NNtOs9MYF-3" edge="1" parent="1" source="a6" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="e1">
-                    <mxGeometry relative="1" as="geometry"/>
-                </mxCell>
                 <mxCell id="a6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;" value="Tutup Modal Konfirmasi &amp;&#xa;Pertahankan Data Surat di Tabel" vertex="1">
                     <mxGeometry height="46" width="280" x="510" y="428" as="geometry"/>
-                </mxCell>
-                <mxCell id="e1" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;strokeWidth=2;" value="" vertex="1">
-                    <mxGeometry height="30" width="30" x="635" y="510" as="geometry"/>
-                </mxCell>
-                <mxCell id="e1_lbl" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#000000;" value="Selesai (Dibatalkan)" vertex="1">
-                    <mxGeometry height="20" width="110" x="595" y="542" as="geometry"/>
                 </mxCell>
                 <mxCell id="a7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;strokeWidth=1.5;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;" value="Klik Tombol &quot;Hapus&quot;" vertex="1">
                     <mxGeometry height="46" width="170" x="160" y="590" as="geometry"/>
@@ -103,8 +94,15 @@
                 <mxCell id="e7" edge="1" parent="1" source="a5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontSize=11;fontColor=#000000;endArrow=classic;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a6" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="e8" edge="1" parent="1" source="a6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontSize=11;fontColor=#000000;endArrow=classic;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="e1" value="">
-                    <mxGeometry relative="1" as="geometry"/>
+                <mxCell id="e8" edge="1" parent="1" source="a6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontSize=11;fontColor=#000000;endArrow=classic;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="e2" value="">
+                    <mxGeometry relative="1" x="-0.9478" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="650" y="540"/>
+                            <mxPoint x="810" y="540"/>
+                            <mxPoint x="810" y="859"/>
+                        </Array>
+                        <mxPoint x="650" y="510" as="targetPoint"/>
+                    </mxGeometry>
                 </mxCell>
                 <mxCell id="e9" edge="1" parent="1" source="d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;fontSize=11;fontColor=#000000;endArrow=classic;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a7" value="[Hapus]">
                     <mxGeometry relative="1" as="geometry">
