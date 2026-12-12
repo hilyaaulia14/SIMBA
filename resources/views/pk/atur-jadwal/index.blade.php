@@ -61,7 +61,7 @@
                                          data-id="{{ $k->id_klien }}" 
                                          data-nama="{{ $k->nama_klien }}" 
                                          data-noreg="{{ $k->no_register }}"
-                                         data-jam="{{ $k->jam_mulai ? substr($k->jam_mulai, 0, 5) : '09:00' }}"
+                                         data-telepon="{{ $k->nomor_telepon ?? '' }}"
                                          style="cursor: pointer; transition: background 0.15s ease;">
                                         <div class="fw-semibold text-dark item-nama" style="font-size: 0.88rem;">{{ $k->nama_klien }}</div>
                                         <div class="text-muted small item-noreg" style="font-size: 0.76rem;">{{ $k->no_register }}</div>
@@ -81,14 +81,9 @@
                     <input type="date" name="tgl_bimbingan" class="form-control form-control-figma" value="{{ old('tgl_bimbingan') }}" required>
                 </div>
 
-                <div class="col-12 col-md-6">
+                <div class="col-12">
                     <label class="form-label-figma">Waktu <span class="text-danger">*</span></label>
                     <input type="time" name="jam_mulai" id="buat_jam_mulai" class="form-control form-control-figma" value="{{ old('jam_mulai', '09:00') }}" required>
-                </div>
-
-                <div class="col-12 col-md-6">
-                    <label class="form-label-figma">Keterangan</label>
-                    <input type="text" name="keterangan" class="form-control form-control-figma" placeholder="Catatan bimbingan opsional" value="{{ old('keterangan') }}">
                 </div>
             </div>
 

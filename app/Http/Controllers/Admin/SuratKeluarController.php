@@ -20,8 +20,6 @@ class SuratKeluarController extends Controller
                 $q->where('no_surat', 'like', "%{$search}%")
                   ->orWhere('tujuan_surat', 'like', "%{$search}%")
                   ->orWhere('perihal', 'like', "%{$search}%")
-                  ->orWhere('lampiran', 'like', "%{$search}%")
-                  ->orWhere('keterangan', 'like', "%{$search}%")
                   ->orWhereHas('surat', function($sq) use ($search) {
                       $sq->where('nama_surat', 'like', "%{$search}%");
                   });
@@ -55,8 +53,6 @@ class SuratKeluarController extends Controller
             'tujuan_surat' => 'required|string|max:100',
             'tgl_keluar' => 'required|date',
             'perihal' => 'required|string|max:255',
-            'lampiran' => 'nullable|string|max:100',
-            'keterangan' => 'nullable|string|max:255',
             'upload_dokumen' => 'nullable|file|mimes:pdf,doc,docx,jpg,jpeg,png,webp,svg|max:10240',
         ], [
             'no_surat.required' => 'Nomor agenda / surat wajib diisi.',
@@ -116,8 +112,6 @@ class SuratKeluarController extends Controller
             'tujuan_surat' => 'required|string|max:100',
             'tgl_keluar' => 'required|date',
             'perihal' => 'required|string|max:255',
-            'lampiran' => 'nullable|string|max:100',
-            'keterangan' => 'nullable|string|max:255',
             'upload_dokumen' => 'nullable|file|mimes:pdf,doc,docx,jpg,jpeg,png,webp,svg|max:10240',
         ], [
             'no_surat.required' => 'Nomor agenda / surat wajib diisi.',

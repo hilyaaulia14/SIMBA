@@ -10,7 +10,7 @@ class KlienController extends Controller
 {
     public function index(Request $request)
     {
-        $query = Klien::with(['aturJadwal', 'jadwalBimbingan.pegawai'])->latest();
+        $query = Klien::with(['jadwalBimbingan.pegawai'])->latest();
 
         if ($request->filled('search')) {
             $searchNormalized = trim($request->search);
@@ -57,18 +57,15 @@ class KlienController extends Controller
                       ->orWhereRaw("REPLACE(REPLACE(REPLACE(COALESCE(nomor_telepon, ''), '-', ''), ' ', ''), '.', '') LIKE ?", ["%{$cleanPhone}%"]);
                 }
 
-                // 9. Pencarian Tanggal pada klien (created_at dan tgl_lahir)
+                // 9. Pencarian Tanggal pada klien (created_at)
                 if (preg_match('/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/', $searchNormalized, $m)) {
                     $dateFormatted = sprintf('%04d-%02d-%02d', $m[3], $m[2], $m[1]);
-                    $q->orWhereDate('created_at', $dateFormatted)
-                      ->orWhereDate('tgl_lahir', $dateFormatted);
+                    $q->orWhereDate('created_at', $dateFormatted);
                 } elseif (preg_match('/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})$/', $searchNormalized, $m)) {
                     $dateFormatted = sprintf('%04d-%02d-%02d', $m[1], $m[2], $m[3]);
-                    $q->orWhereDate('created_at', $dateFormatted)
-                      ->orWhereDate('tgl_lahir', $dateFormatted);
+                    $q->orWhereDate('created_at', $dateFormatted);
                 } elseif (preg_match('/^(19|20)\d{2}$/', $searchNormalized)) {
-                    $q->orWhereRaw("YEAR(created_at) = ?", [$searchNormalized])
-                      ->orWhereRaw("YEAR(tgl_lahir) = ?", [$searchNormalized]);
+                    $q->orWhereRaw("YEAR(created_at) = ?", [$searchNormalized]);
                 } else {
                     $months = [
                         'januari' => '01', 'jan' => '01', 'februari' => '02', 'feb' => '02',
@@ -81,10 +78,10 @@ class KlienController extends Controller
                     foreach ($months as $name => $num) {
                         if (preg_match('/^(\d{1,2})\s+' . $name . '\s+(\d{4})$/i', $lower, $m)) {
                             $f = sprintf('%04d-%02d-%02d', $m[2], $num, $m[1]);
-                            $q->orWhereDate('created_at', $f)->orWhereDate('tgl_lahir', $f);
+                            $q->orWhereDate('created_at', $f);
                             break;
                         } elseif ($lower === $name) {
-                            $q->orWhereRaw("MONTH(created_at) = ?", [$num])->orWhereRaw("MONTH(tgl_lahir) = ?", [$num]);
+                            $q->orWhereRaw("MONTH(created_at) = ?", [$num]);
                             break;
                         }
                     }
@@ -138,7 +135,6 @@ class KlienController extends Controller
     public function show($id)
     {
         $klien = Klien::with([
-            'aturJadwal',
             'jadwalBimbingan.statusBimbingan',
             'jadwalBimbingan.pegawai',
             'kehadiranKlien'
@@ -148,8 +144,6 @@ class KlienController extends Controller
             return response()->json([
                 'success' => true,
                 'klien' => $klien,
-                'formatted_tgl_lahir' => $klien->tgl_lahir ? $klien->tgl_lahir->translatedFormat('d F Y') : '-',
-                'atur_jadwal' => $klien->aturJadwal,
                 'riwayat_bimbingan' => $klien->jadwalBimbingan,
                 'riwayat_kehadiran' => $klien->kehadiranKlien,
             ]);
