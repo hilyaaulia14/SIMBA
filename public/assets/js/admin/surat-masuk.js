@@ -23,7 +23,7 @@ function showDetailSurat(id) {
                 </div>
                 <div class="col-md-6">
                     <div class="form-label-figma">Tanggal Surat Diterima *</div>
-                    <div class="fw-medium text-dark">${data.tgl_diterima ? data.tgl_diterima.substring(0, 10) : (data.tgl_masuk ? data.tgl_masuk.substring(0, 10) : '-')}</div>
+                    <div class="fw-medium text-dark">${data.tgl_surat_diterima ? data.tgl_surat_diterima.substring(0, 10) : (data.tgl_masuk ? data.tgl_masuk.substring(0, 10) : '-')}</div>
                 </div>
                 <div class="col-md-6">
                     <div class="form-label-figma">Nomor Surat *</div>
@@ -72,7 +72,7 @@ function showEditSurat(id) {
         document.getElementById('formEditSuratMasuk').action = `/admin/surat-masuk/${data.id_surat_masuk}`;
         document.getElementById('edit_asal_surat').value = data.asal_surat;
         document.getElementById('edit_tgl_masuk').value = data.tgl_masuk ? data.tgl_masuk.substring(0, 10) : '';
-        document.getElementById('edit_tgl_diterima').value = data.tgl_diterima ? data.tgl_diterima.substring(0, 10) : (data.tgl_masuk ? data.tgl_masuk.substring(0, 10) : '');
+        document.getElementById('edit_tgl_diterima').value = data.tgl_surat_diterima ? data.tgl_surat_diterima.substring(0, 10) : (data.tgl_masuk ? data.tgl_masuk.substring(0, 10) : '');
         document.getElementById('edit_no_surat').value = data.no_surat;
         document.getElementById('edit_tujuan').value = (data.tujuan || '').replace(/Bimbingan Konseling/g, 'Bimbingan Klien');
         document.getElementById('edit_perihal').value = data.perihal;

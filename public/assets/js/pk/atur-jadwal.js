@@ -7,7 +7,6 @@ document.addEventListener('DOMContentLoaded', function () {
     const btnClear = document.getElementById('btnClearKlien');
     const noItems = document.getElementById('klienNoItemsFound');
     const optionItems = document.querySelectorAll('.klien-option-item');
-    const jamMulaiInput = document.getElementById('buat_jam_mulai');
 
     if (!inputSearch || !hiddenId || !dropdownMenu) return;
 
@@ -67,14 +66,9 @@ document.addEventListener('DOMContentLoaded', function () {
         const nama = item.dataset.nama;
         const noreg = item.dataset.noreg;
         const id = item.dataset.id;
-        const jam = item.dataset.jam;
 
         inputSearch.value = `${nama} (${noreg})`;
         hiddenId.value = id;
-
-        if (jam && jamMulaiInput) {
-            jamMulaiInput.value = jam;
-        }
 
         btnClear.style.display = 'inline-block';
         closeDropdown();

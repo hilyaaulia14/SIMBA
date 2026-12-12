@@ -38,14 +38,14 @@ class KehadiranUploadTest extends TestCase
             'jam_hadir' => '10:30',
             'status_kehadiran' => 'Hadir',
             'foto_kehadiran' => $file,
-            'catatan' => 'Upload PNG berhasil',
+            'evaluasi' => 'Upload PNG berhasil',
         ]);
 
         $response->assertSessionHasNoErrors();
         $response->assertRedirect(route('pk.kehadiran.index'));
         $this->assertDatabaseHas('kehadiran_klien', [
             'id_klien' => $klien->id_klien,
-            'catatan' => 'Upload PNG berhasil',
+            'evaluasi' => 'Upload PNG berhasil',
         ]);
     }
 
@@ -60,12 +60,12 @@ class KehadiranUploadTest extends TestCase
             'jam_hadir' => '11:00',
             'status_kehadiran' => 'Hadir',
             'foto_kehadiran' => $pdfFile,
-            'catatan' => 'Upload PDF ditolak',
+            'evaluasi' => 'Upload PDF ditolak',
         ]);
 
         $pdfResponse->assertSessionHasErrors('foto_kehadiran');
         $this->assertDatabaseMissing('kehadiran_klien', [
-            'catatan' => 'Upload PDF ditolak',
+            'evaluasi' => 'Upload PDF ditolak',
         ]);
 
         $docFile = UploadedFile::fake()->create('dokumen_hadir.docx', 100, 'application/vnd.openxmlformats-officedocument.wordprocessingml.document');
@@ -76,12 +76,12 @@ class KehadiranUploadTest extends TestCase
             'jam_hadir' => '11:00',
             'status_kehadiran' => 'Hadir',
             'foto_kehadiran' => $docFile,
-            'catatan' => 'Upload DOC ditolak',
+            'evaluasi' => 'Upload DOC ditolak',
         ]);
 
         $docResponse->assertSessionHasErrors('foto_kehadiran');
         $this->assertDatabaseMissing('kehadiran_klien', [
-            'catatan' => 'Upload DOC ditolak',
+            'evaluasi' => 'Upload DOC ditolak',
         ]);
     }
 
@@ -96,7 +96,7 @@ class KehadiranUploadTest extends TestCase
             'jam_hadir' => '11:00',
             'status_kehadiran' => 'Hadir',
             'foto_kehadiran' => $file,
-            'catatan' => 'Tes format salah',
+            'evaluasi' => 'Tes format salah',
         ]);
 
         $response->assertSessionHasErrors('foto_kehadiran');
@@ -114,7 +114,7 @@ class KehadiranUploadTest extends TestCase
             'id_status_bimbingan' => 4,
             'tgl_bimbingan' => Carbon::today()->toDateString(),
             'jam_mulai' => '09:00',
-            'keterangan' => 'Jadwal uji hapus sinkron',
+            'nomor_telepon' => $klien->nomor_telepon,
         ]);
 
         $kehadiran = \App\Models\KehadiranKlien::create([
@@ -123,7 +123,7 @@ class KehadiranUploadTest extends TestCase
             'tgl_hadir' => Carbon::today()->toDateString(),
             'jam_hadir' => '09:05',
             'status_kehadiran' => 'Hadir',
-            'catatan' => 'Catatan hadir uji hapus',
+            'evaluasi' => 'Catatan hadir uji hapus',
         ]);
 
         $response = $this->actingAs($this->pk)->delete('/pk/kehadiran/' . $kehadiran->id_kehadiran);
@@ -142,7 +142,7 @@ class KehadiranUploadTest extends TestCase
             'id_status_bimbingan' => 4,
             'tgl_bimbingan' => Carbon::today()->toDateString(),
             'jam_mulai' => '14:15:00',
-            'keterangan' => 'Jadwal jam 14:15',
+            'nomor_telepon' => $klien->nomor_telepon,
         ]);
 
         $response = $this->actingAs($this->pk)->post('/pk/kehadiran', [
@@ -151,7 +151,7 @@ class KehadiranUploadTest extends TestCase
             'tgl_hadir' => Carbon::today()->toDateString(),
             'jam_hadir' => '11:03',
             'status_kehadiran' => 'Hadir',
-            'catatan' => 'Tes sinkronisasi jam',
+            'evaluasi' => 'Tes sinkronisasi jam',
         ]);
 
         $response->assertRedirect(route('pk.kehadiran.index'));
@@ -169,7 +169,7 @@ class KehadiranUploadTest extends TestCase
             'id_status_bimbingan' => 2, // Hadir
             'tgl_bimbingan' => '2026-11-20',
             'jam_mulai' => '10:00:00',
-            'keterangan' => 'Jadwal status hadir',
+            'nomor_telepon' => $klien->nomor_telepon,
         ]);
 
         $kehadiran = \App\Models\KehadiranKlien::create([
@@ -178,7 +178,7 @@ class KehadiranUploadTest extends TestCase
             'tgl_hadir' => '2026-11-19',
             'jam_hadir' => '10:00:00',
             'status_kehadiran' => 'Hadir',
-            'catatan' => 'Presensi tanpa link id jadwal',
+            'evaluasi' => 'Presensi tanpa link id jadwal',
         ]);
 
         $response = $this->actingAs($this->pk)->delete('/pk/kehadiran/' . $kehadiran->id_kehadiran);
@@ -197,7 +197,7 @@ class KehadiranUploadTest extends TestCase
             'id_status_bimbingan' => 2,
             'tgl_bimbingan' => Carbon::today()->toDateString(),
             'jam_mulai' => '10:00:00',
-            'keterangan' => 'Jadwal uji hapus cascade',
+            'nomor_telepon' => $klien->nomor_telepon,
         ]);
 
         $kehadiran = \App\Models\KehadiranKlien::create([
@@ -206,7 +206,7 @@ class KehadiranUploadTest extends TestCase
             'tgl_hadir' => Carbon::today()->toDateString(),
             'jam_hadir' => '10:00:00',
             'status_kehadiran' => 'Hadir',
-            'catatan' => 'Presensi cascade',
+            'evaluasi' => 'Presensi cascade',
         ]);
 
         $response = $this->actingAs($this->pk)->delete('/pk/jadwal/' . $jadwal->id_jadwal_bimbingan);
@@ -228,13 +228,13 @@ class KehadiranUploadTest extends TestCase
             'jam_hadir' => '11:15',
             'status_kehadiran' => 'Hadir',
             'foto_kehadiran_base64' => $fakeBase64,
-            'catatan' => 'Presensi via kamera real-time',
+            'evaluasi' => 'Presensi via kamera real-time',
         ]);
 
         $response->assertSessionHasNoErrors();
         $response->assertRedirect(route('pk.kehadiran.index'));
         
-        $kehadiran = \App\Models\KehadiranKlien::where('catatan', 'Presensi via kamera real-time')->first();
+        $kehadiran = \App\Models\KehadiranKlien::where('evaluasi', 'Presensi via kamera real-time')->first();
         $this->assertNotNull($kehadiran);
         $this->assertNotNull($kehadiran->foto_kehadiran);
         $this->assertTrue(Storage::disk('public')->exists($kehadiran->foto_kehadiran));
@@ -262,7 +262,7 @@ class KehadiranUploadTest extends TestCase
             'id_status_bimbingan' => 2,
             'tgl_bimbingan' => '2026-11-20',
             'jam_mulai' => '16:26:00',
-            'keterangan' => 'Jadwal detail uji',
+            'nomor_telepon' => $klien->nomor_telepon,
         ]);
 
         $kehadiran = \App\Models\KehadiranKlien::create([
@@ -271,7 +271,7 @@ class KehadiranUploadTest extends TestCase
             'tgl_hadir' => '2026-11-20',
             'jam_hadir' => '16:26:00',
             'status_kehadiran' => 'Hadir',
-            'catatan' => 'Klien hadir tepat waktu.',
+            'evaluasi' => 'Klien hadir tepat waktu.',
         ]);
 
         $response = $this->actingAs($this->pk)
@@ -300,7 +300,7 @@ class KehadiranUploadTest extends TestCase
             'jam_hadir' => '09:00',
             'status_kehadiran' => 'Hadir',
             'foto_kehadiran' => $foto1,
-            'catatan' => 'Kunjungan pertama',
+            'evaluasi' => 'Kunjungan pertama',
         ])->assertRedirect(route('pk.kehadiran.index'));
 
         $firstRecord = \App\Models\KehadiranKlien::where('id_klien', $klien->id_klien)
@@ -317,7 +317,7 @@ class KehadiranUploadTest extends TestCase
             'jam_hadir' => '09:00',
             'status_kehadiran' => 'Hadir',
             'foto_kehadiran' => $foto2,
-            'catatan' => '',
+            'evaluasi' => '',
         ])->assertRedirect(route('pk.kehadiran.index'));
 
         $records = \App\Models\KehadiranKlien::where('id_klien', $klien->id_klien)
@@ -329,7 +329,7 @@ class KehadiranUploadTest extends TestCase
         $this->assertNotEquals($firstFotoPath, $records->first()->foto_kehadiran);
         $this->assertFalse(Storage::disk('public')->exists($firstFotoPath));
         $this->assertTrue(Storage::disk('public')->exists($records->first()->foto_kehadiran));
-        $this->assertEquals('Kunjungan pertama', $records->first()->catatan);
+        $this->assertEquals('Kunjungan pertama', $records->first()->evaluasi);
     }
 
     public function test_edit_foto_kehadiran_menjaga_data_tetap_satu_dan_mengubah_foto()
@@ -345,7 +345,7 @@ class KehadiranUploadTest extends TestCase
             'jam_hadir' => '10:00',
             'status_kehadiran' => 'Hadir',
             'foto_kehadiran' => $fotoAwal,
-            'catatan' => 'Catatan awal',
+            'evaluasi' => 'Catatan awal',
         ])->assertRedirect(route('pk.kehadiran.index'));
 
         $record = \App\Models\KehadiranKlien::where('id_klien', $klien->id_klien)
@@ -360,7 +360,7 @@ class KehadiranUploadTest extends TestCase
             'jam_hadir' => '10:00',
             'status_kehadiran' => 'Hadir',
             'foto_kehadiran' => $fotoEdit,
-            'catatan' => 'Catatan awal',
+            'evaluasi' => 'Catatan awal',
         ])->assertRedirect(route('pk.kehadiran.index'));
 
         $recordsAfterEdit = \App\Models\KehadiranKlien::where('id_klien', $klien->id_klien)

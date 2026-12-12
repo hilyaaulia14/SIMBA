@@ -13,8 +13,14 @@ class Surat extends Model
     protected $primaryKey = 'id_surat';
 
     protected $fillable = [
+        'id_pegawai',
         'nama_surat',
     ];
+
+    public function pegawai()
+    {
+        return $this->belongsTo(Pegawai::class, 'id_pegawai', 'id_pegawai');
+    }
 
     public function suratMasuk()
     {

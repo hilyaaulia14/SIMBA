@@ -18,22 +18,11 @@ class Klien extends Model
         'asal_upt',
         'nomor_telepon',
         'jenis_kelamin',
-        'tgl_lahir',
-        'jam_mulai',
         'tindak_pidana',
         'jenis_bimbingan',
         'alamat',
         'keterangan',
     ];
-
-    protected $casts = [
-        'tgl_lahir' => 'date',
-    ];
-
-    public function aturJadwal()
-    {
-        return $this->hasOne(AturJadwal::class, 'id_klien', 'id_klien');
-    }
 
     public function jadwalBimbingan()
     {

@@ -19,7 +19,6 @@ class Pegawai extends Authenticatable
         'nip_usn',
         'password',
         'jabatan',
-        'email',
         'alamat',
         'foto',
     ];
@@ -41,6 +40,11 @@ class Pegawai extends Authenticatable
     public function jadwalBimbingan()
     {
         return $this->hasMany(JadwalBimbingan::class, 'id_pegawai', 'id_pegawai');
+    }
+
+    public function surat()
+    {
+        return $this->hasMany(Surat::class, 'id_pegawai', 'id_pegawai');
     }
 
     public function isAdmin(): bool
