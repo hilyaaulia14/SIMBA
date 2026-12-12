@@ -11,6 +11,7 @@ use App\Models\Surat;
 use App\Models\SuratMasuk;
 use App\Models\SuratKeluar;
 use App\Models\Klien;
+use App\Models\AturJadwal;
 use App\Models\StatusBimbingan;
 use App\Models\JadwalBimbingan;
 use App\Models\KehadiranKlien;
@@ -36,7 +37,14 @@ class DatabaseSeeder extends Seeder
         $statusTidakHadir = StatusBimbingan::create(['id_status_bimbingan' => 3, 'nama_status' => 'Tidak Hadir']);
         $statusTerjadwal = StatusBimbingan::create(['id_status_bimbingan' => 4, 'nama_status' => 'Terjadwal']);
 
-        // 3. Pegawai
+        // 3. Klasifikasi Surat
+        $suratSK = Surat::create(['id_surat' => 1, 'nama_surat' => 'Surat Keputusan (SK)']);
+        $suratLitmas = Surat::create(['id_surat' => 2, 'nama_surat' => 'Surat Pengantar Penelitian Kemasyarakatan (Litmas)']);
+        $suratPanggilan = Surat::create(['id_surat' => 3, 'nama_surat' => 'Surat Panggilan Klien']);
+        $suratPemberitahuan = Surat::create(['id_surat' => 4, 'nama_surat' => 'Surat Pemberitahuan Bimbingan']);
+        $suratIntegrasi = Surat::create(['id_surat' => 5, 'nama_surat' => 'Berkas Usulan Integrasi PB/CB/CMB']);
+
+        // 4. Pegawai
         $admin = Pegawai::create([
             'id_role' => $roleAdmin->id_role,
             'nama_pegawai' => 'Budi Santoso, S.Sos.',
@@ -63,13 +71,6 @@ class DatabaseSeeder extends Seeder
             'jabatan' => 'Pembimbing Kemasyarakatan Muda',
             'foto' => null,
         ]);
-
-        // 4. Klasifikasi Surat
-        $suratSK = Surat::create(['id_surat' => 1, 'id_pegawai' => $admin->id_pegawai, 'nama_surat' => 'Surat Keputusan (SK)']);
-        $suratLitmas = Surat::create(['id_surat' => 2, 'id_pegawai' => $admin->id_pegawai, 'nama_surat' => 'Surat Pengantar Penelitian Kemasyarakatan (Litmas)']);
-        $suratPanggilan = Surat::create(['id_surat' => 3, 'id_pegawai' => $admin->id_pegawai, 'nama_surat' => 'Surat Panggilan Klien']);
-        $suratPemberitahuan = Surat::create(['id_surat' => 4, 'id_pegawai' => $admin->id_pegawai, 'nama_surat' => 'Surat Pemberitahuan Bimbingan']);
-        $suratIntegrasi = Surat::create(['id_surat' => 5, 'id_pegawai' => $admin->id_pegawai, 'nama_surat' => 'Berkas Usulan Integrasi PB/CB/CMB']);
 
         // 5. Surat Masuk
         SuratMasuk::create([
@@ -224,14 +225,45 @@ class DatabaseSeeder extends Seeder
             'alamat' => 'Jl. Jendral Sudirman Rt 015 Rw 001 Kelurahan Marabahan Kota Kecamatan Marabahan Kabupaten Barito Kuala Provinsi Kalimantan Selatan',
         ]);
 
-        // 8. Jadwal Bimbingan
+        // 8. Atur Jadwal
+        AturJadwal::create([
+            'id_klien' => $klien1->id_klien,
+            'hari' => 'Senin',
+            'jam_mulai' => '09:00:00',
+        ]);
+
+        AturJadwal::create([
+            'id_klien' => $klien2->id_klien,
+            'hari' => 'Selasa',
+            'jam_mulai' => '10:00:00',
+        ]);
+
+        AturJadwal::create([
+            'id_klien' => $klien3->id_klien,
+            'hari' => 'Rabu',
+            'jam_mulai' => '10:30:00',
+        ]);
+
+        AturJadwal::create([
+            'id_klien' => $klien4->id_klien,
+            'hari' => 'Kamis',
+            'jam_mulai' => '13:30:00',
+        ]);
+
+        AturJadwal::create([
+            'id_klien' => $klien5->id_klien,
+            'hari' => 'Jumat',
+            'jam_mulai' => '14:00:00',
+        ]);
+
+        // 9. Jadwal Bimbingan
         $jadwal1 = JadwalBimbingan::create([
             'id_pegawai' => $pk1->id_pegawai,
             'id_klien' => $klien1->id_klien,
             'id_status_bimbingan' => $statusHadir->id_status_bimbingan,
             'tgl_bimbingan' => Carbon::now()->subDays(7)->toDateString(),
             'jam_mulai' => '09:00:00',
-            'nomor_telepon' => $klien1->nomor_telepon,
+            'keterangan' => 'Bimbingan Tahap Awal: Penjelasan hak, kewajiban, dan tata tertib wajib lapor klien pemasyarakatan.',
         ]);
 
         $jadwal2 = JadwalBimbingan::create([
@@ -240,7 +272,7 @@ class DatabaseSeeder extends Seeder
             'id_status_bimbingan' => $statusHadir->id_status_bimbingan,
             'tgl_bimbingan' => Carbon::now()->subDays(3)->toDateString(),
             'jam_mulai' => '10:00:00',
-            'nomor_telepon' => $klien2->nomor_telepon,
+            'keterangan' => 'Bimbingan Kemandirian: Evaluasi pelatihan keterampilan kerja dan aktivitas wirausaha rumahan.',
         ]);
 
         $jadwal3 = JadwalBimbingan::create([
@@ -249,7 +281,7 @@ class DatabaseSeeder extends Seeder
             'id_status_bimbingan' => $statusTerjadwal->id_status_bimbingan,
             'tgl_bimbingan' => Carbon::today()->toDateString(),
             'jam_mulai' => '10:30:00',
-            'nomor_telepon' => $klien3->nomor_telepon,
+            'keterangan' => 'Bimbingan Kepribadian: Konseling pencegahan relaps dan penguatan ketahanan mental bersama keluarga.',
         ]);
 
         $jadwal4 = JadwalBimbingan::create([
@@ -258,7 +290,7 @@ class DatabaseSeeder extends Seeder
             'id_status_bimbingan' => $statusTerjadwal->id_status_bimbingan,
             'tgl_bimbingan' => Carbon::today()->addDays(2)->toDateString(),
             'jam_mulai' => '13:30:00',
-            'nomor_telepon' => $klien4->nomor_telepon,
+            'keterangan' => 'Bimbingan Kesadaran Hukum dan Pengendalian Emosi.',
         ]);
 
         $jadwal5 = JadwalBimbingan::create([
@@ -267,18 +299,17 @@ class DatabaseSeeder extends Seeder
             'id_status_bimbingan' => $statusDijadwalkanUlang->id_status_bimbingan,
             'tgl_bimbingan' => Carbon::today()->addDays(4)->toDateString(),
             'jam_mulai' => '14:00:00',
-            'nomor_telepon' => $klien5->nomor_telepon,
+            'keterangan' => 'Sesi Evaluasi Bimbingan Berkala Bulanan.',
         ]);
 
-        // 9. Kehadiran Klien (Presensi)
+        // 10. Kehadiran Klien (Presensi)
         KehadiranKlien::create([
             'id_jadwal_bimbingan' => $jadwal1->id_jadwal_bimbingan,
             'id_klien' => $klien1->id_klien,
             'tgl_hadir' => Carbon::now()->subDays(7)->toDateString(),
             'jam_hadir' => '08:55:00',
             'foto_kehadiran' => null,
-            'status_kehadiran' => 'Hadir',
-            'evaluasi' => 'Klien hadir tepat waktu, bersikap kooperatif, dan menandatangani pakta integritas wajib lapor.',
+            'catatan' => 'Klien hadir tepat waktu, bersikap kooperatif, dan menandatangani pakta integritas wajib lapor.',
         ]);
 
         KehadiranKlien::create([
@@ -287,8 +318,7 @@ class DatabaseSeeder extends Seeder
             'tgl_hadir' => Carbon::now()->subDays(3)->toDateString(),
             'jam_hadir' => '10:05:00',
             'foto_kehadiran' => null,
-            'status_kehadiran' => 'Hadir',
-            'evaluasi' => 'Klien menunjukkan perkembangan positif dalam aktivitas menjahit mandiri di lingkungan tempat tinggal.',
+            'catatan' => 'Klien menunjukkan perkembangan positif dalam aktivitas menjahit mandiri di lingkungan tempat tinggal.',
         ]);
     }
 }
