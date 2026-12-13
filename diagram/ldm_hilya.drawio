@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="ldm-hilya" name="LDM Hilya">
-        <mxGraphModel dx="1142" dy="377" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2200" pageHeight="1150" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="693" dy="421" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2200" pageHeight="1150" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -62,13 +62,13 @@
                     <mxGeometry height="24" width="340" y="165" as="geometry"/>
                 </mxCell>
                 <mxCell id="ent_surat" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;swimlaneFillColor=#E5FFFF;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;" value="surat" vertex="1">
-                    <mxGeometry height="94" width="340" x="1680" y="436" as="geometry"/>
+                    <mxGeometry height="101" width="340" x="1680" y="433" as="geometry"/>
                 </mxCell>
-                <mxCell id="ent_surat_attrs" parent="ent_surat" style="text;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#000000;fontStyle=0" value="&lt;u&gt;id_surat&lt;/u&gt;&lt;br&gt;nama_surat" vertex="1">
-                    <mxGeometry height="44" width="340" y="26" as="geometry"/>
+                <mxCell id="ent_surat_attrs" parent="ent_surat" style="text;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#000000;fontStyle=0" value="&lt;u&gt;id_surat&lt;/u&gt;&lt;div&gt;&lt;u&gt;id_pegawai&lt;br&gt;&lt;/u&gt;nama_surat&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="51" width="340" y="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="ent_surat_pi" parent="ent_surat" style="text;strokeColor=#000000;strokeWidth=1;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#000000;fontStyle=0;" value="identifier_1 &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;lt;pi&amp;gt;" vertex="1">
-                    <mxGeometry height="24" width="340" y="70" as="geometry"/>
+                    <mxGeometry height="24" width="340" y="77" as="geometry"/>
                 </mxCell>
                 <mxCell id="ent_kehadiran_klien" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;swimlaneFillColor=#E5FFFF;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;" value="kehadiran_klien" vertex="1">
                     <mxGeometry height="170" width="340" x="335" y="738" as="geometry"/>
