@@ -77,7 +77,7 @@
                             <td style="text-align: center;">
                                 {{ $klien->jenis_kelamin ?? '-' }}
                             </td>
-                            <td class="text-nowrap" style="white-space: nowrap;">{{ $klien->nomor_telepon ?? '-' }}</td>
+                            <td class="text-nowrap" style="white-space: nowrap;">{{ $klien->telepon ?? '-' }}</td>
                             <td style="text-align: center;">
                                 <div class="d-inline-flex gap-1 align-items-center">
                                     <button class="btn-action-square" title="Detail Klien" onclick="showDetailKlien({{ $klien->id_klien }})">
@@ -176,7 +176,7 @@
 
                         <div class="col-12">
                             <label class="form-label-figma">Nomor Telepon <span class="text-muted fw-normal" style="font-size: 0.85rem;">(Opsional)</span></label>
-                            <input type="text" name="nomor_telepon" id="tambah_telepon" class="form-control form-control-figma" placeholder="Contoh : 0812-3456-7890" maxlength="16">
+                            <input type="text" name="telepon" id="tambah_telepon" class="form-control form-control-figma" placeholder="Contoh : 0812-3456-7890" maxlength="16">
                         </div>
 
                         <div class="col-12">
@@ -279,7 +279,7 @@
 
                         <div class="col-12">
                             <label class="form-label-figma">Nomor Telepon <span class="text-muted fw-normal" style="font-size: 0.85rem;">(Opsional)</span></label>
-                            <input type="text" name="nomor_telepon" id="edit_telepon" class="form-control form-control-figma" rows="1" placeholder="Contoh : 0812-3456-7890" maxlength="16">
+                            <input type="text" name="telepon" id="edit_telepon" class="form-control form-control-figma" rows="1" placeholder="Contoh : 0812-3456-7890" maxlength="16">
                         </div>
 
                         <div class="col-12">
@@ -314,7 +314,7 @@
                 <p class="text-dark small mb-4" style="line-height: 1.5;">
                     Klien akan dihapus permanen dari sistem.<br>Tindakan ini tidak dapat dibatalkan.
                 </p>
-                <form id="formDeleteKlien" method="POST" class="d-flex justify-content-center gap-3">
+                <form id="formDeleteKlien" method="POST" data-base-url="{{ url('/pk/klien') }}" class="d-flex justify-content-center gap-3">
                     @csrf
                     @method('DELETE')
                     <button type="button" class="btn btn-figma-cancel px-4" data-bs-dismiss="modal">Batal</button>

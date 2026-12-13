@@ -127,7 +127,7 @@ return new class extends Migration
         foreach ($clients as $index => $client) {
             $timestamp = $baseTime->copy()->subSeconds($index);
             $rows[] = array_merge($client, [
-                'telepon' => $phones[$index % count($phones)],
+                'nomor_telepon' => $phones[$index % count($phones)],
                 'tgl_lahir' => null,
                 'jam_mulai' => null,
                 'keterangan' => null,

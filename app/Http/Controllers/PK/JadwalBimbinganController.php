@@ -55,13 +55,9 @@ class JadwalBimbinganController extends Controller
                 ->orWhereHas('pegawai', function($pq) use ($search) {
                     $pq->where('nama_pegawai', 'like', "%{$search}%");
                 })
-                // Cari jam mulai dan nomor telepon jadwal
+                // Cari jam mulai dan keterangan
                 ->orWhere('jam_mulai', 'like', "%{$search}%")
-                ->orWhere('nomor_telepon', 'like', "%{$search}%");
-
-                if (!empty($cleanPhone) && strlen($cleanPhone) >= 4) {
-                    $q->orWhereRaw("REPLACE(REPLACE(REPLACE(COALESCE(nomor_telepon, ''), '-', ''), ' ', ''), '.', '') LIKE ?", ["%{$cleanPhone}%"]);
-                }
+                ->orWhere('keterangan', 'like', "%{$search}%");
 
                 // Pencarian tanggal pada kolom tanggal bimbingan
                 $this->applyDateSearch($q, 'tgl_bimbingan', $search);
@@ -92,7 +88,7 @@ class JadwalBimbinganController extends Controller
             'id_status_bimbingan' => 'required|exists:status_bimbingan,id_status_bimbingan',
             'tgl_bimbingan' => 'required|date',
             'jam_mulai' => 'required',
-            'nomor_telepon' => 'nullable|string|max:30',
+            'keterangan' => 'nullable|string|max:255',
             'id_pegawai' => 'nullable|exists:pegawai,id_pegawai',
         ], [
             'id_klien.required' => 'Klien wajib dipilih.',
@@ -104,15 +100,6 @@ class JadwalBimbinganController extends Controller
         // Default to logged in PK if not explicitly specified
         if (empty($validated['id_pegawai'])) {
             $validated['id_pegawai'] = Auth::id();
-        }
-
-        if (!empty($validated['nomor_telepon'])) {
-            $cleanDigits = preg_replace('/[^0-9]/', '', $validated['nomor_telepon']);
-            if (!empty($cleanDigits)) {
-                $validated['nomor_telepon'] = implode('-', str_split($cleanDigits, 4));
-            }
-        } else {
-            $validated['nomor_telepon'] = Klien::where('id_klien', $validated['id_klien'])->value('nomor_telepon');
         }
 
         JadwalBimbingan::create($validated);
@@ -151,21 +138,12 @@ class JadwalBimbinganController extends Controller
             'id_status_bimbingan' => 'required|exists:status_bimbingan,id_status_bimbingan',
             'tgl_bimbingan' => 'required|date',
             'jam_mulai' => 'required',
-            'nomor_telepon' => 'nullable|string|max:30',
+            'keterangan' => 'nullable|string|max:255',
             'id_pegawai' => 'nullable|exists:pegawai,id_pegawai',
         ]);
 
         if (empty($validated['id_pegawai'])) {
             $validated['id_pegawai'] = $jadwal->id_pegawai ?? Auth::id();
-        }
-
-        if (!empty($validated['nomor_telepon'])) {
-            $cleanDigits = preg_replace('/[^0-9]/', '', $validated['nomor_telepon']);
-            if (!empty($cleanDigits)) {
-                $validated['nomor_telepon'] = implode('-', str_split($cleanDigits, 4));
-            }
-        } elseif ($validated['nomor_telepon'] === null) {
-            $validated['nomor_telepon'] = $jadwal->nomor_telepon ?? Klien::where('id_klien', $validated['id_klien'])->value('nomor_telepon');
         }
 
         $jadwal->update($validated);
@@ -175,7 +153,10 @@ class JadwalBimbinganController extends Controller
 
     public function destroy($id)
     {
-        $jadwal = JadwalBimbingan::findOrFail($id);
+        $jadwal = JadwalBimbingan::find($id);
+        if (!$jadwal) {
+            return redirect()->route('pk.jadwal.index')->with('success', 'Jadwal bimbingan berhasil dihapus.');
+        }
 
         // Hapus juga catatan kehadiran dan berkas foto terkait jika ada
         $kehadiran = \App\Models\KehadiranKlien::where('id_jadwal_bimbingan', $id)->first();

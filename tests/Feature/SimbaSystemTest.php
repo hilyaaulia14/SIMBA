@@ -13,6 +13,7 @@ use App\Models\Surat;
 use App\Models\SuratMasuk;
 use App\Models\SuratKeluar;
 use App\Models\Klien;
+use App\Models\AturJadwal;
 use App\Models\StatusBimbingan;
 use App\Models\JadwalBimbingan;
 use App\Models\KehadiranKlien;
@@ -277,7 +278,7 @@ class SimbaSystemTest extends TestCase
             'no_register' => 'TEST/REG/2026/999',
             'nama_klien' => 'Klien Percobaan Unit Test',
             'asal_upt' => 'Lapas Kelas IIA Banjarmasin',
-            'nomor_telepon' => '081234567890',
+            'telepon' => '081234567890',
             'tindak_pidana' => 'Perjudian (Pasal 303 KUHP)',
             'jenis_bimbingan' => 'Pembebasan Bersyarat (PB)',
             'jenis_kelamin' => 'Laki-laki',
@@ -289,7 +290,7 @@ class SimbaSystemTest extends TestCase
         $this->assertDatabaseHas('klien', [
             'no_register' => 'TEST/REG/2026/999',
             'asal_upt' => 'Lapas Kelas IIA Banjarmasin',
-            'nomor_telepon' => '0812-3456-7890',
+            'telepon' => '081234567890',
             'jenis_bimbingan' => 'Pembebasan Bersyarat (PB)'
         ]);
 
@@ -334,24 +335,21 @@ class SimbaSystemTest extends TestCase
         $this->assertDatabaseMissing('klien', ['id_klien' => $klien->id_klien]);
     }
 
-    /** Test 8: Modul Buat Jadwal PK (Tanggal, Jam Mulai, Nomor Telepon) */
+    /** Test 8: Modul Atur Jadwal PK (Hari & Jam Mulai saja) */
     public function test_pk_atur_jadwal_functionality()
     {
         $klien = Klien::first();
-        $tgl = Carbon::tomorrow()->toDateString();
 
         $response = $this->actingAs($this->pk)->post('/pk/atur-jadwal', [
             'id_klien' => $klien->id_klien,
-            'tgl_bimbingan' => $tgl,
+            'hari' => 'Rabu',
             'jam_mulai' => '11:00',
         ]);
 
         $response->assertRedirect(route('pk.atur-jadwal.index'));
-        $this->assertDatabaseHas('jadwal_bimbingan', [
+        $this->assertDatabaseHas('atur_jadwal', [
             'id_klien' => $klien->id_klien,
-            'tgl_bimbingan' => $tgl,
-            'jam_mulai' => '11:00:00',
-            'nomor_telepon' => $klien->nomor_telepon,
+            'hari' => 'Rabu',
         ]);
     }
 
@@ -365,17 +363,17 @@ class SimbaSystemTest extends TestCase
             'id_status_bimbingan' => 4, // Terjadwal
             'tgl_bimbingan' => Carbon::tomorrow()->toDateString(),
             'jam_mulai' => '10:00',
-            'nomor_telepon' => '081299001122',
+            'keterangan' => 'Sesi Bimbingan Kepribadian Khusus',
         ]);
 
         $response->assertRedirect(route('pk.jadwal.index'));
         $this->assertDatabaseHas('jadwal_bimbingan', [
             'id_klien' => $klien->id_klien,
-            'nomor_telepon' => '0812-9900-1122',
+            'keterangan' => 'Sesi Bimbingan Kepribadian Khusus',
             'id_status_bimbingan' => 4,
         ]);
 
-        $jadwal = JadwalBimbingan::where('nomor_telepon', '0812-9900-1122')->first();
+        $jadwal = JadwalBimbingan::where('keterangan', 'Sesi Bimbingan Kepribadian Khusus')->first();
 
         // Test Edit Status Bimbingan directly through update
         $updateResponse = $this->actingAs($this->pk)->put("/pk/jadwal/{$jadwal->id_jadwal_bimbingan}", [
@@ -383,13 +381,13 @@ class SimbaSystemTest extends TestCase
             'id_status_bimbingan' => 2, // Ubah status jadi Hadir
             'tgl_bimbingan' => Carbon::tomorrow()->toDateString(),
             'jam_mulai' => '10:00',
-            'nomor_telepon' => '081288776655',
+            'keterangan' => 'Sesi Bimbingan Sudah Hadir',
         ]);
         $updateResponse->assertRedirect(route('pk.jadwal.index'));
         $this->assertDatabaseHas('jadwal_bimbingan', [
             'id_jadwal_bimbingan' => $jadwal->id_jadwal_bimbingan,
             'id_status_bimbingan' => 2,
-            'nomor_telepon' => '0812-8877-6655',
+            'keterangan' => 'Sesi Bimbingan Sudah Hadir',
         ]);
 
         // Test Show Detail returns JSON with foto_url
@@ -420,13 +418,13 @@ class SimbaSystemTest extends TestCase
             'tgl_hadir' => Carbon::today()->toDateString(),
             'jam_hadir' => '09:00',
             'foto_kehadiran' => $file,
-            'evaluasi' => 'Klien hadir secara tertib dan menunjukkan perkembangan yang memuaskan.',
+            'catatan' => 'Klien hadir secara tertib dan menunjukkan perkembangan yang memuaskan.',
         ]);
 
         $response->assertRedirect(route('pk.kehadiran.index'));
         $this->assertDatabaseHas('kehadiran_klien', [
             'id_klien' => $klien->id_klien,
-            'evaluasi' => 'Klien hadir secara tertib dan menunjukkan perkembangan yang memuaskan.',
+            'catatan' => 'Klien hadir secara tertib dan menunjukkan perkembangan yang memuaskan.',
         ]);
 
         // Verify linked schedule marked as Terlaksana (id = 2)
@@ -445,6 +443,7 @@ class SimbaSystemTest extends TestCase
             'nama_pegawai' => 'Rina Wulandari, S.H.',
             'nip_usn' => $this->admin->nip_usn,
             'jabatan' => 'PK Madya / Bagian Umum',
+            'email' => 'admin@bapasbanjarmasin.go.id',
             'alamat' => 'Jl. Hasan Basri No. 12 Banjarmasin',
         ]);
 
@@ -452,7 +451,7 @@ class SimbaSystemTest extends TestCase
         $this->assertDatabaseHas('pegawai', [
             'id_pegawai' => $this->admin->id_pegawai,
             'nama_pegawai' => 'Rina Wulandari, S.H.',
-            'alamat' => 'Jl. Hasan Basri No. 12 Banjarmasin',
+            'email' => 'admin@bapasbanjarmasin.go.id',
         ]);
     }
 

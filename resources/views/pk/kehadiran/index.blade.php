@@ -102,7 +102,7 @@
                                 @endif
                             </td>
                             <td style="white-space: normal; line-height: 1.5;">
-                                {{ $kh->evaluasi ?: '-' }}
+                                {{ $kh->catatan ?: '-' }}
                             </td>
                             <td class="text-center" style="text-align: center;">
                                 <div class="d-inline-flex gap-1 align-items-center">
@@ -259,8 +259,8 @@
                         </div>
 
                         <div class="col-12">
-                            <label class="form-label-figma">Evaluasi Perkembangan</label>
-                            <input type="text" name="evaluasi" class="form-control form-control-figma" placeholder="Evaluasi perkembangan (Opsional)">
+                            <label class="form-label-figma">Keterangan</label>
+                            <input type="text" name="catatan" class="form-control form-control-figma" placeholder="Keterangan (Opsional)">
                         </div>
 
                         <input type="hidden" name="tgl_hadir" value="{{ date('Y-m-d') }}">
@@ -436,8 +436,8 @@
                         </div>
 
                         <div class="col-12">
-                            <label class="form-label-figma">Evaluasi Perkembangan</label>
-                            <input type="text" name="evaluasi" id="edit_kehadiran_evaluasi" class="form-control form-control-figma" placeholder="Evaluasi perkembangan (Opsional)">
+                            <label class="form-label-figma">Keterangan</label>
+                            <input type="text" name="catatan" id="edit_kehadiran_catatan" class="form-control form-control-figma" placeholder="Keterangan (Opsional)">
                         </div>
 
                         <input type="hidden" name="id_jadwal_bimbingan" id="edit_kehadiran_id_jadwal">
@@ -464,7 +464,7 @@
                 <p class="text-dark small mb-4" style="line-height: 1.5;">
                     Catatan kehadiran klien <strong id="deleteKehadiranKlien"></strong> beserta jadwal bimbingan terkait akan dihapus permanen dari sistem.<br>Tindakan ini tidak dapat dibatalkan.
                 </p>
-                <form id="formDeleteKehadiran" method="POST" class="d-flex justify-content-center gap-3">
+                <form id="formDeleteKehadiran" method="POST" data-base-url="{{ url('/pk/kehadiran') }}" class="d-flex justify-content-center gap-3">
                     @csrf
                     @method('DELETE')
                     <button type="button" class="btn btn-figma-cancel px-4" data-bs-dismiss="modal">Batal</button>

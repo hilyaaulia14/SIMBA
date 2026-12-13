@@ -83,8 +83,8 @@ function showDetailKehadiran(id) {
                     </div>
                 </div>
                 <div class="col-md-6">
-                    <div class="form-label-figma">Evaluasi Perkembangan</div>
-                    <div class="fw-medium text-dark">${kh.evaluasi || '-'}</div>
+                    <div class="form-label-figma">Keterangan / Catatan</div>
+                    <div class="fw-medium text-dark">${kh.catatan || '-'}</div>
                 </div>
                 <div class="col-12 mt-3 pt-3 border-top">
                     <div class="form-label-figma mb-2" style="font-weight: 600; color: #102A45; font-size: 0.88rem;">Foto Bukti Kehadiran</div>
@@ -121,7 +121,7 @@ function showEditKehadiran(id) {
         const hasOption = Array.from(statusSelect.options).some(opt => opt.value === resolvedStatus);
         statusSelect.value = hasOption ? resolvedStatus : 'Hadir';
 
-        document.getElementById('edit_kehadiran_evaluasi').value = kh.evaluasi || '';
+        document.getElementById('edit_kehadiran_catatan').value = kh.catatan || '';
 
         const editFileInput = document.getElementById('edit_upload_presensi_file');
         if (editFileInput) {
@@ -145,11 +145,8 @@ function showEditKehadiran(id) {
 }
 
 function confirmDeleteKehadiran(id, namaKlien, tgl) {
-    document.getElementById('formDeleteKehadiran').action = `/pk/kehadiran/${id}`;
     document.getElementById('deleteKehadiranKlien').innerText = namaKlien;
-
-    const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById('modalDeleteKehadiran'));
-    modal.show();
+    openDeleteConfirmationModal('formDeleteKehadiran', 'modalDeleteKehadiran', '/pk/kehadiran', id);
 }
 
 // Stop camera streams when modals close
