@@ -108,7 +108,7 @@ class KlienController extends Controller
             'jenis_kelamin' => 'required|in:Laki-laki,Perempuan',
             'alamat' => 'required|string|max:255',
             'keterangan' => 'nullable|string|max:255',
-            'nomor_telepon' => 'nullable|string|max:30',
+            'nomor_telepon' => 'nullable|string|max:15',
         ], [
             'no_register.required' => 'Nomor registrasi klien wajib diisi.',
             'no_register.unique' => 'Nomor registrasi klien sudah terdaftar.',
