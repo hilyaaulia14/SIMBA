@@ -278,7 +278,7 @@ class SimbaSystemTest extends TestCase
             'no_register' => 'TEST/REG/2026/999',
             'nama_klien' => 'Klien Percobaan Unit Test',
             'asal_upt' => 'Lapas Kelas IIA Banjarmasin',
-            'telepon' => '081234567890',
+            'nomor_telepon' => '081234567890',
             'tindak_pidana' => 'Perjudian (Pasal 303 KUHP)',
             'jenis_bimbingan' => 'Pembebasan Bersyarat (PB)',
             'jenis_kelamin' => 'Laki-laki',
@@ -290,7 +290,7 @@ class SimbaSystemTest extends TestCase
         $this->assertDatabaseHas('klien', [
             'no_register' => 'TEST/REG/2026/999',
             'asal_upt' => 'Lapas Kelas IIA Banjarmasin',
-            'telepon' => '081234567890',
+            'nomor_telepon' => '0812-3456-7890',
             'jenis_bimbingan' => 'Pembebasan Bersyarat (PB)'
         ]);
 
