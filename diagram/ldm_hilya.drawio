@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="ldm-hilya" name="LDM Hilya">
-        <mxGraphModel dx="2017" dy="954" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2200" pageHeight="1150" background="#FFFFFF" math="0" shadow="0">
+        <mxGraphModel dx="1142" dy="377" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2200" pageHeight="1150" background="#FFFFFF" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -37,7 +37,7 @@
                 <mxCell id="ent_klien" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;swimlaneFillColor=#E5FFFF;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;" value="klien" vertex="1">
                     <mxGeometry height="223" width="340" x="335" y="357" as="geometry"/>
                 </mxCell>
-                <mxCell id="ent_klien_attrs" parent="ent_klien" style="text;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#000000;fontStyle=0" value="&lt;u&gt;id_klien&lt;/u&gt;&lt;br&gt;no_register&lt;br&gt;nama_klien&lt;br&gt;asal_upt&lt;br&gt;telepon&lt;br&gt;jenis_kelamin&lt;br&gt;tgl_lahir&lt;br&gt;jam_mulai&lt;br&gt;tindak_pidana&lt;br&gt;jenis_bimbingan&lt;br&gt;alamat&lt;br&gt;keterangan" vertex="1">
+                <mxCell id="ent_klien_attrs" parent="ent_klien" style="text;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#000000;fontStyle=0" value="&lt;u&gt;id_klien&lt;/u&gt;&lt;br&gt;no_register&lt;br&gt;nama_klien&lt;br&gt;asal_upt&lt;br&gt;nomor_telepon&lt;br&gt;jenis_kelamin&lt;br&gt;tgl_lahir&lt;br&gt;jam_mulai&lt;br&gt;tindak_pidana&lt;br&gt;jenis_bimbingan&lt;br&gt;alamat&lt;br&gt;keterangan" vertex="1">
                     <mxGeometry height="173" width="340" y="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="ent_klien_pi" parent="ent_klien" style="text;strokeColor=#000000;strokeWidth=1;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#000000;fontStyle=0;" value="identifier_1 &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;lt;pi&amp;gt;" vertex="1">
@@ -55,7 +55,7 @@
                 <mxCell id="ent_pegawai" parent="1" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;swimlaneFillColor=#E5FFFF;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Helvetica;fontColor=#000000;fontSize=12;" value="pegawai" vertex="1">
                     <mxGeometry height="189" width="340" x="1242" y="389" as="geometry"/>
                 </mxCell>
-                <mxCell id="ent_pegawai_attrs" parent="ent_pegawai" style="text;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#000000;fontStyle=0" value="&lt;u&gt;id_pegawai&lt;/u&gt;&lt;br&gt;id_role&lt;br&gt;nama_pegawai&lt;br&gt;nip_usn&lt;br&gt;password&lt;br&gt;jabatan&lt;br&gt;email&lt;br&gt;alamat&lt;br&gt;foto" vertex="1">
+                <mxCell id="ent_pegawai_attrs" parent="ent_pegawai" style="text;strokeColor=#000000;fillColor=#FFFFFF;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#000000;fontStyle=0" value="&lt;u&gt;id_pegawai&lt;/u&gt;&lt;br&gt;id_role&lt;br&gt;nama_pegawai&lt;br&gt;nip_usn&lt;br&gt;password&lt;br&gt;jabatan&lt;br&gt;alamat&lt;br&gt;foto" vertex="1">
                     <mxGeometry height="139" width="340" y="26" as="geometry"/>
                 </mxCell>
                 <mxCell id="ent_pegawai_pi" parent="ent_pegawai" style="text;strokeColor=#000000;strokeWidth=1;fillColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontFamily=Helvetica;fontSize=11;fontColor=#000000;fontStyle=0;" value="identifier_1 &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;lt;pi&amp;gt;" vertex="1">
