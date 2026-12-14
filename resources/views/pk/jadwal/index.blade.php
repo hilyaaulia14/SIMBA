@@ -73,7 +73,7 @@
                             <td class="text-center" style="text-align: center;">{{ substr($jadwal->jam_mulai, 0, 5) }}</td>
                             <td style="padding-left: 1.5rem;">{{ $jadwal->klien->nama_klien ?? '-' }}</td>
                             <td class="text-center" style="text-align: center;">
-                                <button type="button" class="btn-hubungi-klien" title="{{ !empty($jadwal->klien->telepon) ? 'Hubungi ' . $jadwal->klien->telepon . ' via WhatsApp' : 'Hubungi via WhatsApp' }}" onclick="hubungiKlien('{{ addslashes($jadwal->klien->nama_klien ?? '-') }}', '{{ addslashes($jadwal->klien->telepon ?? '') }}', '{{ $jadwal->tgl_bimbingan->translatedFormat('l, d F Y') }}', '{{ substr($jadwal->jam_mulai, 0, 5) }}', '{{ addslashes($jadwal->pegawai->nama_pegawai ?? Auth::user()->nama_pegawai ?? 'Pembimbing Kemasyarakatan') }}', '{{ addslashes($jadwal->keterangan ?? '') }}')">
+                                <button type="button" class="btn-hubungi-klien" title="{{ !empty($jadwal->klien->nomor_telepon) ? 'Hubungi ' . $jadwal->klien->nomor_telepon . ' via WhatsApp' : 'Hubungi via WhatsApp' }}" onclick="hubungiKlien('{{ addslashes($jadwal->klien->nama_klien ?? '-') }}', '{{ addslashes($jadwal->klien->nomor_telepon ?? '') }}', '{{ $jadwal->tgl_bimbingan->translatedFormat('l, d F Y') }}', '{{ substr($jadwal->jam_mulai, 0, 5) }}', '{{ addslashes($jadwal->pegawai->nama_pegawai ?? Auth::user()->nama_pegawai ?? 'Pembimbing Kemasyarakatan') }}', '{{ addslashes($jadwal->keterangan ?? '') }}')">
                                     <img src="{{ asset('assets/images/hubungi_klien.svg') }}" alt="Hubungi">
                                     <span>Hubungi Klien</span>
                                 </button>

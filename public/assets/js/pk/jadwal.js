@@ -63,8 +63,8 @@ function showDetailJadwal(id) {
                 <div class="col-md-6">
                     <div class="form-label-figma">Nomor Telepon Klien</div>
                     <div class="d-flex align-items-center gap-2 mt-1 flex-wrap">
-                        <span class="fw-medium text-dark">${data.klien && data.klien.telepon ? data.klien.telepon : '-'}</span>
-                        <button type="button" class="btn-hubungi-klien py-1 px-2" style="height: 28px; font-size: 0.76rem;" onclick="hubungiKlien('${(data.klien ? data.klien.nama_klien : '-').replace(/'/g, "\\'")}', '${(data.klien && data.klien.telepon ? data.klien.telepon : '').replace(/'/g, "\\'")}', '${(res.formatted_date || '').replace(/'/g, "\\'")}', '${data.jam_mulai ? data.jam_mulai.substring(0, 5) : ''}', '${(data.pegawai ? data.pegawai.nama_pegawai : '').replace(/'/g, "\\'")}', '${(data.keterangan || '').replace(/'/g, "\\'")}')">
+                        <span class="fw-medium text-dark">${data.klien && data.klien.nomor_telepon ? data.klien.nomor_telepon : '-'}</span>
+                        <button type="button" class="btn-hubungi-klien py-1 px-2" style="height: 28px; font-size: 0.76rem;" onclick="hubungiKlien('${(data.klien ? data.klien.nama_klien : '-').replace(/'/g, "\\'")}', '${(data.klien && data.klien.nomor_telepon ? data.klien.nomor_telepon : '').replace(/'/g, "\\'")}', '${(res.formatted_date || '').replace(/'/g, "\\'")}', '${data.jam_mulai ? data.jam_mulai.substring(0, 5) : ''}', '${(data.pegawai ? data.pegawai.nama_pegawai : '').replace(/'/g, "\\'")}', '${(data.keterangan || '').replace(/'/g, "\\'")}')">
                             <img src="${hubungiIconUrl}" alt="Hubungi">
                             <span>Hubungi</span>
                         </button>
@@ -109,7 +109,7 @@ function showDetailJadwal(id) {
             btnDetailWA.onclick = function () {
                 hubungiKlien(
                     data.klien ? data.klien.nama_klien : '-',
-                    data.klien && data.klien.telepon ? data.klien.telepon : '',
+                    data.klien && data.klien.nomor_telepon ? data.klien.nomor_telepon : '',
                     res.formatted_date || (res.tgl_bimbingan_ymd || ''),
                     data.jam_mulai ? data.jam_mulai.substring(0, 5) : '',
                     data.pegawai ? data.pegawai.nama_pegawai : 'Pembimbing Kemasyarakatan',
